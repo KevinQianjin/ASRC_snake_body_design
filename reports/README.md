@@ -18,6 +18,8 @@ Scheduled morning and evening editions share a row for each reporting date. Thes
 
 | Date in 2026 | Subject | Read |
 |---|---|---|
+| 28 November | Evening: archived 0.42 mm crown CAD seam found and its −13.8% withdrawn; corrected sections −4 to −6%; M6 crown strain set by bend demand (allowable ≈ 27–29° vs 47.3°); M5 flagged | [Evening Report](daily/Evening_Report_2026_11_28.md) |
+| 27 November | Morning: coupled nonlinear M6 body and NiTi backbone; hub-strain convergence and fillet study. Evening: hub pocket in native B-Rep, arch crown governs | [Morning Report](daily/Morning_Report_2026_11_27.md) · [Hub study](daily/Hub_Strain_and_Fillet_Study_2026_11_27.md) · [Evening Report](daily/Evening_Report_2026_11_27.md) |
 | 26 November | Morning: NiTi backbone added to the M6 solid model, hub strain mesh-converged, stride-1 tilt closeout. Evening: CAD-consistent rod attachment (Ø1.85 mm sleeves, 66 mm free span) withdraws the `ring_0` contact flag; rod-to-bore gap ≥ 0.39 mm over the mission | [Morning Report](daily/Morning_Report_2026_11_26.md) · [Evening Report](daily/Evening_Report_2026_11_26.md) |
 | 25 November | Whole-mission envelope of the bonded solid M6 model: bond demand, 0.2° tilt sweep and hub strain over all 3,405 states | [Evening Report](daily/Evening_Report_2026_11_25.md) |
 | 24 November | Whole-body solid M6 model: stiffness validated, bond demand 1–3.5 MPa mean, solid-arm clearance at 0.2° tilt | [Evening Report](daily/Evening_Report_2026_11_24.md) |

@@ -1,0 +1,23 @@
+TetGen input faces 49218
+parsing switches
+success
+parsing switches
+success
+Traceback (most recent call last):
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/evening_20261128/attribution.py", line 136, in <module>
+    run(p.parse_args())
+    ~~~^^^^^^^^^^^^^^^^
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/evening_20261128/attribution.py", line 67, in run
+    body = cm.build_body(lattice, info, args.quality, args.volume, args.edge, args.max_tets)
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/closeout_20261128/crown_mesh.py", line 109, in build_body
+    body = BB.Body(quality, max_volume, 0.08)
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/evening_20261124/body_bond.py", line 111, in __init__
+    v, t = BS.tet_mesh(solid, quality, max_vol)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/closeout_20261128/crown_mesh.py", line 102, in bounded_mesh
+    raise MemoryError(f"{len(tets):,} tets exceed the bounded solve size of {max_tets:,}")
+MemoryError: 370,315 tets exceed the bounded solve size of 208,000
+
+real	0m14.515s
+user	0m14.890s
+sys	0m0.409s

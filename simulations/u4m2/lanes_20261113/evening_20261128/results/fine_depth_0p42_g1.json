@@ -1,0 +1,1624 @@
+{
+  "source_revision": "fd6277f55587daf773956bc81ef6a64d92a54ae2",
+  "mesh": {
+    "quality": 5.0,
+    "max_tet_volume_mm3": 0.4,
+    "tets": 196762,
+    "p2_nodes": 382470,
+    "dofs": 1147410,
+    "reduced_dofs": 1144167,
+    "layer_points": 91448,
+    "layer_max_edge_mm": 0.08,
+    "min_bary": -3.652145422923134e-07,
+    "land_area_mm2": [
+      7.999912594388527,
+      7.999912594388527,
+      7.999912594388527,
+      7.999912594388527,
+      7.99991262699769,
+      7.9999126269976895,
+      7.9999126269976895,
+      7.9999126269976895
+    ],
+    "socket_nodes": [
+      305,
+      257,
+      296,
+      272,
+      281,
+      262,
+      281,
+      280
+    ],
+    "build_s": 68.42767243499998
+  },
+  "requested_local_edge_mm": 0.28,
+  "lattice": "results/crown_cad/depth_0p42_g1_lattice.stl",
+  "input_hashes": {
+    "M6_lane_anchorC.stl": "b82d83ec00a775de9e0577c379d6b8dda5e530e89ddea76c05074e4b755dc7f5",
+    "rod_steps.npz": "3e23c9d37d2851bdd325b20c7646736c34fdb8c75650e6ca4f2ba9c7223682fa",
+    "depth_0p42_g1_lattice.stl": "32ea50dbe538ef1c0725c0f2c198520af78d1a626c8b148e5be2dbff6654602d"
+  },
+  "combined_EI_Nmm2": [
+    66997.88591898748,
+    66999.36591703104
+  ],
+  "lattice_volume_mm3": 10523.867081394232,
+  "relative_residual": 1.948231674120795e-13,
+  "element_center_peak_regions": {
+    "1709": {
+      "whole_lattice": {
+        "point_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "strain": 0.04629439010881981
+      },
+      "crown_neighborhood": {
+        "point_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "strain": 0.04629439010881981
+      },
+      "inner_rings": {
+        "point_mm": [
+          4.477555760920482,
+          11.118202852059756,
+          -5.19510008637552
+        ],
+        "strain": 0.03445876348670648
+      }
+    },
+    "1869": {
+      "whole_lattice": {
+        "point_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "strain": 0.04600887223019674
+      },
+      "crown_neighborhood": {
+        "point_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "strain": 0.04600887223019674
+      },
+      "inner_rings": {
+        "point_mm": [
+          4.477555760920482,
+          11.118202852059756,
+          -5.19510008637552
+        ],
+        "strain": 0.03382476442855724
+      }
+    },
+    "1884": {
+      "whole_lattice": {
+        "point_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "strain": 0.0463439013819738
+      },
+      "crown_neighborhood": {
+        "point_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "strain": 0.0463439013819738
+      },
+      "inner_rings": {
+        "point_mm": [
+          4.477555760920482,
+          11.118202852059756,
+          -5.19510008637552
+        ],
+        "strain": 0.03438818812171132
+      }
+    }
+  },
+  "load_groups": {
+    "end_rot_bend_x": [
+      0
+    ],
+    "end_rot_bend_y": [
+      1
+    ],
+    "end_rot_twist_z": [
+      2
+    ],
+    "station0_force": [
+      3,
+      4,
+      5
+    ],
+    "station0_moment": [
+      6,
+      7,
+      8
+    ],
+    "station1_force": [
+      9,
+      10,
+      11
+    ],
+    "station1_moment": [
+      12,
+      13,
+      14
+    ]
+  },
+  "screen": 0.012,
+  "endurance_band": [
+    0.0098,
+    0.0118
+  ],
+  "sites": {
+    "ring0_arch": {
+      "0.5": {
+        "center_mm": [
+          -3.16605727301383,
+          -9.230585107365345,
+          -20.375435618722324
+        ],
+        "mission_max": 0.01863077053173939,
+        "mission_max_state": 1884,
+        "states_above_screen": 744,
+        "states_above_endurance_low": 1086,
+        "principal_sign_at_max": 1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": 0.014634452596286946,
+          "end_rot_bend_y": 0.0026475372514685115,
+          "end_rot_twist_z": -1.875342298770952e-06,
+          "station0_force": -0.0008237421104441199,
+          "station0_moment": 5.90752698927541e-05,
+          "station1_force": 0.002138007950213043,
+          "station1_moment": -2.2685083378957446e-05
+        },
+        "attribution_sum_check": 1.734723475976807e-17,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.004043951753359384,
+          "end_rot_bend_y": 0.015995368969787392,
+          "end_rot_twist_z": 0.018632645895390765,
+          "station0_force": 0.019454711899966434,
+          "station0_moment": 0.018571695283900746,
+          "station1_force": 0.01649280691660294,
+          "station1_moment": 0.018653455625197327
+        },
+        "rotation_only_mission_max": 0.017326227045050296,
+        "wrench_only_mission_max": 0.0028251835171723555,
+        "per_phase": {
+          "straighten": {
+            "max": 0.00453218937246873,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0029440958578650705,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.01742562194297112,
+            "state": 912,
+            "states_above_screen": 143
+          },
+          "right_return": {
+            "max": 0.017407713417302084,
+            "state": 918,
+            "states_above_screen": 142
+          },
+          "left_out": {
+            "max": 0.01861217913413615,
+            "state": 1709,
+            "states_above_screen": 222
+          },
+          "left_return": {
+            "max": 0.01863077053173939,
+            "state": 1884,
+            "states_above_screen": 224
+          },
+          "pitch_up": {
+            "max": 0.012275135606519914,
+            "state": 2390,
+            "states_above_screen": 7
+          },
+          "pitch_up_return": {
+            "max": 0.01223102286806111,
+            "state": 2391,
+            "states_above_screen": 6
+          },
+          "pitch_down": {
+            "max": 0.011580153334234981,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.011507545861703977,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.002901069568444499,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          -3.16605727301383,
+          -9.230585107365345,
+          -20.375435618722324
+        ],
+        "mission_max": 0.00940128566899753,
+        "mission_max_state": 1885,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 0,
+        "principal_sign_at_max": 1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": 0.00718244267481117,
+          "end_rot_bend_y": 0.0015551695512803112,
+          "end_rot_twist_z": -9.648229882993338e-07,
+          "station0_force": -0.0004236044966461487,
+          "station0_moment": 3.0020269147581654e-05,
+          "station1_force": 0.0010696872663629345,
+          "station1_moment": -1.1464772970019188e-05
+        },
+        "attribution_sum_check": 0.0,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0022551110456518458,
+          "end_rot_bend_y": 0.007853747197459567,
+          "end_rot_twist_z": 0.00940225050267199,
+          "station0_force": 0.00982538379149225,
+          "station0_moment": 0.009371265422194193,
+          "station1_force": 0.008331710692609498,
+          "station1_moment": 0.009412750457759071
+        },
+        "rotation_only_mission_max": 0.008781511882990804,
+        "wrench_only_mission_max": 0.0017191607164739023,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0022410564079730234,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0014660644679429197,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.008710646028884605,
+            "state": 912,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.008693633778216713,
+            "state": 918,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.009392756077460124,
+            "state": 1709,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.00940128566899753,
+            "state": 1885,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.006131829954556298,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.006109826280378541,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.0057701228410399555,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.005733576758695656,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0014448650082058818,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "ring0_opposed_arch": {
+      "0.5": {
+        "center_mm": [
+          3.16605727301383,
+          9.230585107365345,
+          -20.375435618722324
+        ],
+        "mission_max": 0.01885510480388338,
+        "mission_max_state": 1875,
+        "states_above_screen": 779,
+        "states_above_endurance_low": 1152,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.014900578697200507,
+          "end_rot_bend_y": -0.002331403776913385,
+          "end_rot_twist_z": -1.3725097130584097e-05,
+          "station0_force": 0.0006326236683717296,
+          "station0_moment": -7.672062978084051e-05,
+          "station1_force": -0.0021787278236909706,
+          "station1_moment": 1.3427552461189687e-05
+        },
+        "attribution_sum_check": 1.3877787807814457e-17,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.003986831487830056,
+          "end_rot_bend_y": 0.01653393220906991,
+          "end_rot_twist_z": 0.01884138077415673,
+          "station0_force": 0.019487979653325216,
+          "station0_moment": 0.018778385351133284,
+          "station1_force": 0.016676430196397536,
+          "station1_moment": 0.018868532756466674
+        },
+        "rotation_only_mission_max": 0.01739872156107074,
+        "wrench_only_mission_max": 0.00286724087902943,
+        "per_phase": {
+          "straighten": {
+            "max": 0.004564508341320096,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0029682601513289163,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.018252305047426545,
+            "state": 895,
+            "states_above_screen": 171
+          },
+          "right_return": {
+            "max": 0.01829173886522207,
+            "state": 930,
+            "states_above_screen": 169
+          },
+          "left_out": {
+            "max": 0.0188169099263676,
+            "state": 1717,
+            "states_above_screen": 210
+          },
+          "left_return": {
+            "max": 0.01885510480388338,
+            "state": 1875,
+            "states_above_screen": 212
+          },
+          "pitch_up": {
+            "max": 0.012398871717407747,
+            "state": 2390,
+            "states_above_screen": 9
+          },
+          "pitch_up_return": {
+            "max": 0.012354270812744384,
+            "state": 2391,
+            "states_above_screen": 8
+          },
+          "pitch_down": {
+            "max": 0.011646615339407494,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.011573791120953799,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0029267035120296133,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          3.16605727301383,
+          9.230585107365345,
+          -20.375435618722324
+        ],
+        "mission_max": 0.00944722294351624,
+        "mission_max_state": 1875,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 0,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.007256584079159511,
+          "end_rot_bend_y": -0.0013617436050841767,
+          "end_rot_twist_z": -9.761059137080017e-06,
+          "station0_force": 0.0003101312545187986,
+          "station0_moment": -4.197431260149331e-05,
+          "station1_force": -0.0010922942792986356,
+          "station1_moment": 5.003137245857956e-06
+        },
+        "attribution_sum_check": 0.0,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0022151516829994403,
+          "end_rot_bend_y": 0.008091680966238326,
+          "end_rot_twist_z": 0.009437462963565449,
+          "station0_force": 0.009757710529019237,
+          "station0_moment": 0.009405250113957521,
+          "station1_force": 0.008355023169505212,
+          "station1_moment": 0.00945222642285632
+        },
+        "rotation_only_mission_max": 0.008748735766242225,
+        "wrench_only_mission_max": 0.0017334218793457288,
+        "per_phase": {
+          "straighten": {
+            "max": 0.002238758486756794,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0014663206970311573,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.009183153867250276,
+            "state": 895,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.009203007827483357,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.009428083238510368,
+            "state": 1717,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.00944722294351624,
+            "state": 1875,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.006144466450883585,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.006122402396952765,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.005756776388514232,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.005720405197314322,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0014463663522556731,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "ring3_arch": {
+      "0.5": {
+        "center_mm": [
+          -3.88940086739078,
+          -8.958589394591264,
+          20.39745307702438
+        ],
+        "mission_max": 0.01492210353854078,
+        "mission_max_state": 1701,
+        "states_above_screen": 490,
+        "states_above_endurance_low": 763,
+        "principal_sign_at_max": 1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": 0.015780965767682738,
+          "end_rot_bend_y": 0.002177303048324132,
+          "end_rot_twist_z": 4.086950700434674e-06,
+          "station0_force": -8.332719546712248e-05,
+          "station0_moment": -2.728959142394264e-05,
+          "station1_force": -0.00298845161127864,
+          "station1_moment": 5.881617000318462e-05
+        },
+        "attribution_sum_check": 3.469446951953614e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.001079727310542296,
+          "end_rot_bend_y": 0.012765227762104573,
+          "end_rot_twist_z": 0.0149180181107349,
+          "station0_force": 0.01500544977872613,
+          "station0_moment": 0.01494939455975134,
+          "station1_force": 0.01791067102900695,
+          "station1_moment": 0.014863288645797924
+        },
+        "rotation_only_mission_max": 0.018010539131871697,
+        "wrench_only_mission_max": 0.003403044252367485,
+        "per_phase": {
+          "straighten": {
+            "max": 0.004589819741221943,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.002327351396566388,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.013795694042462652,
+            "state": 895,
+            "states_above_screen": 72
+          },
+          "right_return": {
+            "max": 0.013781700232064882,
+            "state": 930,
+            "states_above_screen": 65
+          },
+          "left_out": {
+            "max": 0.01492210353854078,
+            "state": 1701,
+            "states_above_screen": 176
+          },
+          "left_return": {
+            "max": 0.014871401923215857,
+            "state": 1893,
+            "states_above_screen": 177
+          },
+          "pitch_up": {
+            "max": 0.010081224489882887,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.010040686514077544,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.010200093442606358,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.01014936196202888,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0022529250910532633,
+            "state": 3101,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          -3.88940086739078,
+          -8.958589394591264,
+          20.39745307702438
+        ],
+        "mission_max": 0.007810809220759772,
+        "mission_max_state": 1701,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 0,
+        "principal_sign_at_max": 1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": 0.00835112667986214,
+          "end_rot_bend_y": 0.0010821534684545134,
+          "end_rot_twist_z": 3.0403592782119095e-06,
+          "station0_force": -5.269847707168543e-05,
+          "station0_moment": -1.5320273116043947e-05,
+          "station1_force": -0.0015876547960420398,
+          "station1_moment": 3.016225939467502e-05
+        },
+        "attribution_sum_check": -1.734723475976807e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0006486385954776392,
+          "end_rot_bend_y": 0.006739808763710883,
+          "end_rot_twist_z": 0.0078077696811156404,
+          "station0_force": 0.007863546818326803,
+          "station0_moment": 0.007826130296083969,
+          "station1_force": 0.009398693440675107,
+          "station1_moment": 0.007780647615830817
+        },
+        "rotation_only_mission_max": 0.009466563629182127,
+        "wrench_only_mission_max": 0.0018263366803182646,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0024254006646231233,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0012253433490965271,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.007250004900393504,
+            "state": 895,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.007242121525303829,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.007810809220759772,
+            "state": 1701,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.007783772446247346,
+            "state": 1893,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.005307680328643863,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.0052863042072212214,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.0053765463031438645,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.005349936296528207,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0011859266942178632,
+            "state": 3101,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "ring3_opposed_arch": {
+      "0.5": {
+        "center_mm": [
+          3.88940086739078,
+          8.958589394591264,
+          20.39745307702438
+        ],
+        "mission_max": 0.014982389545209751,
+        "mission_max_state": 1701,
+        "states_above_screen": 500,
+        "states_above_endurance_low": 766,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.01576209976894354,
+          "end_rot_bend_y": -0.0021720636998621016,
+          "end_rot_twist_z": 4.028514247580452e-06,
+          "station0_force": 0.0001512818267750206,
+          "station0_moment": 1.957644772136039e-05,
+          "station1_force": 0.002843414386351201,
+          "station1_moment": -6.652725149926912e-05
+        },
+        "attribution_sum_check": 3.469446951953614e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.001023732546699787,
+          "end_rot_bend_y": 0.012830427111355024,
+          "end_rot_twist_z": 0.014986419582072814,
+          "station0_force": 0.015133691925933477,
+          "station0_moment": 0.015001967310699547,
+          "station1_force": 0.017825909818246263,
+          "station1_moment": 0.014915863903212536
+        },
+        "rotation_only_mission_max": 0.017987283230990796,
+        "wrench_only_mission_max": 0.003340317460557379,
+        "per_phase": {
+          "straighten": {
+            "max": 0.00458273607853599,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0023254544582080533,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.013790491283907967,
+            "state": 895,
+            "states_above_screen": 75
+          },
+          "right_return": {
+            "max": 0.013777681057657861,
+            "state": 930,
+            "states_above_screen": 69
+          },
+          "left_out": {
+            "max": 0.014982389545209751,
+            "state": 1701,
+            "states_above_screen": 177
+          },
+          "left_return": {
+            "max": 0.014932834785724755,
+            "state": 1893,
+            "states_above_screen": 179
+          },
+          "pitch_up": {
+            "max": 0.010100706197202181,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.010059981987646004,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.01016649548396073,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.010116178015477612,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0022510236178895013,
+            "state": 3101,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          3.88940086739078,
+          8.958589394591264,
+          20.39745307702438
+        ],
+        "mission_max": 0.007885059821472144,
+        "mission_max_state": 1701,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 0,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.008379767227048755,
+          "end_rot_bend_y": -0.0010904372470288124,
+          "end_rot_twist_z": 3.0465404580467113e-06,
+          "station0_force": 8.868872495731731e-05,
+          "station0_moment": 9.604219875709289e-06,
+          "station1_force": 0.0015199504556174112,
+          "station1_moment": -3.6145288303066066e-05
+        },
+        "attribution_sum_check": -5.204170427930421e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0006159265077099015,
+          "end_rot_bend_y": 0.006805719173109541,
+          "end_rot_twist_z": 0.00788810716939213,
+          "station0_force": 0.007973789392532824,
+          "station0_moment": 0.007894664722265354,
+          "station1_force": 0.009405221756000559,
+          "station1_moment": 0.007848915457636284
+        },
+        "rotation_only_mission_max": 0.009503756640644213,
+        "wrench_only_mission_max": 0.0018084900838720853,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0024328164006731435,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0012298673410805114,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.007267774509480175,
+            "state": 895,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.0072604992087470805,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.007885059821472144,
+            "state": 1701,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.0078584625775505,
+            "state": 1893,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.005341786904377392,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.005320215573767894,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.005383313003348191,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.005356802757250668,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0011902196892264831,
+            "state": 3101,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "peak_whole_lattice": {
+      "0.5": {
+        "center_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "mission_max": 0.02111651590414304,
+        "mission_max_state": 1884,
+        "states_above_screen": 975,
+        "states_above_endurance_low": 1311,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.01722686663717595,
+          "end_rot_bend_y": -0.002426284879718522,
+          "end_rot_twist_z": -2.8951291680897834e-07,
+          "station0_force": 0.0008706201415948986,
+          "station0_moment": -6.915741652999385e-05,
+          "station1_force": -0.0022892744343252693,
+          "station1_moment": 2.4736834928608478e-05
+        },
+        "attribution_sum_check": 3.469446951953614e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.003941913837269563,
+          "end_rot_bend_y": 0.018705057520119937,
+          "end_rot_twist_z": 0.021116226409811922,
+          "station0_force": 0.02198751335581034,
+          "station0_moment": 0.021047358504666172,
+          "station1_force": 0.018827331633069704,
+          "station1_moment": 0.02114125275633243
+        },
+        "rotation_only_mission_max": 0.01966146961493272,
+        "wrench_only_mission_max": 0.0018598456032250994,
+        "per_phase": {
+          "straighten": {
+            "max": 0.00525005332792489,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0033543699436704797,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.020055145196556,
+            "state": 895,
+            "states_above_screen": 201
+          },
+          "right_return": {
+            "max": 0.02009712031249917,
+            "state": 930,
+            "states_above_screen": 199
+          },
+          "left_out": {
+            "max": 0.021094970972293386,
+            "state": 1709,
+            "states_above_screen": 236
+          },
+          "left_return": {
+            "max": 0.02111651590414304,
+            "state": 1884,
+            "states_above_screen": 237
+          },
+          "pitch_up": {
+            "max": 0.013900062476529007,
+            "state": 2390,
+            "states_above_screen": 37
+          },
+          "pitch_up_return": {
+            "max": 0.013849835885282833,
+            "state": 2391,
+            "states_above_screen": 36
+          },
+          "pitch_down": {
+            "max": 0.013144456677047934,
+            "state": 2819,
+            "states_above_screen": 15
+          },
+          "pitch_down_return": {
+            "max": 0.013064415001793603,
+            "state": 2820,
+            "states_above_screen": 14
+          },
+          "exit": {
+            "max": 0.003302307643812715,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "mission_max": 0.010972260254521665,
+        "mission_max_state": 1884,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 272,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.008968542704075416,
+          "end_rot_bend_y": -0.0012953233470859732,
+          "end_rot_twist_z": -1.9775681352681145e-07,
+          "station0_force": 0.000488293432437149,
+          "station0_moment": -3.625225044689467e-05,
+          "station1_force": -0.001173205326361352,
+          "station1_moment": 1.2967697824346398e-05
+        },
+        "attribution_sum_check": -1.734723475976807e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0020388660242796766,
+          "end_rot_bend_y": 0.009685281649348986,
+          "end_rot_twist_z": 0.010972062507900424,
+          "station0_force": 0.011461224015282875,
+          "station0_moment": 0.010936008047776825,
+          "station1_force": 0.009799217459333955,
+          "station1_moment": 0.010985227968035862
+        },
+        "rotation_only_mission_max": 0.01026944983302017,
+        "wrench_only_mission_max": 0.0009819236929260312,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0027312527826835477,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0017431487947240133,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.010422103564968485,
+            "state": 895,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.010443418420049509,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.010962107420740327,
+            "state": 1709,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.010972260254521665,
+            "state": 1884,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.007219794091771335,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.00719369921817396,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.006830254174944303,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.006788731521710941,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0017159087249432642,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "peak_crown_neighborhood": {
+      "0.5": {
+        "center_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "mission_max": 0.02111651590414304,
+        "mission_max_state": 1884,
+        "states_above_screen": 975,
+        "states_above_endurance_low": 1311,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.01722686663717595,
+          "end_rot_bend_y": -0.002426284879718522,
+          "end_rot_twist_z": -2.8951291680897834e-07,
+          "station0_force": 0.0008706201415948986,
+          "station0_moment": -6.915741652999385e-05,
+          "station1_force": -0.0022892744343252693,
+          "station1_moment": 2.4736834928608478e-05
+        },
+        "attribution_sum_check": 3.469446951953614e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.003941913837269563,
+          "end_rot_bend_y": 0.018705057520119937,
+          "end_rot_twist_z": 0.021116226409811922,
+          "station0_force": 0.02198751335581034,
+          "station0_moment": 0.021047358504666172,
+          "station1_force": 0.018827331633069704,
+          "station1_moment": 0.02114125275633243
+        },
+        "rotation_only_mission_max": 0.01966146961493272,
+        "wrench_only_mission_max": 0.0018598456032250994,
+        "per_phase": {
+          "straighten": {
+            "max": 0.00525005332792489,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0033543699436704797,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.020055145196556,
+            "state": 895,
+            "states_above_screen": 201
+          },
+          "right_return": {
+            "max": 0.02009712031249917,
+            "state": 930,
+            "states_above_screen": 199
+          },
+          "left_out": {
+            "max": 0.021094970972293386,
+            "state": 1709,
+            "states_above_screen": 236
+          },
+          "left_return": {
+            "max": 0.02111651590414304,
+            "state": 1884,
+            "states_above_screen": 237
+          },
+          "pitch_up": {
+            "max": 0.013900062476529007,
+            "state": 2390,
+            "states_above_screen": 37
+          },
+          "pitch_up_return": {
+            "max": 0.013849835885282833,
+            "state": 2391,
+            "states_above_screen": 36
+          },
+          "pitch_down": {
+            "max": 0.013144456677047934,
+            "state": 2819,
+            "states_above_screen": 15
+          },
+          "pitch_down_return": {
+            "max": 0.013064415001793603,
+            "state": 2820,
+            "states_above_screen": 14
+          },
+          "exit": {
+            "max": 0.003302307643812715,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          3.652773822801562,
+          9.034950948371938,
+          -20.45346286208064
+        ],
+        "mission_max": 0.010972260254521665,
+        "mission_max_state": 1884,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 272,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.008968542704075416,
+          "end_rot_bend_y": -0.0012953233470859732,
+          "end_rot_twist_z": -1.9775681352681145e-07,
+          "station0_force": 0.000488293432437149,
+          "station0_moment": -3.625225044689467e-05,
+          "station1_force": -0.001173205326361352,
+          "station1_moment": 1.2967697824346398e-05
+        },
+        "attribution_sum_check": -1.734723475976807e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0020388660242796766,
+          "end_rot_bend_y": 0.009685281649348986,
+          "end_rot_twist_z": 0.010972062507900424,
+          "station0_force": 0.011461224015282875,
+          "station0_moment": 0.010936008047776825,
+          "station1_force": 0.009799217459333955,
+          "station1_moment": 0.010985227968035862
+        },
+        "rotation_only_mission_max": 0.01026944983302017,
+        "wrench_only_mission_max": 0.0009819236929260312,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0027312527826835477,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0017431487947240133,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.010422103564968485,
+            "state": 895,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.010443418420049509,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.010962107420740327,
+            "state": 1709,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.010972260254521665,
+            "state": 1884,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.007219794091771335,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.00719369921817396,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.006830254174944303,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.006788731521710941,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0017159087249432642,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "peak_inner_rings": {
+      "0.5": {
+        "center_mm": [
+          4.477555760920482,
+          11.118202852059756,
+          -5.19510008637552
+        ],
+        "mission_max": 0.014566773587032383,
+        "mission_max_state": 1703,
+        "states_above_screen": 465,
+        "states_above_endurance_low": 712,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.013879223231837755,
+          "end_rot_bend_y": -0.00197600582721362,
+          "end_rot_twist_z": 1.449809565318974e-06,
+          "station0_force": 0.001237607897802951,
+          "station0_moment": 3.8109066129269545e-05,
+          "station1_force": -1.8856808037692902e-05,
+          "station1_moment": 3.014550655913551e-05
+        },
+        "attribution_sum_check": -1.0408340855860843e-17,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0010520549958605162,
+          "end_rot_bend_y": 0.012618880979957,
+          "end_rot_twist_z": 0.014568223404741855,
+          "station0_force": 0.015804776080401744,
+          "station0_moment": 0.014604882750788289,
+          "station1_force": 0.014548152361043148,
+          "station1_moment": 0.014596919105899976
+        },
+        "rotation_only_mission_max": 0.015883536722689478,
+        "wrench_only_mission_max": 0.0014045020304259731,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0041154744435430435,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0024047660907864574,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.013667677166153084,
+            "state": 895,
+            "states_above_screen": 67
+          },
+          "right_return": {
+            "max": 0.01367367072545142,
+            "state": 930,
+            "states_above_screen": 62
+          },
+          "left_out": {
+            "max": 0.014566773587032383,
+            "state": 1703,
+            "states_above_screen": 167
+          },
+          "left_return": {
+            "max": 0.014545552909585084,
+            "state": 1892,
+            "states_above_screen": 169
+          },
+          "pitch_up": {
+            "max": 0.00986539366012237,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.00982873615451886,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.009675086850231093,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.009621880600669798,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0023526086226178743,
+            "state": 3101,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          4.477555760920482,
+          11.118202852059756,
+          -5.19510008637552
+        ],
+        "mission_max": 0.0068256527255175165,
+        "mission_max_state": 1701,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 0,
+        "principal_sign_at_max": -1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": -0.006512846700079976,
+          "end_rot_bend_y": -0.0009562039519943174,
+          "end_rot_twist_z": 1.4137320286006222e-06,
+          "station0_force": 0.0006350452983473849,
+          "station0_moment": 1.6416523730011514e-05,
+          "station1_force": -2.4173140154858555e-05,
+          "station1_moment": 1.4695512605643317e-05
+        },
+        "attribution_sum_check": 5.204170427930421e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0005032645653651931,
+          "end_rot_bend_y": 0.005883878770692274,
+          "end_rot_twist_z": 0.006827066533273311,
+          "station0_force": 0.00746075435415503,
+          "station0_moment": 0.006842069448733225,
+          "station1_force": 0.00680149305932822,
+          "station1_moment": 0.0068403483008425735
+        },
+        "rotation_only_mission_max": 0.007486601858529208,
+        "wrench_only_mission_max": 0.0007061712267834858,
+        "per_phase": {
+          "straighten": {
+            "max": 0.001934952052086069,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.001132720571378428,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.006404032378892139,
+            "state": 895,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.00640636325903455,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.0068256527255175165,
+            "state": 1701,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.006815067264114434,
+            "state": 1893,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.004632016517004382,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.0046148348545172685,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.00454314348493995,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.004518209025631199,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0011082322053941238,
+            "state": 3101,
+            "states_above_screen": 0
+          }
+        }
+      }
+    },
+    "g1_0p42_peak": {
+      "0.5": {
+        "center_mm": [
+          -3.634,
+          -9.054,
+          -20.459
+        ],
+        "mission_max": 0.020699503687938253,
+        "mission_max_state": 1884,
+        "states_above_screen": 929,
+        "states_above_endurance_low": 1280,
+        "principal_sign_at_max": 1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": 0.0169090829303643,
+          "end_rot_bend_y": 0.0024179017956542405,
+          "end_rot_twist_z": -3.49829922533116e-07,
+          "station0_force": -0.0010052141391722136,
+          "station0_moment": 6.752936382424015e-05,
+          "station1_force": 0.0023351900639404987,
+          "station1_moment": -2.4636496750284027e-05
+        },
+        "attribution_sum_check": -6.938893903907228e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.0038444545289342234,
+          "end_rot_bend_y": 0.018296199903954896,
+          "end_rot_twist_z": 0.02069985353680528,
+          "station0_force": 0.02170509263566919,
+          "station0_moment": 0.020631974377927544,
+          "station1_force": 0.01836439686750634,
+          "station1_moment": 0.020724140189967474
+        },
+        "rotation_only_mission_max": 0.019334813994072046,
+        "wrench_only_mission_max": 0.0018428762933672739,
+        "per_phase": {
+          "straighten": {
+            "max": 0.005157443381744388,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0032944450441492745,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.019516492353174153,
+            "state": 895,
+            "states_above_screen": 186
+          },
+          "right_return": {
+            "max": 0.019558395466374456,
+            "state": 930,
+            "states_above_screen": 184
+          },
+          "left_out": {
+            "max": 0.020680223387485916,
+            "state": 1709,
+            "states_above_screen": 235
+          },
+          "left_return": {
+            "max": 0.020699503687938253,
+            "state": 1884,
+            "states_above_screen": 236
+          },
+          "pitch_up": {
+            "max": 0.013630586986367833,
+            "state": 2390,
+            "states_above_screen": 33
+          },
+          "pitch_up_return": {
+            "max": 0.01358141863169308,
+            "state": 2391,
+            "states_above_screen": 32
+          },
+          "pitch_down": {
+            "max": 0.012941477623631667,
+            "state": 2819,
+            "states_above_screen": 12
+          },
+          "pitch_down_return": {
+            "max": 0.012862333648676947,
+            "state": 2820,
+            "states_above_screen": 11
+          },
+          "exit": {
+            "max": 0.0032430348230113653,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      },
+      "1.0": {
+        "center_mm": [
+          -3.634,
+          -9.054,
+          -20.459
+        ],
+        "mission_max": 0.010968943666774738,
+        "mission_max_state": 1884,
+        "states_above_screen": 0,
+        "states_above_endurance_low": 274,
+        "principal_sign_at_max": 1.0,
+        "attribution_at_max_signed": {
+          "end_rot_bend_x": 0.008967544658111275,
+          "end_rot_bend_y": 0.0013252167643720376,
+          "end_rot_twist_z": -2.730917014117366e-07,
+          "station0_force": -0.000567879831728675,
+          "station0_moment": 3.6000480596152455e-05,
+          "station1_force": 0.0012215714813400668,
+          "station1_moment": -1.3236794214700403e-05
+        },
+        "attribution_sum_check": 6.938893903907228e-18,
+        "strain_with_group_removed_at_max": {
+          "end_rot_bend_x": 0.002037437244140748,
+          "end_rot_bend_y": 0.009651860536056756,
+          "end_rot_twist_z": 0.01096921676811915,
+          "station0_force": 0.011537517727381194,
+          "station0_moment": 0.010932943243936531,
+          "station1_force": 0.009747528913452574,
+          "station1_moment": 0.010982180472410133
+        },
+        "rotation_only_mission_max": 0.010298139027956763,
+        "wrench_only_mission_max": 0.0010028983798198675,
+        "per_phase": {
+          "straighten": {
+            "max": 0.0027347851629896443,
+            "state": 0,
+            "states_above_screen": 0
+          },
+          "entry": {
+            "max": 0.0017461596844928577,
+            "state": 166,
+            "states_above_screen": 0
+          },
+          "right_out": {
+            "max": 0.010322620511293928,
+            "state": 900,
+            "states_above_screen": 0
+          },
+          "right_return": {
+            "max": 0.010343207482808297,
+            "state": 930,
+            "states_above_screen": 0
+          },
+          "left_out": {
+            "max": 0.010959845275951409,
+            "state": 1709,
+            "states_above_screen": 0
+          },
+          "left_return": {
+            "max": 0.010968943666774738,
+            "state": 1884,
+            "states_above_screen": 0
+          },
+          "pitch_up": {
+            "max": 0.007223278838671097,
+            "state": 2390,
+            "states_above_screen": 0
+          },
+          "pitch_up_return": {
+            "max": 0.007197219315719257,
+            "state": 2391,
+            "states_above_screen": 0
+          },
+          "pitch_down": {
+            "max": 0.006859292927852504,
+            "state": 2819,
+            "states_above_screen": 0
+          },
+          "pitch_down_return": {
+            "max": 0.0068173726629202494,
+            "state": 2820,
+            "states_above_screen": 0
+          },
+          "exit": {
+            "max": 0.0017187590814688942,
+            "state": 3099,
+            "states_above_screen": 0
+          }
+        }
+      }
+    }
+  },
+  "peak_RSS_MiB": 6556.05078125,
+  "elapsed_s": 136.0742861409999
+}
