@@ -24,6 +24,8 @@ On an 8 GiB machine, block nested dissection and CHOLMOD solved the 201,279-tet 
 
 ## Native variants
 
+> **Correction (28 Nov 2026 Evening Report):** the 0.42 mm section CAD below has a spline seam (0.006 mm overshoot, 30° B-Rep normal turn, 10.3% element artefact), and its 1.903% / −13.8% screen missed the shoulder hotspot (2.174%). A corrected G1 profile gives 2.085% (−5.6%). [Corrected study](../evening_20261128/README.md)
+
 The existing arch has a cylindrical radius of 1.50 mm along the full 3.00 mm rib width. The radius trial replaces its load-side arc with an R2.00 mm tangent arc using the measured original arc normals. The section trial adds material with a smooth spline and a peak radial offset of 0.42 mm into the arch void. This depth is measured normal to the original arch, with zero offset and matched tangent at both ends. The pattern covers 16 arches. Each patch lies beyond the 0.30 mm slot region. STEP exports use the published FE clocking, rotated −22.5° from the original native STEP. [Native model and cropped FE surface files](results/crown_cad/)
 
 Both variants reimport as single valid native solids. The solid finite elements use three matched B-Rep tessellations cropped between the reference cut faces. Relative to the archived faceted control, the native-control surface deviation is below 0.012 mm and the total volume change is below 2.0 mm³. The preliminary faceted-boolean splice developed zero-length edges after STL export, so its results were rejected before solving. The first q5 / 0.28 mm native FE attempts exceeded the bounded tetrahedron count. The matched native screening tier uses q7, 0.85 mm³ nominal volume and 0.39 mm target surface edge in the same windows.

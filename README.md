@@ -37,7 +37,20 @@ The [full project index](docs/project_index.md) links CAD, simulation code, resu
 
 ## 28 November 2026
 
-**M6 crown, U1 mechanical joint and 500 g mission.** The M6 fixed-location strain gauges change by at most **3.22%** and **1.62%** over the two local refinements, meeting the 5% convergence criterion for the three tested poses. In the matched native-CAD screen, the baseline reaches **2.21%**, the R2.0 arch shifts the hotspot (**2.23%**) and the 0.42 mm deeper section reduces it to **1.90%**. The 1.2% strain screen leaves both variants as research CAD. [M6 comparison and full study](simulations/u4m2/lanes_20261113/closeout_20261128/README.md)
+<a id="28-november-2026--evening-report-m6-crown-bend-demand"></a>
+
+**Evening Report — M6 crown: the archived 0.42 mm section result is withdrawn, corrected sections give only 4–6%, and the strain is set by M6 bend demand.** Run: **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**, 2-hour limit.
+
+- **CAD defect found.** The closeout's crown spline used unit end tangents. It overshoots the R1.50 arc by 0.006 mm and crosses it in a seam: a **30° B-Rep normal turn** and **10.3% / 12.5%** seam elements. The screen gauges missed the real shoulder hotspot, so the archived 0.42 mm model is really **2.174% (−1.5%)**, not 1.90% (−13.8%). Do not print `depth_0p42.step`.
+- **Corrected G1 sections** (analytic end tangents, zero overshoot, single valid solid): **2.085% (−5.6%)** at 0.42 mm and **2.119% (−4.0%)** at 0.70 mm. On the finer q5/0.28 mm tier: 2.201% → 2.112%. `ring_1` stays at **1.44–1.48%** in all variants, so no crown-local change can meet the 1.2% screen.
+- **Load path.** At the governing state, end rotation gives **2.07 of 2.21%**; guide wrenches give a net 0.14%. The crown gauge exceeds 1.2% above **≈ 27–29°** of M6 FE end bend; the 500 g mission reaches **47.3°**, with 935 of the 1,077 exceedances in ±175° yaw.
+- **Module bends.** U1–U4 ≤ 9°, **M5 90°**, **M6 52°**. M5 has the same PA12 body, so it is likely the most strained module and needs a matched gauge screen (next-run Priority 1).
+
+No adopted CAD, guide, rope, mass or 500 g payload change, and no backbone end ferrule. [Evening Report](reports/daily/Evening_Report_2026_11_28.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261128/README.md) · [Next-run handoff](simulations/u4m2/lanes_20261113/evening_20261128/HANDOFF.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261128/results/evening_20261128_summary.png)
+
+<a id="28-november-2026--engineering-closeout"></a>
+
+**Engineering closeout (00:20 EST):** **M6 crown, U1 mechanical joint and 500 g mission.** The M6 fixed-location strain gauges change by at most **3.22%** and **1.62%** over the two local refinements, meeting the 5% convergence criterion for the three tested poses. In the matched native-CAD screen, the baseline reaches **2.21%**, the R2.0 arch shifts the hotspot (**2.23%**) and the 0.42 mm deeper section reduces it to **1.90%** (withdrawn by the Evening Report: seam artefact, corrected value 2.09%). The 1.2% strain screen leaves both variants as research CAD. [M6 comparison and full study](simulations/u4m2/lanes_20261113/closeout_20261128/README.md)
 
 - **U1 recessed backstop.** The shoe engages its own PA12 lip first. In nominal straight CAD, it sits **0.090 mm** inside the mating plane and **0.078 mm** clear of the seated screw at the stop. Print the near and far coupons and use the machining STEP files for the single-leaf fit trial. [CAD, fixture and measurement sheets](cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md)
 - **500 g path.** All **3,405** archived commands were re-equilibrated with the nominal **+2.226 g** U1 fit hardware and baseline stiffness. The ±90° pitch targets give forward/up angles of **+89.946°** and **−90.072°**. The **12 rope forces** span **2.90–21.55 N**. Interpolated minima are **7.09 mm** for the body and **7.45 mm** for the adapter. These bounds describe the numerical path. [Full head pose and rope forces](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/per_step.csv.gz) · [Phase and event comparison](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/events.csv)
@@ -47,15 +60,7 @@ The [full project index](docs/project_index.md) links CAD, simulation code, resu
 
 <a id="27-november-2026--evening-report-hub-pocket-in-native-b-rep"></a>
 
-**Evening Report — M6 hub pocket in native B-Rep: the `ring_0` "corner" is a 0.30 mm slot root, fillets are capped at R = 0.14 mm, slot fill rejected, and the arch crown governs the finite-gauge strain.** Run: **2026-11-27 20:02:05 EST (2026-11-28 01:02:05 UTC)**, 2-hour limit.
-
-Taking Priority 1 of the 27 Nov hub-fillet handoff, the hub was modelled in OpenCASCADE from `cad/modules/Medium_Stiffness_96.step`. The FE body `M6_lane_anchorC.stl` equals that STEP rotated by −22.5°, within 0.00066 mm.
-
-- **The 3.85% `ring_0` peak is not a re-entrant fillet edge.** It is the ceiling corner of a **0.30 × 2.0 mm slot** between each rib end and its hub socket (16 pockets). Native fillets are valid only up to **R = 0.14 mm**: R = 0.25 is invalid and R ≥ 0.30 fails, so the requested R = 0.8–1.5 mm cannot be built there. **`ring_1` lies on a tangent-continuous surface**, so it has no edge to fillet.
-- **New governing site.** In the unchanged design, the concave **arch crown** just below the socket bottom (`r ≈ 9.5 mm, |z| ≈ 20.3 mm`) has the highest finite-gauge strain: **1.72% → 1.91%** at 0.5 mm gauge (q3 → q2.5) and ~1.0% at 1.0 mm. That exceeds `ring_1` (1.32–1.49%) and the ~0.98–1.18% PA12 endurance band. The earlier metric averaged only at the slot-root peak and missed it. The crown value is **not yet mesh-converged** (FAIL, kept visible).
-- **Slot fill rejected** (16 gaps closed in B-Rep, +0.089 g). It cuts the slot-root peak by 36%, but raises the crown's 0.5 mm gauge strain by 19% (q3). The crown becomes the 3.50% global peak at q2.5, and `EI` rises 4.7% bare / 2.8% with the backbone.
-
-The baseline reproduces the archived 27 Nov values within 3%. Twelve of 14 checks pass; the two convergence checks fail and stay visible. No adopted CAD, guide, rope, mass or 500 g payload change, and no backbone end ferrule. [Evening Report](reports/daily/Evening_Report_2026_11_27.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261127/README.md) · [Next-run handoff](simulations/u4m2/lanes_20261113/evening_20261127/HANDOFF.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261127/results/evening_20261127_summary.png)
+**Evening Report — M6 hub pocket in native B-Rep.** The `ring_0` peak is a 0.30 mm slot root, where fillets are limited to R 0.14 mm. Slot fill was rejected. The arch crown (`r ≈ 9.5, |z| ≈ 20.3 mm`) became the governing finite-gauge site. [Evening Report](reports/daily/Evening_Report_2026_11_27.md) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261127/HANDOFF.md)
 
 <a id="27-november-2026--morning-report-coupled-nonlinear-body-and-backbone"></a>
 
