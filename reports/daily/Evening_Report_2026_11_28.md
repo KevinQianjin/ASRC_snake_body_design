@@ -1,6 +1,6 @@
 # Evening Engineering Report — 2026-11-28
 
-**Run:** scheduled evening run (20:01 US Eastern). It started at **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**, with a 2-hour deadline of **22:01:43 EST (03:01:43 UTC)**. The configured execution model is Claude Opus 5.5. No session-metadata tool was available inside the run, so the serving model could not be independently verified.
+**Run:** scheduled evening run (20:01 US Eastern). It started at **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**, with a 2-hour deadline of **22:01:43 EST (03:01:43 UTC)**. The first push (`69a1c2b`) completed at **20:31:09 EST (01:31:09 UTC)**, 29 min 26 s into the run. The configured execution model is Claude Opus 5.5. No session-metadata tool was available inside the run, so the serving model could not be independently verified.
 
 **Reporting interval:** from the previous evening run's start, **2026-11-27 20:02:05 EST (2026-11-28 01:02:05 UTC)**, to this run's start cutoff, **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**, plus this run's own results.
 

@@ -1,6 +1,6 @@
 # Next-run handoff — from the 28 November 2026 Evening Report
 
-Prepared at **2026-11-28 20:40 EST (2026-11-29 01:40 UTC)**. Run started **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**.
+Prepared at **2026-11-28 20:30 EST (2026-11-29 01:30 UTC)**. Run started **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**.
 
 [Evening Report](../../../../reports/daily/Evening_Report_2026_11_28.md) · [Study and commands](README.md) · [Previous closeout](../closeout_20261128/README.md) · [Previous evening handoff](../evening_20261127/HANDOFF.md)
 
