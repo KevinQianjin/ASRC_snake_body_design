@@ -1,0 +1,22 @@
+M6 0 straighten 13.4deg gap 2.825 ring_0 eps 0.36% N +0.06 F 0.00 |g| 2.2e-08
+M6 166 entry 7.9deg gap 2.989 ring_0 eps 0.26% N +0.08 F 0.00 |g| 8.9e-10
+M6 825 right_out 47.2deg gap 1.133 ring_1 eps 1.67% N +3.20 F 0.00 |g| 2.9e-08
+M6 1001 right_return 47.3deg gap 1.096 ring_1 eps 1.68% N +3.27 F 0.00 |g| 2.8e-08
+M6 1709 left_out 47.2deg gap 1.110 ring_1 eps 1.67% N +3.24 F 0.00 |g| 3.4e-08
+M6 1796 left_out 45.7deg gap 0.974 ring_1 eps 1.67% N +3.38 F 0.00 |g| 3.2e-08
+M6 1812 left_return 45.5deg gap 1.028 ring_1 eps 1.65% N +3.28 F 0.00 |g| 2.8e-08
+M6 1843 left_return 44.7deg gap 0.964 ring_1 eps 1.64% N +3.32 F 0.00 |g| 2.8e-08
+M6 1866 left_return 46.7deg gap 0.931 ring_1 eps 1.71% N +3.52 F 0.00 |g| 2.1e-08
+M6 1869 left_return 46.9deg gap 0.947 ring_1 eps 1.71% N +3.51 F 0.00 |g| 3.4e-08
+M6 1884 left_return 47.1deg gap 1.067 ring_1 eps 1.68% N +3.31 F 0.00 |g| 3.4e-08
+M6 1885 left_return 47.2deg gap 1.077 ring_1 eps 1.68% N +3.29 F 0.00 |g| 3.6e-08
+M6 2390 pitch_up 33.5deg gap 1.940 ring_1 eps 1.13% N +1.41 F 0.00 |g| 2.5e-08
+M6 2391 pitch_up_return 33.4deg gap 1.944 ring_1 eps 1.12% N +1.40 F 0.00 |g| 1.5e-08
+M6 2819 pitch_down 32.4deg gap 2.081 ring_0 eps 1.03% N +1.01 F 0.00 |g| 1.8e-08
+M6 2820 pitch_down_return 32.2deg gap 2.089 ring_0 eps 1.02% N +0.99 F 0.00 |g| 1.4e-08
+M6 3099 exit 7.8deg gap 2.993 ring_0 eps 0.26% N +0.08 F 0.00 |g| 1.3e-09
+sens 1866 {'h1p0': (0.931, True), 'h0p5': (0.978, True), 'follower_wrench': (0.57, True)}
+sens 1869 {'h1p0': (0.947, True), 'h0p5': (0.994, True), 'follower_wrench': (0.586, True)}
+sens 1860 {'h1p0': (0.953, True), 'h0p5': (0.999, True), 'follower_wrench': (0.605, True)}
+done results/coupled_M6.json 384s
+rc 0
