@@ -17,7 +17,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. The front has four U mod
 
 [Archived single-file HTML (89.4 MiB)](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/a1a3518c0746d4959204807147f7fe5f7bee9c54/reports/ASRC-500g-Design-Handover.html)
 
-[Latest engineering results](#28-november-2026) · [Prototype and assembly](#prototype) · [Bench tests to run next](nextstep/README.md) · [Reports and presentations](reports/README.md)
+[Latest engineering results](#29-november-2026) · [Prototype and assembly](#prototype) · [Bench tests to run next](nextstep/README.md) · [Reports and presentations](reports/README.md)
 
 ## Project index
 
@@ -35,18 +35,24 @@ The [full project index](docs/project_index.md) links CAD, simulation code, resu
 
 <a id="daily-updates"></a>
 
+## 29 November 2026
+
+<a id="29-november-2026--evening-report-m5-governs"></a>
+
+**Evening Report — M5 governs: crown gauge 4.18% (1.9× M6) and the NiTi rod reaches the M5 hub-ring bores in ±175° yaw.** Run: **2026-11-29 20:01:51 EST (2026-11-30 01:01:51 UTC)**, 2-hour limit. Simulation only.
+
+- **Same body, M5 loads.** The FE crop of the M5 and M6 lane STLs is identical (0.0 mm Hausdorff), so the M6 lattice + NiTi-sleeve FE model applies unchanged with M5 mission loads (FE end bend up to **80.6°**, guide force up to 27.6 N vs 7.4 N). The M6 driver reproduces the archived 2.208% / 1.476% exactly; archived M6 modes × M5 loads match the new M5 run to 4 decimals.
+- **Matched gauge screen (linear FE, 3,405 states).** M5 crown 0.5 mm gauge **4.18%** vs M6 2.21%; `ring_1` **2.37%** vs 1.48%; **1,600** M5 states exceed the 1.2% screen (M6 1,077), including the loaded startup (M5 starts at 46.9°, 1.73%) and pitch down (2.62%). Fine tier agrees within 1.3% at fixed sites (4.8% at the moving own peak). Guide wrenches add ~25% at M5 (≈ 6% at M6); station moments < 1%.
+- **Rod/bore clearance not demonstrated for M5.** The archived coupled corotational body + NiTi elastica model (M6: 0.931 mm, no contact, reproduced) puts the M5 rod on the `ring_0`/`ring_1` bore walls at ≈ 51–81° bend in the yaw phases; the gap drops below the 0.25 mm acceptance near 43°. Pitch down (64.8°) keeps 0.35 mm. Contact force, NiTi strain (3.76% at h = 1 mm) and rod force are **unresolved**: contact states do not converge at h = 0.5/0.25 mm or with follower wrenches, and the model has no bore-edge contact. Sweep: 171/171 states run, 126 converged, 17 converged contact states, 45 non-converged (all yaw, 44–81°).
+- **Next:** proper segment/edge bore contact for M5; bend redistribution with an M5 target (≤ ~40°) as well as M6 (≤ 29°); designer gate on M5 bore clearance or bend budget.
+
+No CAD, guide, rope, mass or 500 g payload change; no backbone end ferrule; no hardware data. [Evening Report](reports/daily/Evening_Report_2026_11_29.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261129/README.md) · [Next-run handoff](simulations/u4m2/lanes_20261113/evening_20261129/HANDOFF.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261129/results/evening_20261129_summary.png)
+
 ## 28 November 2026
 
 <a id="28-november-2026--evening-report-m6-crown-bend-demand"></a>
 
-**Evening Report — M6 crown: the archived 0.42 mm section result is withdrawn, corrected sections give only 4–6%, and the strain is set by M6 bend demand.** Run: **2026-11-28 20:01:43 EST (2026-11-29 01:01:43 UTC)**, 2-hour limit.
-
-- **CAD defect found.** The closeout's crown spline used unit end tangents. It overshoots the R1.50 arc by 0.006 mm and crosses it in a seam: a **30° B-Rep normal turn** and **10.3% / 12.5%** seam elements. The screen gauges missed the real shoulder hotspot, so the archived 0.42 mm model is really **2.174% (−1.5%)**, not 1.90% (−13.8%). Do not print `depth_0p42.step`.
-- **Corrected G1 sections** (analytic end tangents, zero overshoot, single valid solid): **2.085% (−5.6%)** at 0.42 mm and **2.119% (−4.0%)** at 0.70 mm. On the finer q5/0.28 mm tier: 2.201% → 2.112%. `ring_1` stays at **1.44–1.48%** in all variants, so no crown-local change can meet the 1.2% screen.
-- **Load path.** At the governing state, end rotation gives **2.07 of 2.21%**; guide wrenches give a net 0.14%. The crown gauge exceeds 1.2% above **≈ 27–29°** of M6 FE end bend; the 500 g mission reaches **47.3°**, with 935 of the 1,077 exceedances in ±175° yaw.
-- **Module bends.** U1–U4 ≤ 9°, **M5 90°**, **M6 52°**. M5 has the same PA12 body, so it is likely the most strained module and needs a matched gauge screen (next-run Priority 1).
-
-No adopted CAD, guide, rope, mass or 500 g payload change, and no backbone end ferrule. [Evening Report](reports/daily/Evening_Report_2026_11_28.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261128/README.md) · [Next-run handoff](simulations/u4m2/lanes_20261113/evening_20261128/HANDOFF.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261128/results/evening_20261128_summary.png)
+**Evening Report — M6 crown: archived 0.42 mm result withdrawn; strain set by M6 bend demand.** The closeout's 0.42 mm crown CAD had a spline seam (30° B-Rep normal turn), so its −13.8% was an artefact; corrected G1 sections give only **−4 to −6%** and `ring_1` stays at 1.44–1.48%. End rotation supplies 92–120% of the governing strain; the 0.5 mm crown gauge exceeds 1.2% above ≈ 27–29° M6 FE bend (mission 47.3°). M5 bends 90° with the same body and was flagged for a matched screen. [Evening Report](reports/daily/Evening_Report_2026_11_28.md) · [Study](simulations/u4m2/lanes_20261113/evening_20261128/README.md) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261128/HANDOFF.md)
 
 <a id="28-november-2026--engineering-closeout"></a>
 
