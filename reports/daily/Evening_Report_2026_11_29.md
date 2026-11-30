@@ -173,4 +173,4 @@ The modules also share the four mounted ribs, the ±12 mm inner guides and the N
 - **Handoff prepared:** 2026-11-29 21:20:52 EST (2026-11-30 02:20:52 UTC).
 - **Compute:** three FE solves, run sequentially (two q7 at ~75 s / 5.0 GiB; one fine at 117 s / 7.5 GiB).
 - **Coupled model:** about 40 min of CPU for the M5 sweep (2 shards) plus the key states.
-- **Publication:** the push time and commit are recorded in the follow-up commit.
+- **First push:** `77f187c` to `claude/great-goodall-1wf2yh` at **2026-11-29 21:21:01 EST (2026-11-30 02:21:01 UTC)**, 79 min 10 s into the run. It was verified with `git rev-parse origin/claude/great-goodall-1wf2yh`.
