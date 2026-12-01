@@ -244,4 +244,4 @@ This is a targeted subset, not a complete cycle. It covers the 70 stride-20 stat
 - **Interruption:** container restart at ≈ 20:37 EST. Jobs were resumed from their JSONL checkpoints.
 - **Pushes:**
   - work-in-progress checkpoint `446fe1a` at ≈ 20:38 EST (01:38 UTC);
-  - final push recorded below.
+  - report push: `2fc569c` to `claude/great-goodall-1wf2yh` at **2026-11-30 21:12:49 EST (2026-12-01 02:12:49 UTC)**, 70 min 32 s into the run. It was verified with `git rev-parse origin/claude/great-goodall-1wf2yh`.
