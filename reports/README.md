@@ -18,6 +18,7 @@ Scheduled morning and evening editions share a row for each reporting date. Thes
 
 | Date in 2026 | Subject | Read |
 |---|---|---|
+| 30 November | Evening: M5 rod/bore contact resolved with segment-to-bore and bore-edge contact. The rod bears on the facing `ring_0`/`ring_1` exit edges, up to 37.1 N; NiTi 3.40%; 70/70 yaw-subset states converge. The follower-wrench variant is unresolved. | [Evening Report](daily/Evening_Report_2026_11_30.md) |
 | 29 November | Evening: matched M5 screen — crown 0.5 mm gauge 4.18% (M6 2.21%), `ring_1` 2.37%; coupled model puts the M5 NiTi rod on the `ring_0`/`ring_1` bores in ±175° yaw (contact force unresolved) | [Evening Report](daily/Evening_Report_2026_11_29.md) |
 | 28 November | Evening: archived 0.42 mm crown CAD seam found and its −13.8% withdrawn; corrected sections −4 to −6%; M6 crown strain set by bend demand (allowable ≈ 27–29° vs 47.3°); M5 flagged | [Evening Report](daily/Evening_Report_2026_11_28.md) |
 | 27 November | Morning: coupled nonlinear M6 body and NiTi backbone; hub-strain convergence and fillet study. Evening: hub pocket in native B-Rep, arch crown governs | [Morning Report](daily/Morning_Report_2026_11_27.md) · [Hub study](daily/Hub_Strain_and_Fillet_Study_2026_11_27.md) · [Evening Report](daily/Evening_Report_2026_11_27.md) |

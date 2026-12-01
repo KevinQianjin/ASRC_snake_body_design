@@ -1,0 +1,3588 @@
+{
+ "acceptance": {
+  "895_D0": {
+   "both_converged": true,
+   "rel_change_h1_to_h05": {
+    "total_contact_force_N": 0.03883362036206371,
+    "max_niti_bending_strain": -0.023450127095944125,
+    "rod_axial_force_mean_N": 0.01512655022792604
+   },
+   "passes_5pct": true
+  },
+  "895_follower": {
+   "both_converged": false,
+   "rel_change_h1_to_h05": {
+    "total_contact_force_N": null,
+    "max_niti_bending_strain": null,
+    "rod_axial_force_mean_N": null
+   },
+   "passes_5pct": false
+  },
+  "1779_D0": {
+   "both_converged": true,
+   "rel_change_h1_to_h05": {
+    "total_contact_force_N": 0.03804377983422883,
+    "max_niti_bending_strain": -0.023406731602850804,
+    "rod_axial_force_mean_N": 0.014163653927169593
+   },
+   "passes_5pct": true
+  }
+ },
+ "groups": {
+  "acceptance_h1": [
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 6.919474415667537e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.92395989743234,
+    "min_gap_mm": -0.006234323498972794,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.455835323065834,
+    "max_niti_bending_strain": 0.033439389903044535,
+    "rod_axial_force_mean_N": 19.79894933630493,
+    "sleeve_bond_avg_shear_MPa": 0.22710635350622918,
+    "seconds": 167.468715493,
+    "ring_force_N": [
+     22.29034759858223,
+     12.165487724483604,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9653248626861317,
+      2.0714616431277526
+     ],
+     [
+      -1.8065006240797759,
+      -1.6858615513667694
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": true,
+    "exact_rot": true,
+    "converged": false,
+    "res_inf": 0.015498006587249424,
+    "lam_reached": 0.48945312500000004,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 39.60848505917294,
+    "min_gap_mm": -0.002079038583038262,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 5.255040325866356,
+    "max_niti_bending_strain": 0.021218829942984716,
+    "rod_axial_force_mean_N": -0.22786719740830047,
+    "sleeve_bond_avg_shear_MPa": 0.002613779519713711,
+    "seconds": 163.16493051399993,
+    "ring_force_N": [
+     0.0,
+     5.255040325866356,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.656802321403993,
+      -1.5323596609356602
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1779,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.947598300641403e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 81.02228893089361,
+    "min_gap_mm": -0.0059397615294292105,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.7445967422408,
+    "max_niti_bending_strain": 0.0334843166777563,
+    "rod_axial_force_mean_N": 19.83687498083579,
+    "sleeve_bond_avg_shear_MPa": 0.22754138441051983,
+    "seconds": 108.4831030859998,
+    "ring_force_N": [
+     22.465818675035504,
+     12.278778067205298,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9621511274347687,
+      2.068220175141612
+     ],
+     [
+      -1.804674829462396,
+      -1.6840401166983119
+     ],
+     null,
+     null
+    ]
+   }
+  ],
+  "acceptance_h05": [
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 0.5,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.2789769243681803e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.92395989743234,
+    "min_gap_mm": -0.007784599260442615,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.79388015125956,
+    "max_niti_bending_strain": 0.03265523195980731,
+    "rod_axial_force_mean_N": 20.09843913790071,
+    "sleeve_bond_avg_shear_MPa": 0.23054168916962228,
+    "seconds": 315.471951323,
+    "ring_force_N": [
+     23.69040847891785,
+     12.103471672341707,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9356668307308798,
+      2.042345222672719
+     ],
+     [
+      -1.7936283519823306,
+      -1.6728560937010235
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1779,
+    "h_mm": 0.5,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.5350522772905606e-06,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 81.02228893089361,
+    "min_gap_mm": -0.007821275236422176,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 36.066412531131675,
+    "max_niti_bending_strain": 0.0327005582643752,
+    "rod_axial_force_mean_N": 20.11783761306088,
+    "sleeve_bond_avg_shear_MPa": 0.2307642018334195,
+    "seconds": 199.07183811299998,
+    "ring_force_N": [
+     23.849631827005126,
+     12.21678070412655,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9320894380616411,
+      2.09200284324296
+     ],
+     [
+      -1.8451166814601971,
+      -1.6638971699374763
+     ],
+     null,
+     null
+    ]
+   }
+  ],
+  "m6_reproduction": [
+   {
+    "module": "M6",
+    "step": 1866,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.071170461334873e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 46.74148973607409,
+    "min_gap_mm": 0.9212575557996204,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.017068437886449135,
+    "rod_axial_force_mean_N": 3.522262387681361,
+    "sleeve_bond_avg_shear_MPa": 0.040402556386749576,
+    "seconds": 21.795736398999907,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M6",
+    "step": 1709,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.4043079244483465e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 47.158753447754904,
+    "min_gap_mm": 1.0985227099270984,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.016742209102030736,
+    "rod_axial_force_mean_N": 3.2365744003931805,
+    "sleeve_bond_avg_shear_MPa": 0.037125536180703564,
+    "seconds": 21.688872533999984,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M6",
+    "step": 1869,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.552713678800501e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 46.91072249271722,
+    "min_gap_mm": 0.9370694800612224,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.017075958094856517,
+    "rod_axial_force_mean_N": 3.506031244828216,
+    "sleeve_bond_avg_shear_MPa": 0.040216375008939945,
+    "seconds": 21.76783553900009,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "edge_radius": [
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.25,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.7053025658242404e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.92395989743234,
+    "min_gap_mm": -0.004685295065492423,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 32.20700700719638,
+    "max_niti_bending_strain": 0.034073326310917314,
+    "rod_axial_force_mean_N": 19.76462630927924,
+    "sleeve_bond_avg_shear_MPa": 0.22671264688186774,
+    "seconds": 185.92362225300008,
+    "ring_force_N": [
+     20.595836150793847,
+     11.611170856402536,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.8394980522719762,
+      1.9453534402254677
+     ],
+     [
+      -1.6218931137594257,
+      -1.5012784092786216
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1779,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.25,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 8.526512829121202e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 81.02228893089361,
+    "min_gap_mm": -0.004440154405600638,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 32.48680658706438,
+    "max_niti_bending_strain": 0.03411979519083766,
+    "rod_axial_force_mean_N": 19.798248231114687,
+    "sleeve_bond_avg_shear_MPa": 0.22709831139043427,
+    "seconds": 163.02491100800012,
+    "ring_force_N": [
+     20.76364796024593,
+     11.723158626818448,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.8362198987987892,
+      1.9420053817423784
+     ],
+     [
+      -1.6187786920676825,
+      -1.4981692404473959
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.5,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.274602718808977e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.92395989743233,
+    "min_gap_mm": -0.004088799019629552,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 29.874689482173352,
+    "max_niti_bending_strain": 0.03471942405028827,
+    "rod_axial_force_mean_N": 19.70788880221,
+    "sleeve_bond_avg_shear_MPa": 0.22606183212808173,
+    "seconds": 82.055924306,
+    "ring_force_N": [
+     18.823949746389076,
+     11.050739735784274,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.7133239389216046,
+      1.818894482682203
+     ],
+     [
+      -1.4427698082473253,
+      -1.322175701256573
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1779,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.5,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.5631940186722204e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 81.02228893089361,
+    "min_gap_mm": -0.004363750281017764,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 30.14998769601597,
+    "max_niti_bending_strain": 0.034767107438696036,
+    "rod_axial_force_mean_N": 19.740045885909208,
+    "sleeve_bond_avg_shear_MPa": 0.22643069402546182,
+    "seconds": 96.76387752699999,
+    "ring_force_N": [
+     18.988254272852323,
+     11.161733423163644,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.710017628335027,
+      1.8155167611262057
+     ],
+     [
+      -1.4383165997926792,
+      -1.3177285998744286
+     ],
+     null,
+     null
+    ]
+   }
+  ],
+  "penalty_x5": [
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 100000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.4210854715202004e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.92395989743234,
+    "min_gap_mm": -0.0017582445364192623,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.140825834783215,
+    "max_niti_bending_strain": 0.03344000816032477,
+    "rod_axial_force_mean_N": 19.50763758181975,
+    "sleeve_bond_avg_shear_MPa": 0.22376482516697954,
+    "seconds": 270.0616003770001,
+    "ring_force_N": [
+     21.97805670524078,
+     12.162769129542438,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9578903917936445,
+      1.9578903917936445
+     ],
+     [
+      -1.8174621879587256,
+      -1.6968367105934712
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1779,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 100000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.4152042560056088e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 81.02228893089361,
+    "min_gap_mm": -0.0017049110608884366,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.67351327790156,
+    "max_niti_bending_strain": 0.033478321154125766,
+    "rod_axial_force_mean_N": 19.55674888975798,
+    "sleeve_bond_avg_shear_MPa": 0.22432816263869684,
+    "seconds": 211.76071848100014,
+    "ring_force_N": [
+     22.34244762841918,
+     12.331065649482381,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.95712102524418,
+      2.0631447304282995
+     ],
+     [
+      -1.8143785750624675,
+      -1.6934916826967743
+     ],
+     null,
+     null
+    ]
+   }
+  ],
+  "legacy_rotation_gradient": [
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": false,
+    "converged": false,
+    "res_inf": 0.0014266396757910416,
+    "lam_reached": 0.48692626953125007,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 39.40400190855321,
+    "min_gap_mm": -0.0012181202163917826,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 3.0453005409794573,
+    "max_niti_bending_strain": 0.020499571675337686,
+    "rod_axial_force_mean_N": 5.942087074781511,
+    "sleeve_bond_avg_shear_MPa": 0.06815946163848204,
+    "seconds": 210.45900685000004,
+    "ring_force_N": [
+     0.0,
+     3.0453005409794573,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.657262284337792,
+      -1.657262284337792
+     ],
+     null,
+     null
+    ]
+   }
+  ],
+  "follower_homotopy": [
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": true,
+    "exact_rot": true,
+    "converged": false,
+    "res_inf": 0.00018524860879409744,
+    "lam_reached": 1.0,
+    "follower_mu_reached": 0.021484375,
+    "D1_rot_deg": 80.92395989743234,
+    "min_gap_mm": -0.006226597036353088,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.994642846542234,
+    "max_niti_bending_strain": 0.0333794367706207,
+    "rod_axial_force_mean_N": 19.350975599381904,
+    "sleeve_bond_avg_shear_MPa": 0.22196781407511945,
+    "seconds": 368.314247098,
+    "ring_force_N": [
+     22.499785229552565,
+     12.49485761698967,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9652534695972257,
+      2.0713430315331136
+     ],
+     [
+      -1.7836477883281738,
+      -1.6630213231873243
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 895,
+    "h_mm": 0.5,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": true,
+    "exact_rot": true,
+    "converged": false,
+    "res_inf": 1.5584489164444104e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": 0.13671875,
+    "D1_rot_deg": 80.92395989743234,
+    "min_gap_mm": -0.008266981033850151,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 39.83856451890073,
+    "max_niti_bending_strain": 0.032224482991606025,
+    "rod_axial_force_mean_N": 17.172177895513407,
+    "sleeve_bond_avg_shear_MPa": 0.1969756393314839,
+    "seconds": 482.84541356799997,
+    "ring_force_N": [
+     25.493850717884573,
+     14.344713801016159,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9409578548249573,
+      2.047413571349019
+     ],
+     [
+      -1.8342698228561258,
+      -1.6527936139925967
+     ],
+     null,
+     null
+    ]
+   }
+  ],
+  "key_states": [
+   {
+    "module": "M5",
+    "step": 1780,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.865078084980716e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.99622824683932,
+    "min_gap_mm": -0.006066417657573986,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.9785992097561,
+    "max_niti_bending_strain": 0.03349106109667322,
+    "rod_axial_force_mean_N": 19.860965907803973,
+    "sleeve_bond_avg_shear_MPa": 0.22781772243651277,
+    "seconds": 144.09755857499994,
+    "ring_force_N": [
+     22.64295414677036,
+     12.335645062985735,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9631847089152619,
+      2.0692574073540695
+     ],
+     [
+      -1.8295906910767012,
+      -1.7086933198827063
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1812,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.723216555177714e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 81.02253055527518,
+    "min_gap_mm": -0.005604876340503995,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.27393430172503,
+    "max_niti_bending_strain": 0.03356735535153191,
+    "rod_axial_force_mean_N": 20.02990264638972,
+    "sleeve_bond_avg_shear_MPa": 0.22975553267188176,
+    "seconds": 112.73527444899992,
+    "ring_force_N": [
+     22.81339821895355,
+     12.460536082771476,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9583823271373828,
+      2.064355703146708
+     ],
+     [
+      -1.8192890630285548,
+      -1.69869169908087
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1843,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.1495652074700047e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.9198729050007,
+    "min_gap_mm": -0.005675372934421663,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 37.044564347603355,
+    "max_niti_bending_strain": 0.03398014647297476,
+    "rod_axial_force_mean_N": 20.945797956546023,
+    "sleeve_bond_avg_shear_MPa": 0.24026142571448073,
+    "seconds": 147.38182690200006,
+    "ring_force_N": [
+     23.813404501558782,
+     13.231159846044577,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9395247640721422,
+      2.0451051078914997
+     ],
+     [
+      -1.8117413989650246,
+      -1.691276071202529
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1884,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.17015971041235e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 77.96413288471018,
+    "min_gap_mm": -0.006829128915500693,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 30.479151105582936,
+    "max_niti_bending_strain": 0.032897572995743724,
+    "rod_axial_force_mean_N": 18.306955282613227,
+    "sleeve_bond_avg_shear_MPa": 0.20999224693262566,
+    "seconds": 98.37583899699996,
+    "ring_force_N": [
+     19.25696976149854,
+     11.222181344084397,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.895142218918309,
+      2.002275060573228
+     ],
+     [
+      -1.7969574907028476,
+      -1.6754724957557106
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2819,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.105427357601002e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 64.77179388922728,
+    "min_gap_mm": 0.3348747665893207,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.023931745567029667,
+    "rod_axial_force_mean_N": 6.383448300928166,
+    "sleeve_bond_avg_shear_MPa": 0.07322215142805609,
+    "seconds": 36.69790279100005,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 0,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.618527782440651e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 46.855457717005955,
+    "min_gap_mm": 1.4537774078782468,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.01446976499953882,
+    "rod_axial_force_mean_N": 1.7338161514829038,
+    "sleeve_bond_avg_shear_MPa": 0.01988795754386094,
+    "seconds": 20.870315420999987,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "yaw_subset": {
+  "n": 70,
+  "converged": 70,
+  "archived_converged_same_states": 25,
+  "contact_states": 62,
+  "max_contact_force": {
+   "module": "M5",
+   "step": 1760,
+   "h_mm": 1.0,
+   "r_edge_mm": 0.0,
+   "k_l": 20000.0,
+   "follower": false,
+   "exact_rot": true,
+   "converged": true,
+   "res_inf": 1.1368683772161603e-07,
+   "lam_reached": 1.0,
+   "follower_mu_reached": null,
+   "D1_rot_deg": 80.18462879581416,
+   "min_gap_mm": -0.005742097031345317,
+   "min_gap_ring": "ring_0",
+   "total_contact_force_N": 37.146133089528455,
+   "max_niti_bending_strain": 0.03398048322486207,
+   "rod_axial_force_mean_N": 20.92917529663264,
+   "sleeve_bond_avg_shear_MPa": 0.24007075339069328,
+   "seconds": 156.03762375799988,
+   "ring_force_N": [
+    23.882679580730734,
+    13.26345350879772,
+    0.0,
+    0.0
+   ],
+   "ring_contact_z_local_mm": [
+    [
+     1.9390673359401283,
+     2.044631130215292
+    ],
+    [
+     -1.8125155588001074,
+     -1.6920535796552345
+    ],
+    null,
+    null
+   ]
+  },
+  "max_niti": {
+   "module": "M5",
+   "step": 1760,
+   "h_mm": 1.0,
+   "r_edge_mm": 0.0,
+   "k_l": 20000.0,
+   "follower": false,
+   "exact_rot": true,
+   "converged": true,
+   "res_inf": 1.1368683772161603e-07,
+   "lam_reached": 1.0,
+   "follower_mu_reached": null,
+   "D1_rot_deg": 80.18462879581416,
+   "min_gap_mm": -0.005742097031345317,
+   "min_gap_ring": "ring_0",
+   "total_contact_force_N": 37.146133089528455,
+   "max_niti_bending_strain": 0.03398048322486207,
+   "rod_axial_force_mean_N": 20.92917529663264,
+   "sleeve_bond_avg_shear_MPa": 0.24007075339069328,
+   "seconds": 156.03762375799988,
+   "ring_force_N": [
+    23.882679580730734,
+    13.26345350879772,
+    0.0,
+    0.0
+   ],
+   "ring_contact_z_local_mm": [
+    [
+     1.9390673359401283,
+     2.044631130215292
+    ],
+    [
+     -1.8125155588001074,
+     -1.6920535796552345
+    ],
+    null,
+    null
+   ]
+  },
+  "max_ring_force_N": [
+   23.882679580730734,
+   13.26345350879772,
+   0.0,
+   0.0
+  ],
+  "rows": [
+   {
+    "module": "M5",
+    "step": 580,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.260304026753147e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 38.94519184547394,
+    "min_gap_mm": 0.3852793447902597,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.015806224697173302,
+    "rod_axial_force_mean_N": 3.6220904347145586,
+    "sleeve_bond_avg_shear_MPa": 0.04154764663140137,
+    "seconds": 87.09171886500002,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 600,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.552713678800501e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 42.901417357243,
+    "min_gap_mm": 0.09310829399219733,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.017573364134316892,
+    "rod_axial_force_mean_N": 4.439172972988997,
+    "sleeve_bond_avg_shear_MPa": 0.05092009527143378,
+    "seconds": 24.424429907999865,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 620,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.331138742623807e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 46.39925321328591,
+    "min_gap_mm": -0.00018222711779147804,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.45556779447869516,
+    "max_niti_bending_strain": 0.01922580612593155,
+    "rod_axial_force_mean_N": 5.101695603758713,
+    "sleeve_bond_avg_shear_MPa": 0.05851964493610022,
+    "seconds": 142.810514701,
+    "ring_force_N": [
+     0.0,
+     0.45556779447869516,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.5709675671858168,
+      -1.5709675671858168
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 640,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.8424469828157726e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 49.29592041311025,
+    "min_gap_mm": -0.0003560422667080454,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.8901056667701135,
+    "max_niti_bending_strain": 0.020465959160994553,
+    "rod_axial_force_mean_N": 5.55744177756564,
+    "sleeve_bond_avg_shear_MPa": 0.06374733908792657,
+    "seconds": 25.241905534000125,
+    "ring_force_N": [
+     0.0,
+     0.8901056667701135,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.652337677578528,
+      -1.652337677578528
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 660,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 51.70853101655781,
+    "min_gap_mm": -0.0005270878090148923,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.3177195225372307,
+    "max_niti_bending_strain": 0.021598963006210833,
+    "rod_axial_force_mean_N": 5.9920085179163065,
+    "sleeve_bond_avg_shear_MPa": 0.06873209186847726,
+    "seconds": 98.486693473,
+    "ring_force_N": [
+     0.0,
+     1.3177195225372307,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.5737727201741138,
+      -1.5737727201741138
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 680,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.044067018568967e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 53.47807132856253,
+    "min_gap_mm": -0.0006544577935283513,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.636144483820878,
+    "max_niti_bending_strain": 0.022458207850269668,
+    "rod_axial_force_mean_N": 6.363011605129689,
+    "sleeve_bond_avg_shear_MPa": 0.072987729723062,
+    "seconds": 27.801553727000055,
+    "ring_force_N": [
+     0.0,
+     1.636144483820878,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.665810727097068,
+      -1.665810727097068
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 700,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 55.266568660573235,
+    "min_gap_mm": -0.000755944279320464,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.00116664091778,
+    "max_niti_bending_strain": 0.023442259419604365,
+    "rod_axial_force_mean_N": 6.79633275950411,
+    "sleeve_bond_avg_shear_MPa": 0.07795819485206923,
+    "seconds": 138.166842118,
+    "ring_force_N": [
+     0.0,
+     2.00116664091778,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6937456971558182,
+      -1.5696040472265596
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 720,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.6843418860808015e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 57.474708400261065,
+    "min_gap_mm": -0.0006153128976293942,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.3207599052884715,
+    "max_niti_bending_strain": 0.024542119023156967,
+    "rod_axial_force_mean_N": 7.326942405076003,
+    "sleeve_bond_avg_shear_MPa": 0.08404461992918674,
+    "seconds": 41.75759694599992,
+    "ring_force_N": [
+     0.0,
+     2.3207599052884715,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.69082370788224,
+      -1.566757744998253
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 740,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.388081068095744e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 60.38291778892853,
+    "min_gap_mm": -0.0012283819521631267,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 3.2263850228380853,
+    "max_niti_bending_strain": 0.026636319442005993,
+    "rod_axial_force_mean_N": 8.365511434103581,
+    "sleeve_bond_avg_shear_MPa": 0.09595765738589948,
+    "seconds": 392.834909781,
+    "ring_force_N": [
+     0.0,
+     3.2263850228380853,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.7108362176206686,
+      -1.5869404071273758
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 760,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 6.394884621840902e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 63.66517794363174,
+    "min_gap_mm": -0.0015127444266561652,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 4.2536675753561095,
+    "max_niti_bending_strain": 0.02912095401489275,
+    "rod_axial_force_mean_N": 9.714281282518515,
+    "sleeve_bond_avg_shear_MPa": 0.11142889259083952,
+    "seconds": 62.925734337999984,
+    "ring_force_N": [
+     0.0,
+     4.2536675753561095,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.7231817068023498,
+      -1.5995017796283089
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 780,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.5251341279927146e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 68.25371237694443,
+    "min_gap_mm": -0.0021247999657858507,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 11.76974939052397,
+    "max_niti_bending_strain": 0.030465892684846636,
+    "rod_axial_force_mean_N": 12.024870871989647,
+    "sleeve_bond_avg_shear_MPa": 0.13793280283379475,
+    "seconds": 250.026919633,
+    "ring_force_N": [
+     5.311999914464626,
+     6.457749476059344,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9359624543774423,
+      1.9359624543774423
+     ],
+     [
+      -1.7509213095353697,
+      -1.6279170331018589
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 800,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.600219475989434e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 72.46919287207734,
+    "min_gap_mm": -0.0030997546654173425,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 18.627965988082863,
+    "max_niti_bending_strain": 0.03125450598296604,
+    "rod_axial_force_mean_N": 14.16065515749449,
+    "sleeve_bond_avg_shear_MPa": 0.16243158671963892,
+    "seconds": 92.48413582399985,
+    "ring_force_N": [
+     10.54142340087587,
+     8.086542587206994,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.885213932480931,
+      1.9950593800327385
+     ],
+     [
+      -1.756776920018706,
+      -1.6341128429537468
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 820,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 8.526512829121202e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 76.85122339984841,
+    "min_gap_mm": -0.0037543447364466465,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 26.74597240743979,
+    "max_niti_bending_strain": 0.03231202674424898,
+    "rod_axial_force_mean_N": 16.89674948800381,
+    "sleeve_bond_avg_shear_MPa": 0.193816302933424,
+    "seconds": 451.02342925900007,
+    "ring_force_N": [
+     16.65315655308883,
+     10.09281585435096,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9271114641116796,
+      2.0350780147582173
+     ],
+     [
+      -1.801083878081971,
+      -1.6793652484761574
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 840,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.2151718919994892e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.7776566416156,
+    "min_gap_mm": -0.0070116194270006815,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 33.73979470566903,
+    "max_niti_bending_strain": 0.03334295076506171,
+    "rod_axial_force_mean_N": 19.565470683533764,
+    "sleeve_bond_avg_shear_MPa": 0.2244282070777631,
+    "seconds": 158.0282656060001,
+    "ring_force_N": [
+     21.806204402452927,
+     11.933590303216102,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.97344175991862,
+      2.0797810659197524
+     ],
+     [
+      -1.8246753094984418,
+      -1.7034355151541705
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 860,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.331812504723473e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.79304302205993,
+    "min_gap_mm": -0.005323604550572791,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.25952832730249,
+    "max_niti_bending_strain": 0.03366880053810079,
+    "rod_axial_force_mean_N": 20.284866008556616,
+    "sleeve_bond_avg_shear_MPa": 0.23268012217791353,
+    "seconds": 472.01059517300007,
+    "ring_force_N": [
+     22.687891403369054,
+     12.571636923933433,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9555363494929334,
+      2.0614909805283985
+     ],
+     [
+      -1.798128389971738,
+      -1.6775433500260641
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 880,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.612902735814714e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.2334016041251,
+    "min_gap_mm": -0.004830833000727841,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 36.16630972920331,
+    "max_niti_bending_strain": 0.033784553067045454,
+    "rod_axial_force_mean_N": 20.541424188988323,
+    "sleeve_bond_avg_shear_MPa": 0.2356230052486428,
+    "seconds": 141.698965671,
+    "ring_force_N": [
+     23.285795107485026,
+     12.880514621718287,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.94989866448325,
+      2.055698906363564
+     ],
+     [
+      -1.8231109451882945,
+      -1.702588824303161
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 900,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.628266943498602e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.82991881414041,
+    "min_gap_mm": -0.005722247278238446,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.20807928548293,
+    "max_niti_bending_strain": 0.03356394997076465,
+    "rod_axial_force_mean_N": 20.10443731351089,
+    "sleeve_bond_avg_shear_MPa": 0.2306104920019029,
+    "seconds": 304.639052751,
+    "ring_force_N": [
+     22.801337135813437,
+     12.406742149669492,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9596055840427007,
+      2.065597615417146
+     ],
+     [
+      -1.8277599272202116,
+      -1.707177395767301
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 920,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.1368683772161603e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.73360129246394,
+    "min_gap_mm": -0.005225734598591103,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.89456198404566,
+    "max_niti_bending_strain": 0.03367982116250452,
+    "rod_axial_force_mean_N": 20.398914896165156,
+    "sleeve_bond_avg_shear_MPa": 0.2339883343737356,
+    "seconds": 135.07000109599994,
+    "ring_force_N": [
+     23.284523353341616,
+     12.610038630704041,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.954073735181379,
+      2.0599248014080875
+     ],
+     [
+      -1.8481206014284575,
+      -1.7275924404779621
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 940,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.482493545931447e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.48067358964403,
+    "min_gap_mm": -0.00538947329133288,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.725970419288196,
+    "max_niti_bending_strain": 0.03366849348797118,
+    "rod_axial_force_mean_N": 20.296770194170858,
+    "sleeve_bond_avg_shear_MPa": 0.23281667064522812,
+    "seconds": 344.247609144,
+    "ring_force_N": [
+     23.054101280508092,
+     12.671869138780101,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.955840757133232,
+      2.0617586114219444
+     ],
+     [
+      -1.8418492143671494,
+      -1.7212959297188615
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 960,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.2789769243681803e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.8364121321432,
+    "min_gap_mm": -0.005193889374862093,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 36.59165480101282,
+    "max_niti_bending_strain": 0.03390778652992591,
+    "rod_axial_force_mean_N": 20.813154636430593,
+    "sleeve_bond_avg_shear_MPa": 0.23873992372785072,
+    "seconds": 146.6626734450001,
+    "ring_force_N": [
+     23.518078657790728,
+     13.073576143222096,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9435721651981648,
+      2.0492478466819986
+     ],
+     [
+      -1.8034620926884577,
+      -1.6829718176027733
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 980,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.5631940186722204e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.92224395562438,
+    "min_gap_mm": -0.0047950262510869646,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.99804935559617,
+    "max_niti_bending_strain": 0.033778174752643234,
+    "rod_axial_force_mean_N": 20.57593785564723,
+    "sleeve_bond_avg_shear_MPa": 0.23601889862903855,
+    "seconds": 269.92039097500003,
+    "ring_force_N": [
+     23.244291965985408,
+     12.753757389610763,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9496388932681685,
+      2.055433500089694
+     ],
+     [
+      -1.8190924131760302,
+      -1.698566068347376
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1000,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.021296753833667e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 78.04570714883727,
+    "min_gap_mm": -0.0064698953785680136,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 30.34357235347048,
+    "max_niti_bending_strain": 0.032838063946857496,
+    "rod_axial_force_mean_N": 18.222758814314133,
+    "sleeve_bond_avg_shear_MPa": 0.2090264606896937,
+    "seconds": 112.70758826899987,
+    "ring_force_N": [
+     19.224332043236465,
+     11.119240310234016,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.8988281987173148,
+      2.006022766399823
+     ],
+     [
+      -1.825980315444395,
+      -1.7044954211704775
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1020,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.094619837109349e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 73.87802180917097,
+    "min_gap_mm": -0.005100642803161359,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 21.670676383207045,
+    "max_niti_bending_strain": 0.03166211599339668,
+    "rod_axial_force_mean_N": 15.158224147823386,
+    "sleeve_bond_avg_shear_MPa": 0.17387432804475852,
+    "seconds": 137.46778531100006,
+    "ring_force_N": [
+     12.751607007903397,
+     8.91906937530365,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9701567944976384,
+      1.9701567944976384
+     ],
+     [
+      -1.758849945899789,
+      -1.6363483546243978
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1040,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.77323627687565e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 69.6763628214472,
+    "min_gap_mm": -0.0028832448386427734,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 14.37157067289356,
+    "max_niti_bending_strain": 0.030787204127826127,
+    "rod_axial_force_mean_N": 12.737855949524443,
+    "sleeve_bond_avg_shear_MPa": 0.14611118837905032,
+    "seconds": 74.7548821360001,
+    "ring_force_N": [
+     7.208112096606933,
+     7.163458576286627,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.915470825583821,
+      1.915470825583821
+     ],
+     [
+      -1.7661159731965497,
+      -1.6432451068223877
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1060,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 8.028271203386339e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 65.05959857940344,
+    "min_gap_mm": -0.0017337201510168043,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 5.897617937164139,
+    "max_niti_bending_strain": 0.029808473267929275,
+    "rod_axial_force_mean_N": 10.400931406714301,
+    "sleeve_bond_avg_shear_MPa": 0.11930519972168083,
+    "seconds": 70.79091441000003,
+    "ring_force_N": [
+     1.0057834050858363,
+     4.8918345320783025,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.862823901856093,
+      1.862823901856093
+     ],
+     [
+      -1.7076697968157122,
+      -1.5840833137311894
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1080,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 6.465509017061777e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 61.3907322970197,
+    "min_gap_mm": -0.0007442157125427951,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 3.5794218890541596,
+    "max_niti_bending_strain": 0.027422945164413532,
+    "rod_axial_force_mean_N": 8.788985007728916,
+    "sleeve_bond_avg_shear_MPa": 0.10081516459391834,
+    "seconds": 60.44867353900008,
+    "ring_force_N": [
+     0.0,
+     3.5794218890541596,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.706202216916042,
+      -1.5823684330170085
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1100,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.6843418860808015e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 58.33618612845482,
+    "min_gap_mm": -0.0009505132344644895,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.5843610161116772,
+    "max_niti_bending_strain": 0.025153104296083566,
+    "rod_axial_force_mean_N": 7.607640274376078,
+    "sleeve_bond_avg_shear_MPa": 0.08726440035545482,
+    "seconds": 70.51052631899995,
+    "ring_force_N": [
+     0.0,
+     2.5843610161116772,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.7019743744802298,
+      -1.5779567037282678
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1120,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.7908510825145356e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 55.96046007331817,
+    "min_gap_mm": -0.0008733569370761307,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.1833923426903272,
+    "max_niti_bending_strain": 0.023875553200963105,
+    "rod_axial_force_mean_N": 6.996517796180243,
+    "sleeve_bond_avg_shear_MPa": 0.08025444264450447,
+    "seconds": 40.13050625000005,
+    "ring_force_N": [
+     0.0,
+     2.1833923426903272,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6313111820045154,
+      -1.6313111820045154
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1140,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.6843418860808015e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 54.04675603040686,
+    "min_gap_mm": -0.0005038764381000149,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.7891169867903494,
+    "max_niti_bending_strain": 0.022817423518556375,
+    "rod_axial_force_mean_N": 6.510916392677861,
+    "sleeve_bond_avg_shear_MPa": 0.0746842903028997,
+    "seconds": 40.162341019999985,
+    "ring_force_N": [
+     0.0,
+     1.7891169867903494,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6837785962595013,
+      -1.559589290836683
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1160,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.373956168952532e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 52.38146265909682,
+    "min_gap_mm": -0.0005968959662085993,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.492239915521498,
+    "max_niti_bending_strain": 0.02198786819985879,
+    "rod_axial_force_mean_N": 6.149088282269771,
+    "sleeve_bond_avg_shear_MPa": 0.07053389518066204,
+    "seconds": 26.54052296399982,
+    "ring_force_N": [
+     0.0,
+     1.492239915521498,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6128288433298115,
+      -1.6128288433298115
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1180,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 50.117811337137546,
+    "min_gap_mm": -0.00023419663151968972,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.1017083561602443,
+    "max_niti_bending_strain": 0.020931566390793226,
+    "rod_axial_force_mean_N": 5.733664125864538,
+    "sleeve_bond_avg_shear_MPa": 0.06576871983135225,
+    "seconds": 32.267182177999985,
+    "ring_force_N": [
+     0.0,
+     1.1017083561602443,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6733453532179414,
+      -1.5489605873184604
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1200,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 47.46036848663,
+    "min_gap_mm": -0.00032918712237539616,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.8229678059384902,
+    "max_niti_bending_strain": 0.01991171592241225,
+    "rod_axial_force_mean_N": 5.356909351988629,
+    "sleeve_bond_avg_shear_MPa": 0.061447106527148986,
+    "seconds": 26.041208049000033,
+    "ring_force_N": [
+     0.0,
+     0.8229678059384902,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6217855974240982,
+      -1.6217855974240982
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1220,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.552713678800501e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 44.05677485494244,
+    "min_gap_mm": -3.9898489746059695e-05,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.09974622436514924,
+    "max_niti_bending_strain": 0.018235493635312346,
+    "rod_axial_force_mean_N": 4.754443177060942,
+    "sleeve_bond_avg_shear_MPa": 0.05453644203811058,
+    "seconds": 50.664505697000095,
+    "ring_force_N": [
+     0.0,
+     0.09974622436514924,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6508663364597211,
+      -1.6508663364597211
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1240,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 2.4868995751603507e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 40.2308380657346,
+    "min_gap_mm": 0.24261797197124257,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.01650243473806316,
+    "rod_axial_force_mean_N": 3.9595138475708507,
+    "sleeve_bond_avg_shear_MPa": 0.045418104582465604,
+    "seconds": 19.61712263200002,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1460,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.019806626980426e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 38.10605947377539,
+    "min_gap_mm": 0.4069119620086673,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.015525398197373788,
+    "rod_axial_force_mean_N": 3.444574838219691,
+    "sleeve_bond_avg_shear_MPa": 0.03951143152091023,
+    "seconds": 26.87835101600001,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1480,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 2.9616042951374766e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 42.13572140292071,
+    "min_gap_mm": 0.10175040111959899,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.017339089972901057,
+    "rod_axial_force_mean_N": 4.270461733619901,
+    "sleeve_bond_avg_shear_MPa": 0.048984871653361586,
+    "seconds": 23.724733554000068,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1500,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.5583310065721037e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 45.76662011291004,
+    "min_gap_mm": -0.00019758512578904597,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.49396281447261486,
+    "max_niti_bending_strain": 0.019082294392828086,
+    "rod_axial_force_mean_N": 4.963096430761576,
+    "sleeve_bond_avg_shear_MPa": 0.05692982558540162,
+    "seconds": 55.703221737000035,
+    "ring_force_N": [
+     0.0,
+     0.49396281447261486,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6544819570475815,
+      -1.6544819570475815
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1520,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 48.73771711166118,
+    "min_gap_mm": -0.0003901257463683194,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.9753143659207986,
+    "max_niti_bending_strain": 0.02038657973909332,
+    "rod_axial_force_mean_N": 5.423355236175107,
+    "sleeve_bond_avg_shear_MPa": 0.06220928244905093,
+    "seconds": 23.176780963000056,
+    "ring_force_N": [
+     0.0,
+     0.9753143659207986,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.5831985901296346,
+      -1.5831985901296346
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1540,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.552713678800501e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 51.256029050507195,
+    "min_gap_mm": -0.0004966364040028814,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.4222958530879093,
+    "max_niti_bending_strain": 0.021556018638559753,
+    "rod_axial_force_mean_N": 5.875038363543767,
+    "sleeve_bond_avg_shear_MPa": 0.06739037091261334,
+    "seconds": 38.51617496799997,
+    "ring_force_N": [
+     0.0,
+     1.4222958530879093,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6725419780055073,
+      -1.548188609644517
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1560,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.373262558170609e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 53.145444691917604,
+    "min_gap_mm": -0.0007072299998289733,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.7680749995724336,
+    "max_niti_bending_strain": 0.0224812356798745,
+    "rod_axial_force_mean_N": 6.241257750928358,
+    "sleeve_bond_avg_shear_MPa": 0.07159113673303448,
+    "seconds": 31.542227956000033,
+    "ring_force_N": [
+     0.0,
+     1.7680749995724336,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.566782478439528,
+      -1.566782478439528
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1580,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 6.24036999852251e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 54.88337231189565,
+    "min_gap_mm": -0.0007757392596622337,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.9393481491555842,
+    "max_niti_bending_strain": 0.02319077861547882,
+    "rod_axial_force_mean_N": 6.556572941976617,
+    "sleeve_bond_avg_shear_MPa": 0.07520799952851526,
+    "seconds": 45.778704367000046,
+    "ring_force_N": [
+     0.0,
+     1.9393481491555842,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6472905278032235,
+      -1.6472905278032235
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1600,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.105427357601002e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 56.99936683764661,
+    "min_gap_mm": -0.0009665553120059567,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.4163882800148917,
+    "max_niti_bending_strain": 0.024446330532724447,
+    "rod_axial_force_mean_N": 7.14119475585506,
+    "sleeve_bond_avg_shear_MPa": 0.08191397801630655,
+    "seconds": 45.73227508199989,
+    "ring_force_N": [
+     0.0,
+     2.4163882800148917,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.5812818373643527,
+      -1.5812818373643527
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1620,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 59.783475885195664,
+    "min_gap_mm": -0.0010413210704421916,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 3.223245340231307,
+    "max_niti_bending_strain": 0.026356157642472365,
+    "rod_axial_force_mean_N": 8.125701111056394,
+    "sleeve_bond_avg_shear_MPa": 0.09320688273239143,
+    "seconds": 69.00220943499994,
+    "ring_force_N": [
+     0.0,
+     3.223245340231307,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.695173180474097,
+      -1.5712452057755506
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1640,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.6843418860808015e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 62.895745227344584,
+    "min_gap_mm": -0.0016142618782454266,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 4.105005651180227,
+    "max_niti_bending_strain": 0.028577275800724073,
+    "rod_axial_force_mean_N": 9.29375082461026,
+    "sleeve_bond_avg_shear_MPa": 0.10660514476404334,
+    "seconds": 81.73440433399992,
+    "ring_force_N": [
+     0.0,
+     4.105005651180227,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.7223962299415596,
+      -1.5986627229001782
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1660,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 8.526512829121202e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 67.1895827397316,
+    "min_gap_mm": -0.0015633059978599206,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 9.920282086323395,
+    "max_niti_bending_strain": 0.03026116347366042,
+    "rod_axial_force_mean_N": 11.417834764195222,
+    "sleeve_bond_avg_shear_MPa": 0.13096971835157872,
+    "seconds": 88.71032048200004,
+    "ring_force_N": [
+     3.908264994649802,
+     6.012017091673593,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9486640842863527,
+      1.9486640842863527
+     ],
+     [
+      -1.731794061345277,
+      -1.6085226348500312
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1680,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.105427357601002e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 71.73167575911887,
+    "min_gap_mm": -0.002863054286226352,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 17.887842396461362,
+    "max_niti_bending_strain": 0.031214890402152244,
+    "rod_axial_force_mean_N": 13.873654552194767,
+    "sleeve_bond_avg_shear_MPa": 0.15913950996260703,
+    "seconds": 70.04595484400011,
+    "ring_force_N": [
+     9.843461790912873,
+     8.04438060554849,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.8882310132391396,
+      1.9982304857640505
+     ],
+     [
+      -1.7378156518861583,
+      -1.6151012891276209
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1700,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.670011635680757e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 76.08136094108082,
+    "min_gap_mm": -0.004217856880414428,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 25.78177440005429,
+    "max_niti_bending_strain": 0.032231406808100986,
+    "rod_axial_force_mean_N": 16.539739430640623,
+    "sleeve_bond_avg_shear_MPa": 0.18972117389826204,
+    "seconds": 145.36095056199997,
+    "ring_force_N": [
+     15.803806681426492,
+     9.977967718627799,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9324039477988084,
+      2.040575343774914
+     ],
+     [
+      -1.7763959640136553,
+      -1.654601703228066
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1720,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.000462952712951e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.41820854803628,
+    "min_gap_mm": -0.0072073529465142006,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 33.38167696823635,
+    "max_niti_bending_strain": 0.033315956487529955,
+    "rod_axial_force_mean_N": 19.42511661437226,
+    "sleeve_bond_avg_shear_MPa": 0.2228182579685656,
+    "seconds": 160.5854697970001,
+    "ring_force_N": [
+     21.4664431702126,
+     11.915233798023745,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9756306499647935,
+      2.082054031880882
+     ],
+     [
+      -1.8135145575590645,
+      -1.6922433099091483
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1740,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 6.741744940086392e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.86899330564205,
+    "min_gap_mm": -0.004809639646650821,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.966571366954625,
+    "max_niti_bending_strain": 0.03377913236273606,
+    "rod_axial_force_mean_N": 20.53033221440453,
+    "sleeve_bond_avg_shear_MPa": 0.23549577335072136,
+    "seconds": 123.34547449800004,
+    "ring_force_N": [
+     23.170930407520572,
+     12.79564095943405,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.949804402302765,
+      2.0556156263720937
+     ],
+     [
+      -1.8147842247529078,
+      -1.6942460097256489
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1760,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.1368683772161603e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.18462879581416,
+    "min_gap_mm": -0.005742097031345317,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 37.146133089528455,
+    "max_niti_bending_strain": 0.03398048322486207,
+    "rod_axial_force_mean_N": 20.92917529663264,
+    "sleeve_bond_avg_shear_MPa": 0.24007075339069328,
+    "seconds": 156.03762375799988,
+    "ring_force_N": [
+     23.882679580730734,
+     13.26345350879772,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9390673359401283,
+      2.044631130215292
+     ],
+     [
+      -1.8125155588001074,
+      -1.6920535796552345
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1780,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.865078084980716e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.99622824683932,
+    "min_gap_mm": -0.006066417657573986,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 34.9785992097561,
+    "max_niti_bending_strain": 0.03349106109667322,
+    "rod_axial_force_mean_N": 19.860965907803973,
+    "sleeve_bond_avg_shear_MPa": 0.22781772243651277,
+    "seconds": 166.2539644090001,
+    "ring_force_N": [
+     22.64295414677036,
+     12.335645062985735,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9631847089152619,
+      2.0692574073540695
+     ],
+     [
+      -1.8295906910767012,
+      -1.7086933198827063
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1800,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.330545842392894e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.81445398970703,
+    "min_gap_mm": -0.004966784172381389,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 36.141730193846,
+    "max_niti_bending_strain": 0.03371905258317198,
+    "rod_axial_force_mean_N": 20.457302003772504,
+    "sleeve_bond_avg_shear_MPa": 0.23465807107921655,
+    "seconds": 114.92380640100009,
+    "ring_force_N": [
+     23.458634884372657,
+     12.683095309473348,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9512688597762493,
+      2.0570553610782234
+     ],
+     [
+      -1.8489519008187474,
+      -1.728433011149227
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1820,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 9.947598300641403e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 80.69409586541964,
+    "min_gap_mm": -0.005325297253258698,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 35.684539215513404,
+    "max_niti_bending_strain": 0.03365353156670024,
+    "rod_axial_force_mean_N": 20.21068128084438,
+    "sleeve_bond_avg_shear_MPa": 0.23182917687216012,
+    "seconds": 124.36046385300006,
+    "ring_force_N": [
+     23.033688738951952,
+     12.650850476561452,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.955231810419583,
+      2.0611399615259742
+     ],
+     [
+      -1.8317864883534802,
+      -1.711216447185424
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1840,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.2789769243681803e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.97328066909493,
+    "min_gap_mm": -0.005140257948671567,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 36.73182532248503,
+    "max_niti_bending_strain": 0.0338969407620966,
+    "rod_axial_force_mean_N": 20.758716481793837,
+    "sleeve_bond_avg_shear_MPa": 0.2381154839870766,
+    "seconds": 134.64580373900003,
+    "ring_force_N": [
+     23.630551406547482,
+     13.101273915937545,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.944415487870584,
+      2.05009731908825
+     ],
+     [
+      -1.834535557404788,
+      -1.7140452472548209
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1860,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 1.1476380912256445e-07,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 79.9507315754702,
+    "min_gap_mm": -0.004847922584642506,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 36.33700951764243,
+    "max_niti_bending_strain": 0.03383296357115325,
+    "rod_axial_force_mean_N": 20.685084707115994,
+    "sleeve_bond_avg_shear_MPa": 0.23727088139906888,
+    "seconds": 127.5628144210001,
+    "ring_force_N": [
+     23.456245178563535,
+     12.880764339078894,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9469720518254827,
+      2.0527035031167875
+     ],
+     [
+      -1.8269790314771042,
+      -1.7064731971342122
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1880,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.589916606320912e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 78.5824115978263,
+    "min_gap_mm": -0.008102723480275298,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 31.83115368309492,
+    "max_niti_bending_strain": 0.03311000143799672,
+    "rod_axial_force_mean_N": 18.824376922551217,
+    "sleeve_bond_avg_shear_MPa": 0.2159273973224524,
+    "seconds": 101.62148155800014,
+    "ring_force_N": [
+     20.256808700688243,
+     11.574344982406679,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9889857251324463,
+      1.9889857251324463
+     ],
+     [
+      -1.802845784442364,
+      -1.6814612035657122
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1900,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 8.483625890676194e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 74.59241854940927,
+    "min_gap_mm": -0.0055597251229382305,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 23.355326720457644,
+    "max_niti_bending_strain": 0.03193193878725154,
+    "rod_axial_force_mean_N": 15.629485359098808,
+    "sleeve_bond_avg_shear_MPa": 0.17927998939697168,
+    "seconds": 105.47502907499984,
+    "ring_force_N": [
+     13.899312807345575,
+     9.456013913112068,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9520223376138663,
+      1.9520223376138663
+     ],
+     [
+      -1.7713405799235638,
+      -1.6491627861728004
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1920,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 7.504117149892409e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 70.63890512933745,
+    "min_gap_mm": -0.0025737681671875734,
+    "min_gap_ring": "ring_0",
+    "total_contact_force_N": 16.091623852190224,
+    "max_niti_bending_strain": 0.031005279181649727,
+    "rod_axial_force_mean_N": 13.208735680993042,
+    "sleeve_bond_avg_shear_MPa": 0.151512473918871,
+    "seconds": 83.18598576,
+    "ring_force_N": [
+     8.45699274516811,
+     7.6346311070221144,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.9013645771011987,
+      2.0117646473488717
+     ],
+     [
+      -1.7601922233310385,
+      -1.637396213861143
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1940,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.6843418860808015e-08,
+    "lam_reached": 1.0,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 66.07357853882874,
+    "min_gap_mm": -0.0011354500577317461,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 7.9003131145160665,
+    "max_niti_bending_strain": 0.030034814285822158,
+    "rod_axial_force_mean_N": 10.84790233626577,
+    "sleeve_bond_avg_shear_MPa": 0.12443223632395078,
+    "seconds": 67.88469332199998,
+    "ring_force_N": [
+     2.4280136438985527,
+     5.472299470617513,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     [
+      1.8502488839799955,
+      1.9630166873091806
+     ],
+     [
+      -1.72133700773127,
+      -1.5978194363332432
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1960,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.834717876571858e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 62.112314640652535,
+    "min_gap_mm": -0.0008040528217881926,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 3.8701163972394226,
+    "max_niti_bending_strain": 0.02798547398470572,
+    "rod_axial_force_mean_N": 8.97930410856925,
+    "sleeve_bond_avg_shear_MPa": 0.10299824392102061,
+    "seconds": 64.05016451100005,
+    "ring_force_N": [
+     0.0,
+     3.8701163972394226,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.7085671881782027,
+      -1.5847773692963603
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 1980,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.602919290164209e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 58.98863677289606,
+    "min_gap_mm": -0.0007385742816556906,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.8183736491526274,
+    "max_niti_bending_strain": 0.02559766926435335,
+    "rod_axial_force_mean_N": 7.712116606395354,
+    "sleeve_bond_avg_shear_MPa": 0.08846280934118296,
+    "seconds": 45.97017059999985,
+    "ring_force_N": [
+     0.0,
+     2.8183736491526274,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6999805249222397,
+      -1.5759929135075954
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2000,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.197442310920451e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 56.47815320960765,
+    "min_gap_mm": -0.0008016530676274725,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 2.3763922251557337,
+    "max_niti_bending_strain": 0.02422517085554023,
+    "rod_axial_force_mean_N": 7.031494721799373,
+    "sleeve_bond_avg_shear_MPa": 0.0806556498954192,
+    "seconds": 40.979382429,
+    "ring_force_N": [
+     0.0,
+     2.3763922251557337,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6963387944030708,
+      -1.5722477876583867
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2020,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.719023477013252e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 54.471238577000115,
+    "min_gap_mm": -0.0007902891819544511,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.9757229548861275,
+    "max_niti_bending_strain": 0.023108605521279173,
+    "rod_axial_force_mean_N": 6.516354321687852,
+    "sleeve_bond_avg_shear_MPa": 0.07474666675566533,
+    "seconds": 33.006361476000166,
+    "ring_force_N": [
+     0.0,
+     1.9757229548861275,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6430627274226375,
+      -1.6430627274226375
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2040,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 6.039613253960852e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 52.76700759720433,
+    "min_gap_mm": -0.0005283722372921851,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.6454480221180654,
+    "max_niti_bending_strain": 0.02223792303455509,
+    "rod_axial_force_mean_N": 6.132114944282044,
+    "sleeve_bond_avg_shear_MPa": 0.07033920035965187,
+    "seconds": 30.36533134499996,
+    "ring_force_N": [
+     0.0,
+     1.6454480221180654,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6807226107902487,
+      -1.55640641116662
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2060,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 5.6843418860808015e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 50.79154871822001,
+    "min_gap_mm": -0.0004723281966021453,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.4860510016339084,
+    "max_niti_bending_strain": 0.021508176931052586,
+    "rod_axial_force_mean_N": 5.861478417566532,
+    "sleeve_bond_avg_shear_MPa": 0.0672348298365531,
+    "seconds": 25.753584155999988,
+    "ring_force_N": [
+     0.0,
+     1.4860510016339084,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6731758879198366,
+      -1.5488219360652078
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2080,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.263256414560601e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 48.09093092339164,
+    "min_gap_mm": -0.00040499916405678515,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 1.0124979101419627,
+    "max_niti_bending_strain": 0.020261278289693475,
+    "rod_axial_force_mean_N": 5.384774300551562,
+    "sleeve_bond_avg_shear_MPa": 0.06176673494536824,
+    "seconds": 26.404088998000134,
+    "ring_force_N": [
+     0.0,
+     1.0124979101419627,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.5821957419835786,
+      -1.5821957419835786
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2100,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.552713678800501e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 44.84829798319065,
+    "min_gap_mm": -0.00013633741645657782,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.34084354114144455,
+    "max_niti_bending_strain": 0.01867792261228768,
+    "rod_axial_force_mean_N": 4.81945800283917,
+    "sleeve_bond_avg_shear_MPa": 0.0552822028234701,
+    "seconds": 37.58586467400005,
+    "ring_force_N": [
+     0.0,
+     0.34084354114144455,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     [
+      -1.6308358529206972,
+      -1.6308358529206972
+     ],
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2120,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 3.552713678800501e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 41.1333519823215,
+    "min_gap_mm": 0.16149161234954412,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.01693024814332468,
+    "rod_axial_force_mean_N": 4.086647796043334,
+    "sleeve_bond_avg_shear_MPa": 0.0468764106245691,
+    "seconds": 22.064032595999834,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2140,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 2.8421709430404007e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 37.070538642102406,
+    "min_gap_mm": 0.4301244896790425,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.015208329580477012,
+    "rod_axial_force_mean_N": 3.336455546400022,
+    "sleeve_bond_avg_shear_MPa": 0.03827123550385111,
+    "seconds": 19.68858027300007,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "module": "M5",
+    "step": 2820,
+    "h_mm": 1.0,
+    "r_edge_mm": 0.0,
+    "k_l": 20000.0,
+    "follower": false,
+    "exact_rot": true,
+    "converged": true,
+    "res_inf": 4.5659514391616085e-08,
+    "lam_reached": 0.9999999999999999,
+    "follower_mu_reached": null,
+    "D1_rot_deg": 64.60647311807529,
+    "min_gap_mm": 0.3493402683942849,
+    "min_gap_ring": "ring_1",
+    "total_contact_force_N": 0.0,
+    "max_niti_bending_strain": 0.023837554822409263,
+    "rod_axial_force_mean_N": 6.327080512471285,
+    "sleeve_bond_avg_shear_MPa": 0.07257557757839332,
+    "seconds": 34.503901354999925,
+    "ring_force_N": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ring_contact_z_local_mm": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ]
+ }
+}
