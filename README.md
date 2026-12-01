@@ -17,7 +17,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. The front has four U mod
 
 [Archived single-file HTML (89.4 MiB)](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/a1a3518c0746d4959204807147f7fe5f7bee9c54/reports/ASRC-500g-Design-Handover.html)
 
-[Latest engineering results](#29-november-2026) · [Prototype and assembly](#prototype) · [Bench tests to run next](nextstep/README.md) · [Reports and presentations](reports/README.md)
+[Latest engineering results](#30-november-2026) · [Prototype and assembly](#prototype) · [Bench tests to run next](nextstep/README.md) · [Reports and presentations](reports/README.md)
 
 ## Project index
 
@@ -35,18 +35,41 @@ The [full project index](docs/project_index.md) links CAD, simulation code, resu
 
 <a id="daily-updates"></a>
 
+## 30 November 2026
+
+<a id="30-november-2026--evening-report-m5-bore-edge-contact-resolved"></a>
+
+**Evening Report — M5 rod/bore contact resolved: the NiTi rod bears on the facing hub-ring bore edges with up to 37 N.** Run: **2026-11-30 20:02:17 EST (2026-12-01 01:02:17 UTC)**, 2-hour limit. Simulation only.
+
+- **New contact model.** The archived coupled body + NiTi rod model penalised only rod nodes inside a bore band. It had no bore edge, so its M5 contact states did not converge.
+  - `edge_contact.py` adds segment-to-ring-solid contact covering wall, exit edge and face, plus exact ring-rotation torques, a central-difference Hessian and energy-Newton continuation.
+  - It reproduces the archived M6 equilibrium to 1e-8 mm (gap 0.931 mm within the band; 0.921 mm including the exit edge).
+- **Handoff acceptance passed (D0-frame wrenches).** M5 states 895 and 1,779 converge at h = 1.0 and 0.5 mm. Contact force, NiTi strain and rod force change by ≤ 3.9%.
+  - At about 81°: Σ\|F\| ≈ 35 N (`ring_0` ≈ 23 N with ≈ 12 N axial, `ring_1` ≈ 12 N), NiTi **3.3–3.4%** (the archive's 3.76% was an edge artefact), rod force ≈ +20 N.
+  - Sensitivities: the penalty ×5 changes the force by −0.9%; a 0.25/0.5 mm bore-edge fillet (CAD-unverified) changes it by −6.5% / −13%.
+- **Targeted yaw subset (70 states, not a full cycle): 70/70 converge** (archived 25/70).
+  - Contact starts at **44.1°** M5 bend (`ring_1`), and `ring_0` engages from 65.1°.
+  - Maxima: **37.1 N**, NiTi 3.40%, rod force +20.9 N.
+  - Startup (1.45 mm) and pitch down (0.34 mm) stay clear.
+- **Open:**
+  - the follower-wrench variant does not converge (the homotopy stalls at μ ≤ 0.14);
+  - the edge loads are not yet in the ring strain screen, so the 29 Nov `ring_1`/crown gauges are unconservative for M5.
+- **Next:**
+  1. ring/crown gauges with the edge loads;
+  2. bend redistribution to M5 ≤ ~40°;
+  3. follower resolution, then the bore-edge/bore-size designer gate.
+
+No CAD, guide, rope, mass or 500 g payload change; no backbone end ferrule; no hardware data. [Evening Report](reports/daily/Evening_Report_2026_11_30.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261130/README.md) · [Next-run handoff](simulations/u4m2/lanes_20261113/evening_20261130/HANDOFF.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261130/results/evening_20261130_summary.png)
+
 ## 29 November 2026
 
 <a id="29-november-2026--evening-report-m5-governs"></a>
 
-**Evening Report — M5 governs: crown gauge 4.18% (1.9× M6) and the NiTi rod reaches the M5 hub-ring bores in ±175° yaw.** Run: **2026-11-29 20:01:51 EST (2026-11-30 01:01:51 UTC)**, 2-hour limit. Simulation only.
+**Evening Report — M5 governs: crown gauge 4.18% (1.9× M6), and the NiTi rod reaches the M5 hub-ring bores in ±175° yaw.**
+- M5 crown 0.5 mm gauge 4.18% vs M6 2.21%; `ring_1` 2.37%. 1,600 states exceed 1.2%.
+- The archived coupled model put the M5 rod on the `ring_0`/`ring_1` bores at ≈ 51–81° yaw bend, with the force unresolved (resolved on 30 Nov).
 
-- **Same body, M5 loads.** The FE crop of the M5 and M6 lane STLs is identical (0.0 mm Hausdorff), so the M6 lattice + NiTi-sleeve FE model applies unchanged with M5 mission loads (FE end bend up to **80.6°**, guide force up to 27.6 N vs 7.4 N). The M6 driver reproduces the archived 2.208% / 1.476% exactly; archived M6 modes × M5 loads match the new M5 run to 4 decimals.
-- **Matched gauge screen (linear FE, 3,405 states).** M5 crown 0.5 mm gauge **4.18%** vs M6 2.21%; `ring_1` **2.37%** vs 1.48%; **1,600** M5 states exceed the 1.2% screen (M6 1,077), including the loaded startup (M5 starts at 46.9°, 1.73%) and pitch down (2.62%). Fine tier agrees within 1.3% at fixed sites (4.8% at the moving own peak). Guide wrenches add ~25% at M5 (≈ 6% at M6); station moments < 1%.
-- **Rod/bore clearance not demonstrated for M5.** The archived coupled corotational body + NiTi elastica model (M6: 0.931 mm, no contact, reproduced) puts the M5 rod on the `ring_0`/`ring_1` bore walls at ≈ 51–81° bend in the yaw phases; the gap drops below the 0.25 mm acceptance near 43°. Pitch down (64.8°) keeps 0.35 mm. Contact force, NiTi strain (3.76% at h = 1 mm) and rod force are **unresolved**: contact states do not converge at h = 0.5/0.25 mm or with follower wrenches, and the model has no bore-edge contact. Sweep: 171/171 states run, 126 converged, 17 converged contact states, 45 non-converged (all yaw, 44–81°).
-- **Next:** proper segment/edge bore contact for M5; bend redistribution with an M5 target (≤ ~40°) as well as M6 (≤ 29°); designer gate on M5 bore clearance or bend budget.
-
-No CAD, guide, rope, mass or 500 g payload change; no backbone end ferrule; no hardware data. [Evening Report](reports/daily/Evening_Report_2026_11_29.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261129/README.md) · [Next-run handoff](simulations/u4m2/lanes_20261113/evening_20261129/HANDOFF.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261129/results/evening_20261129_summary.png)
+[Evening Report](reports/daily/Evening_Report_2026_11_29.md) · [Study](simulations/u4m2/lanes_20261113/evening_20261129/README.md) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261129/HANDOFF.md)
 
 ## 28 November 2026
 

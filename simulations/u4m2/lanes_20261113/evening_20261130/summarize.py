@@ -46,7 +46,7 @@ for s in (895, 1779):
         b = [r for r in src2 if r["step"] == s and r["follower"] == fol and r["h_mm"] == 0.5]
         if a and b:
             a, b = a[0], b[0]
-            ch = {q: (b[q] - a[q]) / abs(a[q]) if a[q] else None for q in
+            ch = {q: (b[q] - a[q]) / abs(a[q]) if a[q] and a["converged"] and b["converged"] else None for q in
                   ("total_contact_force_N", "max_niti_bending_strain", "rod_axial_force_mean_N")}
             acc[f"{s}_{'follower' if fol else 'D0'}"] = dict(
                 both_converged=bool(a["converged"] and b["converged"]), rel_change_h1_to_h05=ch,
