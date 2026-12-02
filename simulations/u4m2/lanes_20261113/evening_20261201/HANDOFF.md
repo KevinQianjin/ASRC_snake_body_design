@@ -1,6 +1,6 @@
 # Next-run handoff — from the 1 December 2026 Evening Report
 
-Prepared at **<<PREPARED>>**. Run started **2026-12-01 20:02:07 EST (2026-12-02 01:02:07 UTC)**.
+Prepared at **2026-12-01 20:45:35 EST (2026-12-02 01:45:35 UTC)**. Run started **2026-12-01 20:02:07 EST (2026-12-02 01:02:07 UTC)**.
 
 [Evening Report](../../../../reports/daily/Evening_Report_2026_12_01.md) · [Study and commands](README.md) · [Previous evening handoff](../evening_20261130/HANDOFF.md)
 
@@ -10,7 +10,7 @@ Prepared at **<<PREPARED>>**. Run started **2026-12-01 20:02:07 EST (2026-12-02 
   - Fixed gauge sites converge between tiers (≤ 1.14%; acceptance < 5% passes).
   - `ring_1` 0.5 mm gauge **2.37 → 2.65%** (+12%); `ring_1` 1.0 mm gauge **1.10 → 1.21%, now above the 1.2% screen**.
   - Governing crown gauge unchanged or slightly lower (4.19 → 4.12%).
-<<ENVCLOSED>>
+  - Envelope over all 64 resolved contact states (stride-20 yaw subset, q7): `ring_1` 0.5 mm max 2.36 → 2.63%; 1.0 mm `ring_1` > 1.2% in 3 states (max 1.219%, state 1,780).
 
 ## Not closed
 

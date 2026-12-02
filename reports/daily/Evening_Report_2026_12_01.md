@@ -18,7 +18,7 @@
 - **The governing crown gauge does not rise** (4.19 → 4.12%, −1.8%): the `ring_0` contact is on the opposite side of the ring from the crown peak. The crown remains the governing site at ≈ 4.1–4.2% (0.5 mm).
 - **Mesh tiers agree within 1.14%** at all fixed gauge sites (q7 147,498 tets vs fine 228,446 tets, refined at the crowns and the contact edges): the handoff's 5% acceptance **passes**.
 - **At the contact edge itself the strain is not resolved.** Gauges centred on the edge read 0.6–2.7% depending on the assumed load patch (0.5 vs 1.0 mm) and change up to 21% between tiers; the fine-tier element peak in the `ring_0` band reaches 10.6–13.4% with a 0.5 mm patch. This is a rod-on-edge contact-stress problem that needs a contact model and the real edge radius.
-- <<ENVSUMMARY>>
+- **Envelope over all 64 resolved contact states** (stride-20 yaw subset, q7): `ring_1` 0.5 mm max **2.36 → 2.63%**; the 1.0 mm `ring_1` gauge exceeds 1.2% in **3 states** (max 1.219%, state 1,780), none before; the crown envelope falls 4.18 → 4.10%.
 - The CAD bore exit edges agree with the contact model's edges to 0.020–0.024 mm. No CAD, guide, rope, mass or 500 g payload change, no backbone end ferrule and no hardware data.
 
 ## 1. Repository updates in the interval (already on GitHub before this run)
@@ -88,7 +88,22 @@ Without contact the q7 tier reproduces the 29 Nov values at these states (crown 
 
 These change by a factor ≈ 2–2.5 with the patch assumption and by up to **21%** between tiers, so they are **not converged**. Element-centroid peaks in the `ring_0` band rise from 7.3–7.5% to **10.6–13.4%** with R_p = 0.5 mm (fine tier), but stay at the crown (7.2–7.4%) with R_p = 1.0 mm.
 
-<<ENVSECTION>>
+### 3.3 Envelope over all 64 resolved contact states (q7, R_p = 0.5 mm)
+
+The ring-frame loads were exported for all 61 other contact states of the 30 Nov yaw subset (3 checkpointed shards, 61/61 converged, all reproducing the archived rows) and solved in one q7 factorisation with 128 contact columns (139 s, 7.6 GiB). This is the **stride-20 targeted yaw subset, not a complete cycle**; states without contact are unchanged by construction.
+
+| Gauge site (q7, R_p 0.5) | Radius | Max, no contact | Max, with contact | States > 1.2% (no / with) | Largest rise |
+|---|---:|---:|---:|---:|---:|
+| Crown, M5 own peak | 0.5 mm | 4.18% (1,812) | 4.10% (1,812) | 55 / 55 | — (max falls) |
+| Crown, M6 peak site | 0.5 mm | 3.86% (980) | 4.03% (980) | 59 / 59 | +5.3% (1,843) |
+| `ring_0` arch | 0.5 mm | 4.02% (1,812) | 4.02% (1,812) | 56 / 56 | +1.7% |
+| **`ring_1`, M5 peak site** | 0.5 mm | 2.36% (1,812) | **2.63%** (1,780) | 49 / 49 | **+14.1%** (940) |
+| **`ring_1`, M5 peak site** | 1.0 mm | 1.11% (1,812) | **1.22%** (1,780) | **0 / 3** | +12.9% (940) |
+| `ring_1`, M6 peak site | 1.0 mm | 1.07% (1,780) | 1.19% (1,780) | 0 / 0 | +13.2% (940) |
+
+- The 1.0 mm `ring_1` gauge crosses the 1.2% screen in **3 sampled states** (1,780: 1.219%, 1,812: 1.217%, 1,820: 1.207%, all left yaw at ≈ 81°); none crossed it without contact.
+- The 0.5 mm `ring_1` envelope rises from **2.36% to 2.63%**; the governing crown envelope falls slightly (4.18 → 4.10%) and remains the governing PA12 site.
+- The relative rise is largest at mid-angle contact states (state 940, +14%) where the base strain is lower; the absolute maxima remain at ≈ 80–81°.
 
 ## 4. Baseline comparison and reproducibility
 
@@ -101,7 +116,6 @@ These change by a factor ≈ 2–2.5 with the patch assumption and by up to **21
 
 - **First FE launch failed:** the q7 mesh has only 2 lattice **corner** nodes within 0.5 mm of the `ring_1` edge point, which tripped the patch assertion. Fixed by using all P2 nodes (corner and mid-side) on the CAD lattice surface; the failed attempt produced no result file.
 - **Edge-local strain is not converged** (patch and mesh dependent, see §3.2). The handoff acceptance (< 5% between tiers) passes only for the fixed sites.
-- <<ENVFAIL>>
 - No full-motion replay was run: no design change was adopted.
 
 ## 6. Remaining limitations
@@ -114,6 +128,10 @@ These change by a factor ≈ 2–2.5 with the patch assumption and by up to **21
 
 ## 7. Next-run handoff (prioritised)
 
-<<HANDOFF>>
+1. **Local rod-on-edge contact stress and the edge-geometry decision (designer gate, first stage).** The far-field effect is now known, but the strain at the bore exit edge is unresolved and the printed edge condition is undocumented. Build a local solid submodel of the two exit edges with the Ø1.80 mm rod in frictionless contact, loaded by the exported forces, for edge radius ≈ 0 / 0.25 / 0.5 mm. **Accept when** peak pressure and a 0.5 mm edge gauge converge within 5% across two submodel meshes per radius, stated against the 1.2% screen.
+2. **Bend-redistribution feasibility (one pose).** Re-solve state 1,843 or 1,760 with rope commands that shift bend into U1–U4. **Accept when** M5 ≤ 40° with edge-inclusive gap ≥ 0.25 mm, M6 FE end bend ≤ 29°, 500 g pointing held, tank gap ≥ 5 mm and rope tensions within 2.5–250 N at the same pose.
+3. **Follower-wrench resolution.** Finite-difference check of the follower Hessian terms, then arc-length continuation in μ; report a genuine limit point as a stability finding.
+
+**Constraints:** U4+M2 and 500 g payload fixed; no backbone end ferrule without explicit authorisation; NiTi 3.3–3.4% still needs a supplier fatigue limit. **Resources:** packages must be pip-installed (~2 min); q7 FE 5.3 GiB, fine 8.0 GiB, run tiers sequentially.
 
 [Full handoff](../../simulations/u4m2/lanes_20261113/evening_20261201/HANDOFF.md)

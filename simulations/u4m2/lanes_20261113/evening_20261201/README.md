@@ -57,7 +57,20 @@ Maximum over the three states, fine tier (q7 in brackets):
 
 ### 3. Mission envelope over the contact states
 
-*(filled in by the envelope run; see §3 in the Evening Report)*
+The ring-frame loads were exported for all 61 other contact states of the 30 Nov yaw subset (3 checkpointed shards, 61/61 converged, all reproducing the archived rows) and solved in one q7 factorisation with 128 contact columns (139 s, 7.6 GiB). This is the **stride-20 targeted yaw subset, not a complete cycle**; states without contact are unchanged by construction.
+
+| Gauge site (q7, R_p 0.5) | Radius | Max, no contact | Max, with contact | States > 1.2% (no / with) | Largest rise |
+|---|---:|---:|---:|---:|---:|
+| Crown, M5 own peak | 0.5 mm | 4.18% (1,812) | 4.10% (1,812) | 55 / 55 | — (max falls) |
+| Crown, M6 peak site | 0.5 mm | 3.86% (980) | 4.03% (980) | 59 / 59 | +5.3% (1,843) |
+| `ring_0` arch | 0.5 mm | 4.02% (1,812) | 4.02% (1,812) | 56 / 56 | +1.7% |
+| **`ring_1`, M5 peak site** | 0.5 mm | 2.36% (1,812) | **2.63%** (1,780) | 49 / 49 | **+14.1%** (940) |
+| **`ring_1`, M5 peak site** | 1.0 mm | 1.11% (1,812) | **1.22%** (1,780) | **0 / 3** | +12.9% (940) |
+| `ring_1`, M6 peak site | 1.0 mm | 1.07% (1,780) | 1.19% (1,780) | 0 / 0 | +13.2% (940) |
+
+- The 1.0 mm `ring_1` gauge crosses the 1.2% screen in **3 sampled states** (1,780: 1.219%, 1,812: 1.217%, 1,820: 1.207%, all left yaw at ≈ 81°); none crossed it without contact.
+- The 0.5 mm `ring_1` envelope rises from **2.36% to 2.63%**; the governing crown envelope falls slightly (4.18 → 4.10%) and remains the governing PA12 site.
+- The relative rise is largest at mid-angle contact states (state 940, +14%) where the base strain is lower; the absolute maxima remain at ≈ 80–81°.
 
 ## Limitations
 
@@ -79,5 +92,9 @@ C="results/contact_loads_s1760.jsonl results/contact_loads_s1812.jsonl results/c
 OPENBLAS_NUM_THREADS=4 python3.13 ring_contact_fe.py --contact $C --lattice $NC --revision $R --out results/ring_contact_q7.json   # ~2 min, 5.3 GiB
 OPENBLAS_NUM_THREADS=4 python3.13 ring_contact_fe.py --contact $C --lattice $NC --revision $R --quality 5 --volume 0.4 --edge 0.28 \
     --max-tets 320000 --refine-edges --out results/ring_contact_fine.json
+S=($(cat results/yaw_contact_states.txt)); for k in 0 1 2; do L=""; for ((i=k;i<${#S[@]};i+=3)); do L="$L ${S[$i]}"; done
+  OMP_NUM_THREADS=1 python3.13 contact_loads.py --steps $L --out results/yaw_contact_loads_shard${k}of3.jsonl & done; wait   # ~30 min
+OPENBLAS_NUM_THREADS=4 python3.13 ring_contact_fe.py --contact results/contact_loads_s*.jsonl results/yaw_contact_loads_shard*of3.jsonl \
+    --lattice $NC --revision $R --patch 0.5 --edge-site-steps 1843 --no-element-peaks --out results/ring_contact_envelope_q7.json
 python3.13 summarize.py
 ```
