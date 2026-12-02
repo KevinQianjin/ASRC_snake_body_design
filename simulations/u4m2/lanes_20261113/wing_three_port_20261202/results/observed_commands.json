@@ -1,0 +1,718 @@
+[
+  {
+    "argv": [
+      "follow_rivets.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "previous/inputs/optical-windows.json.gz",
+      "work/neighbors",
+      "--extra",
+      "work/direct/A2-014.receipt.json.gz",
+      "--anchors",
+      "2",
+      "--steps",
+      "9"
+    ],
+    "observed_start": "2026-12-02 11:52:34 EST (2026-12-02 16:52:34 UTC)"
+  },
+  {
+    "argv": [
+      "adapt_depth.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/mirror",
+      "work/depth",
+      "--mirrored",
+      "--skip-results",
+      "work/mirror-solved",
+      "work/tilted",
+      "--divisions",
+      "1",
+      "--width",
+      "2",
+      "--max-edges",
+      "32"
+    ],
+    "observed_start": "2026-12-02 12:13:55 EST (2026-12-02 17:13:55 UTC)"
+  },
+  {
+    "argv": [
+      "thread_side.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/throat-loaded",
+      "work/side-thread",
+      "--only",
+      "A2-006",
+      "A2-009",
+      "A1-007",
+      "A1-011",
+      "A2-012",
+      "--positions",
+      "1",
+      "--per-setup",
+      "760"
+    ],
+    "observed_start": "2026-12-02 12:31:25 EST (2026-12-02 17:31:25 UTC)"
+  },
+  {
+    "argv": [
+      "loaded_poses.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "previous/studies/gravity/exact_states.npz",
+      "previous/inputs/optical-windows.json.gz",
+      "work/dense-matrix",
+      "work/dense-loaded",
+      "--per-pair",
+      "3",
+      "--direct-fit",
+      "--area",
+      "2",
+      "3",
+      "--budget-seconds",
+      "4920"
+    ],
+    "observed_start": "2026-12-02 12:39:58 EST (2026-12-02 17:39:58 UTC)"
+  },
+  {
+    "argv": [
+      "throat_gravity.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "previous/studies/gravity/exact_states.npz",
+      "work/matrix",
+      "work/lower-loaded",
+      "--windows",
+      "previous/inputs/optical-windows.json.gz",
+      "--lower-area-one",
+      "--labels",
+      "oval",
+      "--each",
+      "2"
+    ],
+    "observed_start": "2026-12-02 12:44:45 EST (2026-12-02 17:44:45 UTC)"
+  },
+  {
+    "argv": [
+      "optical_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/cap-servo",
+      "--parents",
+      "work/direct/A2-014.receipt.json.gz",
+      "work/tilted/A1-063.receipt.json.gz",
+      "work/direct-new/A2-059.receipt.json.gz",
+      "--only",
+      "A3-001",
+      "A3-022",
+      "A3-023",
+      "A2-005",
+      "A2-007",
+      "A2-012",
+      "A2-015",
+      "A2-056",
+      "A2-057",
+      "A2-060",
+      "A2-062",
+      "A2-063",
+      "--priority",
+      "A3-022",
+      "A3-023",
+      "A3-001",
+      "A2-062",
+      "A2-057",
+      "--starts",
+      "4",
+      "--steps",
+      "15",
+      "--per-target",
+      "450",
+      "--skip-results",
+      "work/neighbors"
+    ],
+    "observed_start": "2026-12-02 12:53:49 EST (2026-12-02 17:53:49 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--watch",
+      "--seconds",
+      "6250",
+      "--folders",
+      "descendant-solved"
+    ],
+    "observed_start": "2026-12-02 12:56:32 EST (2026-12-02 17:56:32 UTC)"
+  },
+  {
+    "argv": [
+      "inverted_family.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/lower-projected",
+      "--source",
+      "A1-057",
+      "--modes",
+      "projected",
+      "--tilt",
+      "-42",
+      "36",
+      "0",
+      "-66",
+      "64",
+      "--power",
+      "7"
+    ],
+    "observed_start": "2026-12-02 12:58:19 EST (2026-12-02 17:58:19 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--watch",
+      "--seconds",
+      "6030",
+      "--exclude-folders",
+      "descendant-solved"
+    ],
+    "observed_start": "2026-12-02 12:58:21 EST (2026-12-02 17:58:21 UTC)"
+  },
+  {
+    "argv": [
+      "extend_verified.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/cross-area",
+      "--receipts",
+      "work/direct/A2-014.receipt.json.gz",
+      "work/tilted/A1-063.receipt.json.gz",
+      "work/direct-new/A2-059.receipt.json.gz",
+      "--checks",
+      "work/verified-A1-063.json",
+      "work/verified-A2-014.json",
+      "work/proofs/156f673897b30625a88faafebbdfcd25d64bd5e18e0dc612f60ed59996244e86.json",
+      "work/proofs/87b4d4704524f2bdde399361f816994e596ff1c9240aa931da0ba2431f69d788.json",
+      "work/proofs/a414a3b8880df83e40e24ad33ce3f100c44bd54d703d7d6bd9e1fbca38e63109.json",
+      "work/proofs/c54f940ba19a02f7e1fc8e9e4729c7fa63a94a3b02021f46f81794b0bd6d5130.json",
+      "work/proofs/ec359f40ba0212b0e7743516d632b60439226dfc1cbfffd88d477de716c9c037.json",
+      "work/proofs/f18d0ec5aff1badae1e74987f6145d741e098fa3cafce8197168e6bdf5a67ee1.json",
+      "work/proofs/f3c63e7280417f6a34df6d173d82cd2bdc1eb7aaf570b38d26b2b3305d762def.json",
+      "work/proofs/fbddab1303884d24189344eaa57a9f6cc1b8e51d4e821ff794b952223e9b8c4e.json",
+      "--baseline-parents",
+      "A1-001",
+      "A1-065",
+      "A2-010",
+      "A2-037",
+      "A2-043",
+      "A3-002",
+      "A3-010",
+      "A3-014",
+      "A3-024",
+      "--cross-area",
+      "--trials",
+      "8"
+    ],
+    "observed_start": "2026-12-02 13:03:42 EST (2026-12-02 18:03:42 UTC)"
+  },
+  {
+    "argv": [
+      "optical_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/same-fixture",
+      "--parents",
+      "work/neighbors/A2-011.receipt.json.gz",
+      "work/direct/A2-014.receipt.json.gz",
+      "work/mirror-solved/A1-029.receipt.json.gz",
+      "--parent-only",
+      "A2-011",
+      "A2-014",
+      "A1-029",
+      "--only",
+      "A2-008",
+      "A2-005",
+      "A2-002",
+      "A1-033",
+      "A1-037",
+      "A1-041",
+      "--priority",
+      "A2-008",
+      "A1-033",
+      "A2-005",
+      "A1-037",
+      "A2-002",
+      "A1-041",
+      "--starts",
+      "4",
+      "--steps",
+      "18",
+      "--per-target",
+      "500"
+    ],
+    "observed_start": "2026-12-02 13:10:54 EST (2026-12-02 18:10:54 UTC)"
+  },
+  {
+    "argv": [
+      "thread_side.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/throat-loaded",
+      "work/obstacle-side",
+      "--obstacle-aware",
+      "--only",
+      "A2-006",
+      "A2-009",
+      "A2-012",
+      "A1-007",
+      "A1-011",
+      "--positions",
+      "2",
+      "--per-setup",
+      "420"
+    ],
+    "observed_start": "2026-12-02 13:13:53 EST (2026-12-02 18:13:53 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--seconds",
+      "4650",
+      "--folders",
+      "mirror-solved"
+    ],
+    "observed_start": "2026-12-02 13:14:48 EST (2026-12-02 18:14:48 UTC)"
+  },
+  {
+    "argv": [
+      "optical_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/setback",
+      "--only",
+      "A3-001",
+      "A3-022",
+      "A3-023",
+      "A2-008",
+      "A1-053",
+      "--priority",
+      "A3-023",
+      "A3-022",
+      "A3-001",
+      "A2-008",
+      "A1-053",
+      "--starts",
+      "5",
+      "--steps",
+      "17",
+      "--per-target",
+      "480",
+      "--setback",
+      "16"
+    ],
+    "observed_start": "2026-12-02 13:20:02 EST (2026-12-02 18:20:02 UTC)"
+  },
+  {
+    "argv": [
+      "aim_with_tendons.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "previous/studies/gravity/exact_states.npz",
+      "work/direct-gravity",
+      "--only",
+      "A1-052",
+      "A1-040",
+      "A1-066",
+      "A3-001",
+      "A1-016",
+      "A2-008",
+      "A1-012",
+      "A3-023",
+      "A1-076",
+      "A1-018",
+      "--seeds",
+      "4",
+      "--steps",
+      "14",
+      "--budget",
+      "3950"
+    ],
+    "observed_start": "2026-12-02 13:23:25 EST (2026-12-02 18:23:25 UTC)"
+  },
+  {
+    "argv": [
+      "follow_rivets.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "previous/inputs/optical-windows.json.gz",
+      "work/second-neighbors",
+      "--extra",
+      "work/descendant-solved/A1-035.receipt.json.gz",
+      "work/descendant-solved/A1-031.receipt.json.gz",
+      "work/descendant-solved/A1-027.receipt.json.gz",
+      "work/descendant-solved/A1-023.receipt.json.gz",
+      "work/tilted/A1-063.receipt.json.gz",
+      "work/neighbors/A1-059.receipt.json.gz",
+      "work/neighbors/A1-067.receipt.json.gz",
+      "work/neighbors/A2-011.receipt.json.gz",
+      "--only",
+      "A1-033",
+      "A1-037",
+      "A1-041",
+      "A1-045",
+      "A1-049",
+      "A1-053",
+      "A1-071",
+      "A1-073",
+      "A1-075",
+      "A2-008",
+      "A2-005",
+      "--anchors",
+      "4",
+      "--steps",
+      "16",
+      "--radius",
+      "120"
+    ],
+    "observed_start": "2026-12-02 13:24:54 EST (2026-12-02 18:24:54 UTC)"
+  },
+  {
+    "argv": [
+      "thread_side.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/throat-loaded",
+      "work/presteer",
+      "--obstacle-aware",
+      "--steer-first",
+      "--only",
+      "A2-006",
+      "A2-012",
+      "A2-009",
+      "A1-011",
+      "A1-007",
+      "--positions",
+      "1",
+      "--per-setup",
+      "610"
+    ],
+    "observed_start": "2026-12-02 13:28:51 EST (2026-12-02 18:28:51 UTC)"
+  },
+  {
+    "argv": [
+      "shifted_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/shifted-control",
+      "--parents",
+      "work/descendant-solved/A1-035.receipt.json.gz",
+      "work/neighbors/A2-011.receipt.json.gz",
+      "work/tilted/A1-063.receipt.json.gz",
+      "--only",
+      "A3-023",
+      "A3-022",
+      "A1-033",
+      "A2-008",
+      "A3-001",
+      "A1-037",
+      "A1-045",
+      "--per-target",
+      "400",
+      "--starts",
+      "6",
+      "--skip-results",
+      "work/same-fixture",
+      "work/second-neighbors",
+      "work/setback"
+    ],
+    "observed_start": "2026-12-02 13:33:57 EST (2026-12-02 18:33:57 UTC)"
+  },
+  {
+    "argv": [
+      "thread_side.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/loaded",
+      "work/oval-return",
+      "--only",
+      "A3-023",
+      "A3-001",
+      "--follow-hold-crossing",
+      "--obstacle-aware",
+      "--steer-first",
+      "--positions",
+      "1",
+      "--per-setup",
+      "365"
+    ],
+    "observed_start": "2026-12-02 13:36:30 EST (2026-12-02 18:36:30 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--folders",
+      "enroute",
+      "--seconds",
+      "2400"
+    ],
+    "observed_start": "2026-12-02 13:48:30 EST (2026-12-02 18:48:30 UTC)"
+  },
+  {
+    "argv": [
+      "native_window_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/native-servo",
+      "--only",
+      "A3-023",
+      "A3-001",
+      "A3-022",
+      "A1-033",
+      "A2-008",
+      "A1-037",
+      "A2-005",
+      "--steps",
+      "15",
+      "--starts",
+      "4",
+      "--per-target",
+      "270"
+    ],
+    "observed_start": "2026-12-02 13:52:54 EST (2026-12-02 18:52:54 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--folders",
+      "dense-motion",
+      "tilted",
+      "--seconds",
+      "1700"
+    ],
+    "observed_start": "2026-12-02 14:02:54 EST (2026-12-02 19:02:54 UTC)"
+  },
+  {
+    "argv": [
+      "enroute_windows.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/enroute",
+      "--certify",
+      "3"
+    ],
+    "log_created": "2026-12-02 13:39:08 EST (2026-12-02 18:39:08 UTC)"
+  },
+  {
+    "argv": [
+      "enroute_windows.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/enroute-extension",
+      "--exclude-recovered",
+      "work/enroute",
+      "--certify",
+      "3"
+    ],
+    "log_created": "2026-12-02 13:55:55 EST (2026-12-02 18:55:55 UTC)"
+  },
+  {
+    "argv": [
+      "native_window_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/window-repair",
+      "--only",
+      "A3-023",
+      "--revisit",
+      "work/native-servo",
+      "--repair",
+      "--steps",
+      "15",
+      "--starts",
+      "1",
+      "--per-target",
+      "1380"
+    ],
+    "observed_start": "2026-12-02 14:07:08 EST (2026-12-02 19:07:08 UTC)"
+  },
+  {
+    "argv": [
+      "native_window_servo.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/window-clearance",
+      "--only",
+      "A3-023",
+      "--revisit",
+      "work/native-servo",
+      "--repair",
+      "--clearance-aware",
+      "--steps",
+      "19",
+      "--starts",
+      "1",
+      "--per-target",
+      "1220"
+    ],
+    "observed_start": "2026-12-02 14:10:05 EST (2026-12-02 19:10:05 UTC)"
+  },
+  {
+    "argv": [
+      "extend_verified.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/tail-fold-solved",
+      "--solve",
+      "work/tail-fold",
+      "--receipts",
+      "work/enroute/A1-071.receipt.json.gz",
+      "--checks",
+      "work/proofs/852330991f7642f113e59b88789aaf1e691b95ff1a046f12c65fb3ad7f05b665.json",
+      "work/proofs/bda791a317a368fd0c8e50c80a0cec35d65aba8cc152ededf70fd11536b9a9d3.json",
+      "--only",
+      "A1-073",
+      "A1-075",
+      "A1-077",
+      "A1-033",
+      "A1-037",
+      "A1-041",
+      "A1-045",
+      "A1-049",
+      "A1-053",
+      "--skip-results",
+      "work/shifted-control",
+      "work/second-neighbors",
+      "work/adjacent-fold-solved"
+    ],
+    "observed_start": "2026-12-02 14:11:52 EST (2026-12-02 19:11:52 UTC)"
+  },
+  {
+    "argv": [
+      "throat_gravity.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "previous/studies/gravity/exact_states.npz",
+      "work/dense-matrix",
+      "work/lower-new-windows",
+      "--lower-area-one",
+      "--labels",
+      "oval",
+      "--each",
+      "1"
+    ],
+    "observed_start": "2026-12-02 14:14:07 EST (2026-12-02 19:14:07 UTC)"
+  },
+  {
+    "argv": [
+      "enroute_windows.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/enroute-last",
+      "--donor-hashes",
+      "5609a821f17191d5e6b670114b3099c0d8f2782cedabf37f6f196b9fc96e59d5",
+      "71ae01fa3eb311624110ae9533123f61bf65a3d1794f52d7fca3787a7169a7da",
+      "852330991f7642f113e59b88789aaf1e691b95ff1a046f12c65fb3ad7f05b665",
+      "bda791a317a368fd0c8e50c80a0cec35d65aba8cc152ededf70fd11536b9a9d3"
+    ],
+    "observed_start": "2026-12-02 14:22:29 EST (2026-12-02 19:22:29 UTC)"
+  },
+  {
+    "argv": [
+      "entry_windows.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "work/entry-optics.json",
+      "--spacing",
+      "3"
+    ],
+    "observed_start": "2026-12-02 14:23:41 EST (2026-12-02 19:23:41 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--folders",
+      "window-repair",
+      "window-clearance",
+      "--watch",
+      "--seconds",
+      "800"
+    ],
+    "observed_start": "2026-12-02 14:24:08 EST (2026-12-02 19:24:08 UTC)"
+  },
+  {
+    "argv": [
+      "rebuild_interval.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/cold-native",
+      "--edge",
+      "25",
+      "work/window-repair/A3-023.receipt.json.gz",
+      "work/window-clearance/A3-023.receipt.json.gz"
+    ],
+    "observed_start": "2026-12-02 14:30:21 EST (2026-12-02 19:30:21 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--folders",
+      "explicit-native",
+      "--seconds",
+      "690"
+    ],
+    "observed_start": "2026-12-02 14:32:43 EST (2026-12-02 19:32:43 UTC)"
+  },
+  {
+    "argv": [
+      "rebuild_interval.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work/validation-waypoints",
+      "--edge",
+      "10",
+      "--subdivide",
+      "work/native-servo/A1-033.receipt.json.gz"
+    ],
+    "observed_start": "2026-12-02 14:38:41 EST (2026-12-02 19:38:41 UTC)"
+  },
+  {
+    "argv": [
+      "verify_queue.py",
+      "previous/inputs/native-rim-cad",
+      "results/side_ports.json",
+      "work",
+      "--folders",
+      "validation-waypoints",
+      "--watch",
+      "--seconds",
+      "555"
+    ],
+    "observed_start": "2026-12-02 14:38:52 EST (2026-12-02 19:38:52 UTC)"
+  }
+]

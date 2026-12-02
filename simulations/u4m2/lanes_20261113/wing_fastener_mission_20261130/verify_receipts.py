@@ -19,17 +19,24 @@ from solve_routes import Rejected, Transitions, angles_of, register
 from wing_scene import Wing, encode
 
 
-def trace(wing, gate, p, *, clearance_type=CrossingClearance):
+def trace(wing, gate, p, *, clearance_type=CrossingClearance, equilibrium_cache=None):
     base = np.asarray(p["root_frame"])
     root = np.asarray(p["steering"][-1]["knots"][-1]["root_mm"])
     support = np.asarray(p.get("support_mm", root - 1020. * base[:, 0]))
     checks = clearance_type(gate, base[:, 0], support)
     commands = {k: [] for k in ("pitch", "roll", "z", "rest", "stiffness")}
     commands["com_mm"] = HEAD_COM_MM
-    model = Transitions(commands, pose_clearance=checks.static, feed_clearance=checks.feed)
     angles = angles_of(base)
+    if equilibrium_cache is None:
+        model = Transitions(commands, pose_clearance=checks.static, feed_clearance=checks.feed)
+        cached = {}
+        boundary_tangents = None
+    else:
+        # Only body-frame quantities at the same gravity, commands and state may be reused.
+        # Scene collisions, native surface ownership and the reverse sweep are placement-specific.
+        model, cached, boundary_tangents = equilibrium_cache
     extrema = np.array([np.inf, -np.inf, np.inf, 0., 0.])
-    sampled, cached, projected_knots = 0, {},0
+    sampled, observed, projected_knots = 0, set(),0
     segments = [p["entry"], *p["steering"]]
     for segment in segments:
         first,last = segment["knots"][0],segment["knots"][-1]
@@ -45,6 +52,7 @@ def trace(wing, gate, p, *, clearance_type=CrossingClearance):
             z, rest = [np.asarray(data[k]) for k in ("z", "commands_mm")]
             position = np.asarray(data["root_mm"])
             identity = z.tobytes(), rest.tobytes()
+            observed.add(identity)
             if identity not in cached:
                 index = register(model, angles, z, rest.reshape(3, 4) / 1000., 1.)
                 key, actual = model.get(index, index, 0.)
@@ -66,8 +74,12 @@ def trace(wing, gate, p, *, clearance_type=CrossingClearance):
                 projected_knots+=1
             if j in (0, len(segment["knots"]) - 1):
                 # Recompute the loaded tangent at each phase boundary, then require the saved value.
-                model.eigen.pop(key, None)
-                k = model.check_tangent(key, actual)
+                if boundary_tangents is None or identity not in boundary_tangents:
+                    model.eigen.pop(key, None)
+                    k = model.check_tangent(key, actual)
+                    if boundary_tangents is not None:boundary_tangents[identity] = k
+                else:
+                    k = boundary_tangents[identity]
                 np.testing.assert_allclose(k, data["scaled_tangent"], atol=2e-6, rtol=3e-6)
                 extrema[2] = min(extrema[2], k)
             extrema[0] = min(extrema[0], actual.force.min())
@@ -76,7 +88,7 @@ def trace(wing, gate, p, *, clearance_type=CrossingClearance):
             extrema[4] = max(extrema[4], actual.residual)
             sampled += 1
     labeled = timeline(wing, gate.probe, p, gate)
-    return dict(recorded_knots=sampled, independently_reconstructed_states=len(cached),
+    return dict(recorded_knots=sampled, independently_reconstructed_states=len(observed),
                 knots_covered_by_translation_rim_bound=projected_knots,
                 force_min_N=float(extrema[0]), force_max_N=float(extrema[1]),
                 minimum_boundary_scaled_tangent=float(extrema[2]), max_M6_deg=float(extrema[3]),

@@ -2,6 +2,12 @@
 
 Use this page to find the geometry, code and evidence for a component or test. For a chronological account, open the [daily updates](../README.md#daily-updates). The [repository map](repository_map.md) explains where files live.
 
+## Wing fastener inspection
+
+The 500 g robot is assessed against 168 marked rivets on three native CAD panels. Each simulated thermal acquisition checks the camera and heating paths on the same rivet. The per-opening register separates complete robot returns, loaded inspection poses and unresolved approaches.
+
+[Three-opening engineering report](../simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [All fastener–opening results](../simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/target_port_status.csv) · [Interactive 3D inspection](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html) · [Earlier large-turn study](../simulations/u4m2/lanes_20261113/wing_large_turn_20261202/README.md)
+
 ## U modules and NiTi springs
 
 Each of U1–U4 has a printed body and two pairs of NiTi leaf springs. The four blades and the cage share load. Each M module instead carries its own Ø1.8 mm axial NiTi rod.
