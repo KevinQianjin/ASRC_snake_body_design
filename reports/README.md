@@ -18,6 +18,7 @@ Scheduled morning and evening editions share a row for each reporting date. Thes
 
 | Date in 2026 | Subject | Read |
 |---|---|---|
+| 1 December | Evening: resolved M5 bore-edge contact loads added to the PA12 strain screen — `ring_1` 0.5 mm gauge 2.37 → 2.65% (+12%), 1.0 mm gauge now above 1.2% in 3 states; crown not raised (4.18 → 4.10%); tiers agree within 1.14%; edge-local strain unresolved | [Evening Report](daily/Evening_Report_2026_12_01.md) |
 | 30 November | Evening: M5 rod/bore contact resolved with segment-to-bore and bore-edge contact. The rod bears on the facing `ring_0`/`ring_1` exit edges, up to 37.1 N; NiTi 3.40%; 70/70 yaw-subset states converge. The follower-wrench variant is unresolved. | [Evening Report](daily/Evening_Report_2026_11_30.md) |
 | 29 November | Evening: matched M5 screen — crown 0.5 mm gauge 4.18% (M6 2.21%), `ring_1` 2.37%; coupled model puts the M5 NiTi rod on the `ring_0`/`ring_1` bores in ±175° yaw (contact force unresolved) | [Evening Report](daily/Evening_Report_2026_11_29.md) |
 | 28 November | Evening: archived 0.42 mm crown CAD seam found and its −13.8% withdrawn; corrected sections −4 to −6%; M6 crown strain set by bend demand (allowable ≈ 27–29° vs 47.3°); M5 flagged | [Evening Report](daily/Evening_Report_2026_11_28.md) |
