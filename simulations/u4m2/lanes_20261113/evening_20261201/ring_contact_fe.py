@@ -189,6 +189,11 @@ def main():
     p.add_argument("--edge", type=float, default=0.39)
     p.add_argument("--max-tets", type=int, default=208000)
     p.add_argument("--sites-from", type=Path, default=EV29 / "results/m5_q7.json")
+    p.add_argument("--edge-site-steps", type=int, nargs="*",
+                   help="only add contact-edge gauge sites for these states (default: all)")
+    p.add_argument("--no-element-peaks", action="store_true")
+    p.add_argument("--refine-edges", action="store_true",
+                   help="also apply crown_mesh's local surface refinement around the contact edge points")
     p.add_argument("--revision", required=True)
     p.add_argument("--out", required=True)
     a = p.parse_args()
@@ -206,7 +211,14 @@ def main():
         nodes[abs(nodes[:, 2] - cut) < 1e-4, 2] = cut
     lattice = trimesh.Trimesh(vertices=nodes, faces=imp.faces, process=False)
     assert lattice.is_volume and lattice.body_count == 1
+    if a.refine_edges:
+        crowns = cm.crown_centers
+        edge_pts = {f"edge_{r['step']}_{g['ring']}": np.mean(g["surface_point_local_mm"], 0) + [0, 0, g["ring_center_ref_mm"][2]]
+                    for r in rows for g in r["export_rings"] if g["surface_point_local_mm"]}
+        cm.crown_centers = lambda: crowns() | edge_pts
     body = cm.build_body(lattice, info, a.quality, a.volume, a.edge, a.max_tets)
+    if a.refine_edges:
+        cm.crown_centers = crowns
     print("mesh", body.mesh["tets"], flush=True)
     cols, meta = [], []
     for R_p in a.patch:
@@ -218,7 +230,7 @@ def main():
     ref = json.loads(a.sites_from.read_text())["sites"]
     sites = {k: v["0.5"]["center_mm"] for k, v in ref.items()}
     for mm in meta:
-        if mm["patch_radius_mm"] == a.patch[0]:
+        if mm["patch_radius_mm"] == a.patch[0] and (a.edge_site_steps is None or mm["step"] in a.edge_site_steps):
             sites[f"edge_{mm['ring']}_s{mm['step']}"] = mm["edge_point_mm"]
     G = gauges(body, U, sites)
     states = sorted({r["step"] for r in rows})
@@ -245,7 +257,7 @@ def main():
                "ring_1_band": (np.abs(z + 4.975) < 2.5) & (rr < 13),
                "crown_neighborhood": (np.abs(z) > 19.97) & (np.abs(z) < 24) & (rr > 7) & (rr < 13)}
     peaks = {}
-    for s in states:
+    for s in ([] if a.no_element_peaks else states):
         coef = np.zeros(U.shape[1]); coef[:15] = loads[s]
         variants = {"no_contact": coef.copy()}
         for R_p in a.patch:
