@@ -1,0 +1,238 @@
+{
+  "probe_section_mm": [
+    24.0,
+    32.0
+  ],
+  "head_payload_g": 500,
+  "head_com_mm": 28.0,
+  "source_aperture_passes": 54,
+  "initial_verified_routes": 34,
+  "local_probe_acquisitions": 168,
+  "installed_wing_routes": 0,
+  "areas": [
+    {
+      "area": 1,
+      "total": 80,
+      "locally_acquirable": 80,
+      "full_routes": 0,
+      "original_full_routes": 0,
+      "registered_routes": 0
+    },
+    {
+      "area": 2,
+      "total": 63,
+      "locally_acquirable": 63,
+      "full_routes": 32,
+      "original_full_routes": 14,
+      "registered_routes": 0
+    },
+    {
+      "area": 3,
+      "total": 25,
+      "locally_acquirable": 25,
+      "full_routes": 22,
+      "original_full_routes": 20,
+      "registered_routes": 0
+    }
+  ],
+  "newly_verified_ids": [
+    "A2-010",
+    "A2-013",
+    "A2-016",
+    "A2-017",
+    "A2-019",
+    "A2-020",
+    "A2-022",
+    "A2-023",
+    "A2-025",
+    "A2-026",
+    "A2-028",
+    "A2-029",
+    "A2-031",
+    "A2-032",
+    "A2-034",
+    "A2-053",
+    "A2-056",
+    "A2-061",
+    "A3-024",
+    "A3-025"
+  ],
+  "pending_candidate_ids": [],
+  "methods": {
+    "transferred-paths": {
+      "completed_target_records": 134,
+      "saved_candidate_ids": [
+        "A2-032",
+        "A2-053",
+        "A2-056"
+      ],
+      "reached_study_summary": true,
+      "checks": {
+        "audited_inboard_knots_near_target": 1288,
+        "all_five_in_window": 12244,
+        "continuous_fixture_placements": 24906,
+        "guarded_coil_passes": 2281,
+        "all_five_native_owner_passes": 2201,
+        "transfer_terminal_rim": 1430,
+        "transfer_terminal_head": 528,
+        "coarse_entry_projection": 58,
+        "transfer_after_transit_sentinels": 151,
+        "transfer_full_sweep_trials": 29,
+        "transfer_body_swept_point_violation": 7,
+        "transfer_terminal_body": 16,
+        "coarse_transit_body": 3,
+        "transfer_articulation_interval_margin": 3,
+        "coarse_transit_head": 15,
+        "transfer_entry_head_projection": 16
+      }
+    },
+    "area2-continuation": {
+      "completed_target_records": 0,
+      "saved_candidate_ids": [],
+      "reached_study_summary": false,
+      "checks": {}
+    },
+    "corrected-direct": {
+      "completed_target_records": 131,
+      "saved_candidate_ids": [
+        "A2-010",
+        "A2-013",
+        "A2-016",
+        "A2-019",
+        "A2-020",
+        "A2-022",
+        "A2-023",
+        "A2-025",
+        "A2-026",
+        "A2-028",
+        "A2-031",
+        "A2-034",
+        "A3-024",
+        "A3-025"
+      ],
+      "reached_study_summary": true,
+      "checks": {
+        "exact_bank_pose_parameters": 493604,
+        "all_five_in_window": 277561,
+        "guarded_coil_passes": 76067,
+        "all_five_native_owner_passes": 58922,
+        "source_opening_body_screen": 45643,
+        "terminal_head_clearance_open": 1098,
+        "full_winch_route_trials": 30,
+        "body_guard": 6,
+        "terminal_body_point_witness": 5,
+        "fitted_acquisition_with_body": 24,
+        "entry_head_swept_guard": 11,
+        "loaded_entries": 24,
+        "body_swept_point_violation": 48,
+        "no_linked_active_motion": 10,
+        "swept_aperture_tube": 14,
+        "probe_guard": 2,
+        "entry_head_projection": 8,
+        "articulation_interval_margin": 8
+      }
+    },
+    "corrected-transfer": {
+      "completed_target_records": 131,
+      "saved_candidate_ids": [
+        "A2-017",
+        "A2-019",
+        "A2-020",
+        "A2-022",
+        "A2-023",
+        "A2-025",
+        "A2-026",
+        "A2-028",
+        "A2-029",
+        "A2-031",
+        "A2-034",
+        "A2-061"
+      ],
+      "reached_study_summary": true,
+      "checks": {
+        "audited_inboard_knots_near_target": 1287,
+        "all_five_in_window": 35608,
+        "continuous_fixture_placements": 90699,
+        "guarded_coil_passes": 8438,
+        "all_five_native_owner_passes": 5418,
+        "transfer_terminal_head": 3044,
+        "transfer_terminal_rim": 1321,
+        "transfer_terminal_body": 44,
+        "transfer_after_transit_sentinels": 945,
+        "transfer_full_sweep_trials": 52,
+        "transfer_entry_head_projection": 15,
+        "transfer_head_outside_source_port_plane": 2,
+        "transfer_feed_leaves_inboard_region": 3,
+        "transfer_body_swept_point_violation": 19,
+        "coarse_transit_body": 17,
+        "transfer_articulation_interval_margin": 1,
+        "coarse_entry_projection": 9,
+        "coarse_transit_head": 38
+      }
+    },
+    "straddled-throat-transfer": {
+      "completed_target_records": 7,
+      "saved_candidate_ids": [
+        "A3-024",
+        "A3-025"
+      ],
+      "reached_study_summary": true,
+      "checks": {
+        "audited_inboard_knots_near_target": 527,
+        "all_five_in_window": 27520,
+        "continuous_fixture_placements": 39557,
+        "guarded_coil_passes": 1905,
+        "all_five_native_owner_passes": 1886,
+        "transfer_terminal_rim": 1641,
+        "transfer_terminal_head": 17,
+        "transfer_terminal_body": 4,
+        "coarse_entry_projection": 1,
+        "coarse_transit_head": 44,
+        "transfer_after_transit_sentinels": 179,
+        "transfer_full_sweep_trials": 2
+      }
+    },
+    "adjacent-throat-transfer": {
+      "completed_target_records": 19,
+      "saved_candidate_ids": [],
+      "reached_study_summary": true,
+      "checks": {
+        "all_five_in_window": 3182,
+        "continuous_fixture_placements": 4844,
+        "guarded_coil_passes": 1167,
+        "all_five_native_owner_passes": 672,
+        "transfer_terminal_rim": 341,
+        "transfer_terminal_head": 289,
+        "audited_inboard_knots_near_target": 3,
+        "coarse_entry_projection": 38,
+        "transfer_terminal_body": 4
+      }
+    },
+    "area3-edge-revisit": {
+      "completed_target_records": 3,
+      "saved_candidate_ids": [],
+      "reached_study_summary": true,
+      "checks": {
+        "audited_inboard_knots_near_target": 366,
+        "all_five_in_window": 13131,
+        "continuous_fixture_placements": 22337,
+        "guarded_coil_passes": 1279,
+        "all_five_native_owner_passes": 1279,
+        "transfer_terminal_body": 5,
+        "coarse_entry_projection": 2,
+        "transfer_terminal_rim": 1272
+      }
+    }
+  },
+  "reconstructed_knots": 4653,
+  "force_range_N": [
+    2.500342815533504,
+    29.98012692622359
+  ],
+  "minimum_swept_gaps_mm": [
+    5.000249845244322,
+    5.0,
+    47.030170187128384
+  ],
+  "maximum_M6_deg": 25.41948013695436
+}

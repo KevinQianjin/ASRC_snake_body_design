@@ -4,7 +4,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 
 **[Open the interactive 500 g design handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)**
 
-[Latest engineering results](#1-december-2026) · [Project index](#project-index) · [Prototype and assembly](#prototype) · [Next bench tests](#next-steps) · [Reports and presentations](reports/README.md)
+[Latest engineering results](#2-december-2026) · [Project index](#project-index) · [Prototype and assembly](#prototype) · [Next bench tests](#next-steps) · [Reports and presentations](reports/README.md)
 
 ## Interactive design handover
 
@@ -13,7 +13,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 | Ask about the design, a component, or a simulation result. Choose a concise, engineering, or technical answer with links to the underlying records. | [Engineering Q&A](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#qa) |
 | Replay the 3,405-state mission, including ±175° yaw and ±90° pitch. Select a step to read the twelve rope tensions and inspect the body and adapter gaps. | [Mission replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#mission) · [Rope loads](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#loads) · [Clearance](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#clearance) |
 | Inspect the M5 bore-edge loads, the corrected M6 crown comparison, and the conditional strength and fatigue estimates. | [M5 contact](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#m5-contact) · [Strength and life](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#life) · [Free-space limits](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#limits) |
-| Find a wing target by ID. The simulation records 168 local acquisitions, 34 source-panel round trips and 0 installed-wing verifications across 168 targets. The test-tank fixture has its own results. | [Wing target finder](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#wing-fastener-finder) · [Wing report and CSV](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-report.html) · [Test-tank audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/fastener-inspection.html#fixture-audit) |
+| Find a wing target by ID. The simulation records 168 local acquisitions, 60 source-panel round trips and 0 installed-wing verifications across 168 targets. The test-tank fixture has its own results. | [Wing target finder](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#wing-fastener-finder) · [Wing report and data](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-report.html) · [Test-tank audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/fastener-inspection.html#fixture-audit) |
 | Locate the prototype components and trace the files behind each result. | [Build and fit checks](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#build) · [Evidence register](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#evidence) |
 
 [Archived standalone handover (89.4 MiB)](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/a1a3518c0746d4959204807147f7fe5f7bee9c54/reports/ASRC-500g-Design-Handover.html)
@@ -35,6 +35,20 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 ## Daily updates
 
 Dates follow the US Eastern calendar. Each entry links to its report or original study. [Report archive](reports/README.md) · [Time conventions](docs/time_conventions.md)
+
+## 2 December 2026
+
+### Wing fastener inspection with large body turns
+
+The 500 g U4+M2 now has **60 individual round trips across 168 marked fasteners** on the three original wing panels. Correcting the oval rim and searching more entry positions raised coverage from 34 to 54. Active steering added six more routes in Area 1. The area totals are **6/80**, **32/63** and **22/25**. Each route includes entry, a five-point simulated acquisition and withdrawal with twelve recorded rope tensions. The exterior fixture setup can differ between targets.
+
+- At **A1-001 and A1-002**, the head turns about **101°** with the carriage stationary during steering.
+- At **A1-057, A1-061, A1-065 and A1-069**, the head turns **164.2°** to look back toward the opening. At A1-065 the simulated round trip takes **51.4 s**. The peak rope tension is **29.99982 N** against a 30 N planning limit.
+- **108** whole-robot routes remain open. A1-055 and A1-063 have loaded acquisition poses with unverified approaches. Local probe geometry passes at all 168 targets. Installed-wing verification remains **0/168** and 95% tank-surface coverage remains unverified.
+
+[Play A1-065 in 3D](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html?target=A1-065) · [Watch the 17-second video](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/wing-large-turn/A1-065.mp4) · [Engineering report](simulations/u4m2/lanes_20261113/wing_large_turn_20261202/README.md) · [168-target register](simulations/u4m2/lanes_20261113/wing_large_turn_20261202/results/ASRC-Wing-Large-Turn-Register.csv) · [Twelve-rope timeline](simulations/u4m2/lanes_20261113/wing_large_turn_20261202/results/A1-065-tension-timeline.csv)
+
+[Download offline replay](simulations/u4m2/lanes_20261113/wing_large_turn_20261202/results/delivery/ASRC-Wing-Large-Turn-2026-12-02.html?raw=true) · [Download the evidence package](simulations/u4m2/lanes_20261113/wing_large_turn_20261202/results/delivery/ASRC-Wing-Large-Turn-2026-12-02-Evidence.zip?raw=true) · [Previous 54-route study](simulations/u4m2/lanes_20261113/wing_path_search_20261202/README.md)
 
 ## 1 December 2026
 

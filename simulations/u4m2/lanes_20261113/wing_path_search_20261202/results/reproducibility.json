@@ -1,0 +1,32 @@
+{
+  "evidence_cutoff_utc": "2026-12-02T07:23:32Z",
+  "evidence_cutoff_eastern": "2026-12-02 02:23:32 EST",
+  "evaluation_revision": "4b2ca6b1d8e9361b962a607dcb09d7b048b381e2",
+  "reviewed_main": "7957a154910001e37c2319e8af22ace4e86ad030",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "trimesh": "5.2.0",
+    "embreex": "4.4.0.post1",
+    "python-fcl": "0.7.0.11",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "vtk": "9.3.1",
+    "shapely": "2.2.0",
+    "numba": "0.68.1",
+    "matplotlib": "3.10.8",
+    "python": "3.12.14",
+    "node": "v24.22.1",
+    "chromium": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)"
+  },
+  "syntax_check": "Passed on Python study, geometry and receipt changes",
+  "data_integrity": "54 receipt hashes agree across path archive, replay register, search ledger and rim comparison",
+  "rim_distance_test": {
+    "closed_form_cases": 5,
+    "dense_comparison_segments": 300,
+    "samples_per_segment": 4097
+  },
+  "new_selected_route_checks": {
+    "original_direct_and_transfer_models": 18,
+    "explicit_three_rim_models": 2
+  }
+}

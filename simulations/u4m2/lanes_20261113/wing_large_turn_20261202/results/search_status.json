@@ -1,0 +1,823 @@
+{
+  "archived-holds": {
+    "targets": 80,
+    "states": 28,
+    "min_turn_deg": 90.0,
+    "yaw_step_deg": 8.0,
+    "start_index": 0,
+    "exact_targets": 1,
+    "checks": {
+      "attitudes": 20160,
+      "entire_offset_grid_rejected_by_body_rim": 2773,
+      "optical_pose_offers": 74365,
+      "all_five_in_window": 62230,
+      "guarded_coil_passes": 16248,
+      "all_five_native_owner_passes": 16147,
+      "matched_but_body_at_rim": 545,
+      "optically_matched_with_clear_body_rims": 15602,
+      "full_static_checks": 3526,
+      "head_at_native_rim": 11,
+      "probe_guard": 2453,
+      "rear_at_native_rim": 576,
+      "body_guard": 484
+    }
+  },
+  "first-controlled-holds": {
+    "targets": 80,
+    "states": 6,
+    "min_turn_deg": 125.0,
+    "yaw_step_deg": 4.0,
+    "start_index": 256,
+    "exact_targets": 0,
+    "checks": {
+      "attitudes": 8160,
+      "entire_offset_grid_rejected_by_body_rim": 6901,
+      "optical_pose_offers": 39042,
+      "all_five_in_window": 3444,
+      "guarded_coil_passes": 47,
+      "all_five_native_owner_passes": 44,
+      "optically_matched_with_clear_body_rims": 44,
+      "full_static_checks": 44,
+      "probe_guard": 36,
+      "head_at_native_rim": 8
+    }
+  },
+  "dense-edge": {
+    "targets": 3,
+    "states": 34,
+    "min_turn_deg": 90.0,
+    "yaw_step_deg": 2.0,
+    "start_index": 0,
+    "exact_targets": 0,
+    "checks": {
+      "attitudes": 3366,
+      "entire_offset_grid_rejected_by_body_rim": 490,
+      "optical_pose_offers": 23998,
+      "all_five_in_window": 12393,
+      "guarded_coil_passes": 973,
+      "all_five_native_owner_passes": 725,
+      "matched_but_body_at_rim": 73,
+      "optically_matched_with_clear_body_rims": 652,
+      "full_static_checks": 652,
+      "head_at_native_rim": 36,
+      "probe_guard": 586,
+      "body_guard": 29,
+      "rear_at_native_rim": 1
+    }
+  },
+  "early-refit": [
+    {
+      "id": "A1-015",
+      "window": 2,
+      "seed": 260,
+      "gravity_change_deg": 117.85239084722313,
+      "gaps_mm": [
+        17.6084200519674,
+        8.7578125,
+        18.592490699576636
+      ],
+      "score": -5.384474401666775,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-009",
+      "window": 0,
+      "seed": 261,
+      "gravity_change_deg": 122.15714224603286,
+      "gaps_mm": [
+        9.771114634868304,
+        8.1796875,
+        14.436234003618722
+      ],
+      "score": -6.479169569523943,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-005",
+      "window": 1,
+      "seed": 260,
+      "gravity_change_deg": 114.28822267926742,
+      "gaps_mm": [
+        21.985759150660023,
+        6.4453125,
+        17.938144698163498
+      ],
+      "score": -7.26927422151209,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-005",
+      "window": 1,
+      "seed": 261,
+      "gravity_change_deg": 115.58038985025883,
+      "gaps_mm": [
+        25.110766430139577,
+        6.4453125,
+        10.83787908424815
+      ],
+      "score": -7.424334282031058,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-019",
+      "window": 4,
+      "seed": 258,
+      "gravity_change_deg": 126.45960872083346,
+      "gaps_mm": [
+        8.381153961790574,
+        7.3125,
+        24.61796691634578
+      ],
+      "score": -7.862653046500014,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-017",
+      "window": 7,
+      "seed": 260,
+      "gravity_change_deg": 113.95959715432014,
+      "gaps_mm": [
+        13.493398740706702,
+        5.578125,
+        8.47212790321667
+      ],
+      "score": -8.097026658518416,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-017",
+      "window": 7,
+      "seed": 261,
+      "gravity_change_deg": 115.38335462872898,
+      "gaps_mm": [
+        19.376828372316623,
+        5.578125,
+        8.502022504059223
+      ],
+      "score": -8.267877555447477,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-015",
+      "window": 2,
+      "seed": 261,
+      "gravity_change_deg": 119.26233450876333,
+      "gaps_mm": [
+        23.458854488126185,
+        8.7578125,
+        5.876905714661184
+      ],
+      "score": -8.434574426390414,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-007",
+      "window": 10,
+      "seed": 259,
+      "gravity_change_deg": 120.09692831347596,
+      "gaps_mm": [
+        7.686147979910103,
+        5.8671875,
+        9.048210028734673
+      ],
+      "score": -8.544443897617114,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-013",
+      "window": 2,
+      "seed": 261,
+      "gravity_change_deg": 124.48748243284551,
+      "gaps_mm": [
+        6.975873753906974,
+        5.8671875,
+        13.964151033816393
+      ],
+      "score": -9.071310391941461,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-009",
+      "window": 4,
+      "seed": 261,
+      "gravity_change_deg": 131.37852547713717,
+      "gaps_mm": [
+        6.471444393661599,
+        5.578125,
+        21.2187833363011
+      ],
+      "score": -10.187298057256461,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-010",
+      "window": 10,
+      "seed": 257,
+      "gravity_change_deg": 136.47940208724913,
+      "gaps_mm": [
+        12.352350540451752,
+        6.15625,
+        42.0
+      ],
+      "score": -10.221278250469894,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-008",
+      "window": 0,
+      "seed": 257,
+      "gravity_change_deg": 151.63080757809243,
+      "gaps_mm": [
+        11.028482338015735,
+        7.890625,
+        13.386711248481618
+      ],
+      "score": -10.30507190937109,
+      "status": "fixture_reorientation_force"
+    },
+    {
+      "id": "A1-008",
+      "window": 1,
+      "seed": 258,
+      "gravity_change_deg": 151.11336339905066,
+      "gaps_mm": [
+        10.924083738041872,
+        7.6015625,
+        21.244378327751647
+      ],
+      "score": -10.532041107886077,
+      "status": "fixture_reorientation_force"
+    }
+  ],
+  "gravity": [
+    {
+      "id": "A1-065",
+      "window": 0,
+      "seed": 259,
+      "gravity_change_deg": 27.178940818174542,
+      "gaps_mm": [
+        11.916854216193776,
+        7.890625,
+        10.963392119275483
+      ],
+      "score": 4.629152101819055,
+      "success": false,
+      "frame_gravity_error_deg": [],
+      "checks": {
+        "Guide lies outside the supported bellmouth tangent domain": 1
+      }
+    },
+    {
+      "id": "A1-065",
+      "window": 6,
+      "seed": 256,
+      "gravity_change_deg": 29.74502890742434,
+      "gaps_mm": [
+        12.065314996394356,
+        5.8671875,
+        39.44140872062374
+      ],
+      "score": 2.2977840311090794,
+      "success": true,
+      "frame_gravity_error_deg": [
+        29.74502890742434,
+        18.797866648039182,
+        5.448008369225979,
+        3.22068291795648,
+        1.4608955438639657
+      ],
+      "checks": {
+        "all_five_in_window": 42,
+        "guarded_coil_passes": 32,
+        "all_five_native_owner_passes": 32,
+        "body_at_native_rim": 22
+      }
+    },
+    {
+      "id": "A1-069",
+      "window": 12,
+      "seed": 259,
+      "gravity_change_deg": 30.258627519205074,
+      "gaps_mm": [
+        8.653559403245993,
+        5.0,
+        13.501662612750515
+      ],
+      "score": 1.3689646976953913,
+      "success": true,
+      "frame_gravity_error_deg": [
+        30.258627519205074,
+        19.31907444131252,
+        8.244222626869343
+      ],
+      "checks": {
+        "all_five_in_window": 28,
+        "guarded_coil_passes": 18,
+        "all_five_native_owner_passes": 18,
+        "body_at_native_rim": 6
+      }
+    },
+    {
+      "id": "A1-063",
+      "window": 12,
+      "seed": 259,
+      "gravity_change_deg": 33.61405334812684,
+      "gaps_mm": [
+        7.286626676823303,
+        5.2890625,
+        6.0922725175408345
+      ],
+      "score": 1.2553760982247795,
+      "success": true,
+      "frame_gravity_error_deg": [
+        33.61405334812684,
+        22.846153954826004,
+        18.750423375022756,
+        13.885132062633161,
+        6.789549827471832
+      ],
+      "checks": {
+        "all_five_in_window": 23,
+        "guarded_coil_passes": 23,
+        "all_five_native_owner_passes": 23,
+        "body_at_native_rim": 15
+      }
+    },
+    {
+      "id": "A1-057",
+      "window": 9,
+      "seed": 260,
+      "gravity_change_deg": 37.64153215954656,
+      "gaps_mm": [
+        6.6160461958113,
+        5.2890625,
+        6.458057401718008
+      ],
+      "score": 0.7720786408544136,
+      "success": false,
+      "frame_gravity_error_deg": [
+        37.64153215954656,
+        26.64023507175762,
+        15.798912655295366,
+        4.491212077342206,
+        1.0710295195927335,
+        0.3822385456531869,
+        0.4330045597138723,
+        0.1750950417920521
+      ],
+      "checks": {
+        "all_five_in_window": 35,
+        "guarded_coil_passes": 21,
+        "all_five_native_owner_passes": 21,
+        "body_at_native_rim": 17,
+        "probe_guard": 4
+      }
+    },
+    {
+      "id": "A1-057",
+      "window": 9,
+      "seed": 261,
+      "gravity_change_deg": 39.92474042217818,
+      "gaps_mm": [
+        15.019432325292897,
+        5.2890625,
+        11.945364702251979
+      ],
+      "score": 0.4980936493386183,
+      "success": true,
+      "frame_gravity_error_deg": [
+        39.92474042217818,
+        28.89666228650442,
+        17.956136696336316,
+        6.671373121005075,
+        0.5969048349887496
+      ],
+      "checks": {
+        "all_five_in_window": 9,
+        "guarded_coil_passes": 5,
+        "all_five_native_owner_passes": 5
+      }
+    },
+    {
+      "id": "A1-055",
+      "window": 9,
+      "seed": 259,
+      "gravity_change_deg": 44.5375232696787,
+      "gaps_mm": [
+        10.80027168005715,
+        6.734375,
+        26.34153848089504
+      ],
+      "score": 1.3898722076385557,
+      "success": true,
+      "frame_gravity_error_deg": [
+        44.5375232696787,
+        33.92563206100307,
+        22.528091615563163,
+        19.385159994783223
+      ],
+      "checks": {
+        "all_five_in_window": 6,
+        "guarded_coil_passes": 6,
+        "all_five_native_owner_passes": 6,
+        "body_at_native_rim": 3
+      }
+    },
+    {
+      "id": "A1-066",
+      "window": 5,
+      "seed": 259,
+      "gravity_change_deg": 47.78635447696542,
+      "gaps_mm": [
+        6.797205545267204,
+        7.0234375,
+        31.31178831607332
+      ],
+      "score": 1.0628430080313533,
+      "success": false,
+      "frame_gravity_error_deg": [
+        47.78635447696542,
+        37.89657465731342,
+        27.02122980957807,
+        15.583531783786784,
+        3.5536069785057522,
+        0.34972186322189996,
+        0.10552310599701771
+      ],
+      "checks": {
+        "all_five_in_window": 6,
+        "guarded_coil_passes": 0,
+        "mechanical_gate": 6
+      }
+    },
+    {
+      "id": "A1-056",
+      "window": 10,
+      "seed": 260,
+      "gravity_change_deg": 51.49506599022938,
+      "gaps_mm": [
+        9.757219388272084,
+        5.2890625,
+        25.211154038606736
+      ],
+      "score": -0.8903454188275255,
+      "success": false,
+      "frame_gravity_error_deg": [
+        51.49506599022938,
+        40.48578584634781,
+        28.971168329505527,
+        16.917831020336354,
+        4.42475073166195,
+        0.34640674339257704,
+        0.0819567361069152
+      ],
+      "checks": {
+        "all_five_in_window": 0,
+        "mechanical_gate": 6
+      }
+    },
+    {
+      "id": "A1-052",
+      "window": 7,
+      "seed": 261,
+      "gravity_change_deg": 53.84716211103016,
+      "gaps_mm": [
+        9.715687579613494,
+        5.8671875,
+        25.180328331718556
+      ],
+      "score": -0.5944719533236187,
+      "success": false,
+      "frame_gravity_error_deg": [
+        53.84716211103016,
+        43.090919904179486,
+        31.534773540452736,
+        19.31423586105897,
+        6.641058412381443,
+        0.4960648931245437,
+        0.11375480770803262
+      ],
+      "checks": {
+        "all_five_in_window": 0,
+        "mechanical_gate": 6
+      }
+    },
+    {
+      "id": "A1-066",
+      "window": 4,
+      "seed": 257,
+      "gravity_change_deg": 54.6611430361962,
+      "gaps_mm": [
+        9.119501983871366,
+        8.1796875,
+        38.72061672727085
+      ],
+      "score": 1.6203503356564566,
+      "success": false,
+      "frame_gravity_error_deg": [
+        54.6611430361962,
+        44.98781882769212,
+        34.294498222006624,
+        23.025224633337686,
+        11.030635288421069,
+        0.4274837744096897,
+        0.32067139207768913,
+        0.006951637895464434
+      ],
+      "checks": {
+        "all_five_in_window": 0,
+        "mechanical_gate": 7
+      }
+    }
+  ],
+  "gravity-side": [
+    {
+      "id": "A1-001",
+      "window": 11,
+      "seed": 153,
+      "gravity_change_deg": 7.181950867087918,
+      "gaps_mm": [
+        8.754619054516368,
+        5.2890625,
+        42.0
+      ],
+      "score": 4.42722839594945,
+      "success": true,
+      "frame_gravity_error_deg": [
+        7.181950867087918
+      ],
+      "checks": {
+        "all_five_in_window": 9,
+        "guarded_coil_passes": 6,
+        "all_five_native_owner_passes": 6,
+        "probe_guard": 1,
+        "head_at_native_rim": 1
+      }
+    }
+  ],
+  "gravity-routes": [
+    {
+      "id": "A1-055",
+      "seed": 266,
+      "capture_bend_deg": 160.45910148798401,
+      "full_path": false,
+      "checks": {
+        "terminal_feed_crossing_head_swept_guard": 2,
+        "terminal_feed_swept_body_at_native_rim": 4,
+        "crossing_head_swept_guard": 16
+      }
+    },
+    {
+      "id": "A1-065",
+      "seed": 262,
+      "capture_bend_deg": 165.1469123936097,
+      "full_path": false,
+      "checks": {
+        "terminal_feed_body_swept_point_violation": 1,
+        "terminal_feed_crossing_head_swept_guard": 2,
+        "terminal_feed_swept_body_at_native_rim": 4,
+        "crossing_head_swept_guard": 12
+      }
+    },
+    {
+      "id": "A1-069",
+      "seed": 263,
+      "capture_bend_deg": 161.4817697478643,
+      "full_path": false,
+      "checks": {
+        "terminal_feed_crossing_head_swept_guard": 2,
+        "terminal_feed_swept_body_at_native_rim": 4,
+        "crossing_head_swept_guard": 16
+      }
+    },
+    {
+      "id": "A1-057",
+      "seed": 265,
+      "capture_bend_deg": 158.10985314404732,
+      "full_path": false,
+      "checks": {
+        "terminal_feed_crossing_head_swept_guard": 2,
+        "terminal_feed_swept_body_at_native_rim": 4,
+        "crossing_head_swept_guard": 16
+      }
+    },
+    {
+      "id": "A1-063",
+      "seed": 264,
+      "capture_bend_deg": 158.17556500684935,
+      "full_path": false,
+      "checks": {
+        "terminal_feed_body_swept_point_violation": 2,
+        "terminal_feed_crossing_head_swept_guard": 2,
+        "terminal_feed_swept_body_at_native_rim": 4,
+        "crossing_head_swept_guard": 8
+      }
+    }
+  ],
+  "threaded": [
+    {
+      "id": "A1-065",
+      "checks": {
+        "interpolation_rope_force": 4,
+        "new_bounded_waypoints": 4,
+        "layer_crossing_head_swept_guard": 23,
+        "layer_probe_guard": 7,
+        "layer_head_at_native_rim": 9,
+        "layer_body_at_native_rim": 50,
+        "layer_body_guard": 83
+      },
+      "full_path": true
+    },
+    {
+      "id": "A1-069",
+      "checks": {
+        "layer_crossing_head_swept_guard": 51,
+        "layer_body_guard": 120,
+        "layer_head_at_native_rim": 16,
+        "layer_body_at_native_rim": 92,
+        "layer_probe_guard": 88,
+        "edge_head_at_native_rim": 4,
+        "edge_body_at_native_rim": 80,
+        "no_certified_feed_and_bend_schedule": 2
+      },
+      "full_path": false
+    },
+    {
+      "id": "A1-063",
+      "checks": {
+        "interpolation_rope_force": 10,
+        "new_bounded_waypoints": 10,
+        "layer_crossing_head_swept_guard": 48,
+        "layer_head_at_native_rim": 14,
+        "layer_body_guard": 170,
+        "layer_probe_guard": 28,
+        "layer_body_at_native_rim": 90,
+        "edge_articulation_interval_margin": 4,
+        "edge_body_guard": 2,
+        "edge_head_at_native_rim": 2,
+        "edge_body_at_native_rim": 76,
+        "no_certified_feed_and_bend_schedule": 2
+      },
+      "full_path": false
+    }
+  ],
+  "neighbor": [
+    {
+      "target_id": "A1-061",
+      "shift_mm": [
+        -0.01989676986798746,
+        -0.04679141308753357,
+        25.007449193914628
+      ],
+      "completed_phases": 9,
+      "status": "certified"
+    }
+  ],
+  "compact-neighbors": [
+    {
+      "target_id": "A1-069",
+      "shift_mm": [
+        0.0,
+        0.2756166706048475,
+        -27.99864345709304
+      ],
+      "completed_phases": 9,
+      "status": "certified"
+    },
+    {
+      "target_id": "A1-057",
+      "shift_mm": [
+        -0.01989676986798746,
+        -0.3224080846921147,
+        53.00609265098313
+      ],
+      "completed_phases": 9,
+      "status": "certified"
+    }
+  ],
+  "alternative-entry-055": [
+    {
+      "id": "A1-055",
+      "checks": {
+        "layer_crossing_head_swept_guard": 25,
+        "layer_head_at_native_rim": 6,
+        "layer_body_at_native_rim": 38,
+        "layer_probe_guard": 3,
+        "layer_body_guard": 33,
+        "edge_articulation_interval_margin": 42,
+        "no_certified_feed_and_bend_schedule": 1
+      },
+      "full_path": false
+    }
+  ],
+  "compact": [
+    {
+      "start_depth_mm": -280.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -272.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -288.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -264.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -296.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -248.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -312.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -216.0,
+      "status": "crossing_head_swept_guard"
+    },
+    {
+      "start_depth_mm": -344.0,
+      "status": "certified",
+      "active_feed_mm": 344.0,
+      "gaps_mm": [
+        5.424446528254549,
+        5.0,
+        16.884919578823087
+      ]
+    }
+  ],
+  "spatial_fit_count": 286,
+  "spatial_fit_targets": 36,
+  "reused_passage_candidates": [
+    "A1-061",
+    "A1-069",
+    "A1-057"
+  ],
+  "other_inward_targets_checked": 77,
+  "all_checked_alternatives": [
+    {
+      "id": "A1-001",
+      "trace_sha256": "7eb1d1d606e627981fadee394c893439ec00063e602e36c105e59f69cfcff0df",
+      "selected": true,
+      "study": "large_turn_20261202",
+      "active_turn_deg": 101.0352271163236,
+      "active_feed_mm": 0.0
+    },
+    {
+      "id": "A1-002",
+      "trace_sha256": "7679329a9f8d03136fad6c0410c3ad7b3a673e81e59e2afa1ac1d3ce4313985a",
+      "selected": true,
+      "study": "large_turn_20261202",
+      "active_turn_deg": 101.06850183391775,
+      "active_feed_mm": 0.0
+    },
+    {
+      "id": "A1-069",
+      "trace_sha256": "fa3c33028f26a18eb27e6bb73fcec8a726c6830d0a58e7454af95e218e78321b",
+      "selected": true,
+      "study": "translated_large_turn",
+      "active_turn_deg": 164.15594907510825,
+      "active_feed_mm": 344.0
+    },
+    {
+      "id": "A1-057",
+      "trace_sha256": "5c9d3536703b5680acc09e791e8bf47889b4e823c6fc3b164853407ce9001a7c",
+      "selected": true,
+      "study": "translated_large_turn",
+      "active_turn_deg": 164.15594907510825,
+      "active_feed_mm": 344.0
+    },
+    {
+      "id": "A1-065",
+      "trace_sha256": "431203d7228958802db60df7216676e290e76c069c6730ef79565f31a998c113",
+      "selected": true,
+      "study": "compact_large_turn_entry",
+      "active_turn_deg": 164.15594907510825,
+      "active_feed_mm": 344.0
+    },
+    {
+      "id": "A1-065",
+      "trace_sha256": "d50ae8c2bb34178837ee1095a2d0c3b06490095a4fa90f63a4bb6dd9783400e4",
+      "selected": false,
+      "study": "large_turn_depth_search",
+      "active_turn_deg": 164.15594907510825,
+      "active_feed_mm": 680.0
+    },
+    {
+      "id": "A1-061",
+      "trace_sha256": "1abcae7bc7a8e20054da5f26c942a05b4304ff5f1449ebbe8ba4529a07961d55",
+      "selected": true,
+      "study": "translated_large_turn",
+      "active_turn_deg": 164.15594907510825,
+      "active_feed_mm": 680.0
+    }
+  ]
+}

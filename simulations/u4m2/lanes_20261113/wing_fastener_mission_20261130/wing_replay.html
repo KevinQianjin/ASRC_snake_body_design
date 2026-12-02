@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ASRC · Wing fastener inspection</title>
+  <style>
+    :root{font-family:Inter,system-ui,sans-serif;color:#172d33;background:#f1f5f5}
+    *{box-sizing:border-box}
+    body{margin:0;min-width:320px}
+    main{max-width:1510px;margin:auto;padding:clamp(18px,3vw,45px)}
+    h1,h2,p{margin:0}
+    header{margin:5px 0 20px}
+    h1{font-weight:740;font-size:clamp(28px,4.5vw,58px);letter-spacing:-.055em}
+    h2{font-size:18px;letter-spacing:-.018em}
+    p,small{color:#405e66;line-height:1.5}
+    header p{margin-top:8px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+    .stat,.card{background:#fff;border:1px solid #ccdbda;border-radius:12px}
+    .stat{padding:13px 17px}
+    .stat span{color:#3c6068;font-size:13px}
+    .stat strong{display:block;font-size:clamp(19px,3vw,31px);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+    .content{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(270px,1fr);gap:14px}
+    #view{background:#0c2530;width:100%;height:clamp(300px,54vh,620px);display:block;border-radius:8px;touch-action:none;cursor:grab}
+    .card{padding:14px;min-width:0}
+    .controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px;margin:0 0 9px;font-size:14px}
+    button,select{font:inherit;border:1px solid #a8bdbb;background:#fff;color:#143b42;border-radius:7px;padding:7px 9px;min-height:37px}
+    button{cursor:pointer}button:hover{border-color:#127371}
+    button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #1a817c;outline-offset:2px}
+    button:disabled{opacity:.5;cursor:default}
+    #play{background:#075d5a;color:white;border-color:#075d5a;min-width:70px}
+    .bar{display:flex;gap:8px;align-items:center;margin:9px 0 0}
+    .bar input{min-width:100px;flex:1;accent-color:#14736f}
+    #time-readout{font:13px ui-monospace,monospace;text-align:right;min-width:95px}
+    #phase{font-weight:650;margin:5px 0 6px}
+    .aside-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin:15px 0}
+    .aside-grid div{padding:8px 9px;background:#eef5f3;border-radius:6px}
+    .aside-grid span{color:#42666b;font-size:12px;display:block}
+    .aside-grid strong{font:600 13.5px ui-monospace,monospace;color:#19444b;display:block;overflow-wrap:anywhere;margin-top:4px}
+    #ropes{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:8px}
+    .rope{position:relative;isolation:isolate;border-radius:4px;padding:5px 4px;display:flex;justify-content:space-between;background:#edf4f4;font-size:12px;overflow:hidden}
+    .rope::before{content:"";position:absolute;inset:0 auto 0 0;background:#a6d8d2;width:var(--load,0%);z-index:-1}
+    #ledger{margin-top:15px}
+    #ledger h2{margin-bottom:8px}
+    .table-wrap{overflow:auto;max-height:385px;margin-top:8px}
+    table{border-collapse:collapse;width:100%;font-size:14px}
+    th,td{text-align:left;padding:8px;border-bottom:1px solid #e4eded;white-space:nowrap}
+    th{position:sticky;top:0;background:white}
+    td button{min-height:30px;padding:3px 6px}
+    tr[aria-current=true]{background:#edf5f1}
+    .passed{color:#117350}
+    .open{color:#9f503e}
+    #error{margin:10px 0;padding:12px;border:1px solid #b6574d;color:#8f3328}
+    .key{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 4px;color:#425c63;font-size:12px}
+    .key span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--color)}
+    @media(max-width:850px){.content{grid-template-columns:1fr}}
+    @media(max-width:520px){.stat{padding:8px}.stat span{font-size:11px}th,td{padding:6px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Wing fastener inspection</h1>
+    <p>168 annotated rivets on the three original Drive panels. Select an ID to inspect its simulated acquisition and approach.</p>
+  </header>
+  <section class="stats" aria-label="Inspection results">
+    <div class="stat"><span>Registered wing-tank paths</span><strong id="registered">–</strong></div>
+    <div class="stat"><span>Complete paths on source panels</span><strong id="partial">–</strong></div>
+    <div class="stat"><span>Local probe captures</span><strong id="local">–</strong></div>
+  </section>
+  <p id="error" hidden></p>
+  <div class="content">
+    <section class="card" aria-label="Three-dimensional replay">
+      <div class="controls">
+        <label>Probe cross-section <select id="section" disabled></select></label>
+        <label>Area <select id="area" disabled><option value="0">All areas</option><option value="1">Area 1</option><option value="2">Area 2</option><option value="3">Area 3</option></select></label>
+        <label>Fastener <select id="target" disabled></select></label>
+        <button id="overview" type="button">Overview</button>
+        <button id="focus" type="button">Focus target</button>
+      </div>
+      <canvas id="view" tabindex="0" aria-label="Rotate the actual wing panels by dragging or using arrow keys"></canvas>
+      <div class="key"><span style="--color:#e5775e">Rivet target</span><span style="--color:#f4ac45">Selected or exposing</span><span style="--color:#23b68a">Logged exposure</span><span style="--color:#4bbadc">Snake-body envelope</span><span style="--color:#9eacba">Rear feed</span></div>
+      <div class="bar">
+        <button id="play" type="button" disabled>Play</button>
+        <input id="time" type="range" min="0" max="0" step="any" value="0" aria-label="Simulation time" disabled>
+        <output id="time-readout">0.00 / 0.00 s</output>
+        <button id="capture" type="button" disabled>Jump to capture</button>
+      </div>
+    </section>
+    <aside class="card">
+      <h2 id="selected">Select a fastener</h2>
+      <p id="phase">Loading source geometry</p>
+      <p id="status"></p>
+      <div class="aside-grid" aria-label="Current pose and evidence">
+        <div><span>Source cutout</span><strong id="cutout">–</strong></div>
+        <div><span>Logged capture</span><strong id="receipt">–</strong></div>
+        <div><span id="gap-label">Min. swept gap</span><strong id="clearance">–</strong></div>
+        <div><span>Coil standoff</span><strong id="coil">–</strong></div>
+        <div><span id="turn-label">View-axis turn</span><strong id="turn">–</strong></div>
+        <div><span>Yaw / pitch</span><strong id="orientation">–</strong></div>
+        <div><span>Head XYZ (mm)</span><strong id="xyz">–</strong></div>
+      </div>
+      <h2>Rope tensions (N)</h2>
+      <div id="ropes"></div>
+    </aside>
+  </div>
+  <section class="card" id="ledger">
+    <h2>Target register</h2>
+    <p>Source-panel routes use the measured cutouts and known solids. Registered wing-tank results require the installed enclosing geometry and access datum.</p>
+    <div class="table-wrap" tabindex="0" aria-label="Fastener result table">
+      <table><thead><tr><th>Target</th><th>Local probe capture</th><th>Source-panel path</th><th>Registered wing-tank capture</th></tr></thead><tbody id="records"></tbody></table>
+    </div>
+  </section>
+</main>
+<script id="payload" type="application/octet-stream">__PAYLOAD__</script>
+<script type="module">__SCRIPT__</script>
+</body>
+</html>
