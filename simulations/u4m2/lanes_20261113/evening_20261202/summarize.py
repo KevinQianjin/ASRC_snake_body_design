@@ -43,6 +43,10 @@ for ring in ("ring_0", "ring_1"):
             "hemi05_pct": f["hemi05_max_abs_principal_pct"],
             "vm_over_sigma_y50": k / 50.0,
             "p0_over_shakedown_sigma_y50": f["p_max_MPa"] / (SHAKEDOWN_P0_OVER_K * 50.0 / math.sqrt(3)),
+            # Hertzian scaling p, vm ~ F^(1/3): force at which first yield (vm = 50 MPa) or the
+            # shakedown limit (p0 = 4.7 k) would be reached at this edge radius
+            "F_first_yield_sigma50_N": f["force_N"] * (50.0 / k) ** 3,
+            "F_shakedown_sigma50_N": f["force_N"] * ((SHAKEDOWN_P0_OVER_K * 50.0 / math.sqrt(3)) / f["p_max_MPa"]) ** 3,
             "p_max_with_30nov_force_reduction_MPa": (f["p_max_MPa"] * FORCE_RATIO[ring][r_e] ** (1 / 3)
                                                      if r_e in FORCE_RATIO[ring] else None),
         })
@@ -85,7 +89,8 @@ for t in table:
     print(f"{t['ring']:6} {t['r_edge_mm']:5.2f} {t['force_N']:6.2f} {t['p_max_MPa']:7.1f} {t['p_mean_MPa']:7.1f} "
           f"{t['vm_max_MPa']:6.1f} {t['vm_depth_mm']:6.3f} {t['a_over_r_edge']:5.2f} {str(t['halfspace_valid']):>5} "
           f"{t['hemi05_pct']:6.2f} {t['vm_over_sigma_y50']:6.2f} {t['p0_over_shakedown_sigma_y50']:6.2f} "
-          f"{(t['p_max_with_30nov_force_reduction_MPa'] or float('nan')):6.1f}")
+          f"{(t['p_max_with_30nov_force_reduction_MPa'] or float('nan')):6.1f} "
+          f"Fy={t['F_first_yield_sigma50_N']:6.2f} Fsd={t['F_shakedown_sigma50_N']:6.2f}")
 for p in plastic:
     print(f"plastic {p['ring']} r_e={p['r_edge_mm']:.2f} sy={p['sigma_y_MPa']:.0f}: A={p['area_required_mm2']:.3f} mm2 depth={1000*p['flattening_depth_mm']:.1f} um")
 

@@ -24,7 +24,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 | --- | --- |
 | [Wing fastener inspection](docs/project_index.md#wing-fastener-inspection) | [Three-opening study](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [Per-fastener and per-opening results](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/target_port_status.csv) · [Shared-fixture inspection sequences](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/connected_pairs.json) |
 | [U modules and NiTi springs](docs/project_index.md#u-modules-and-niti-springs) | [Leaf-spring installation](docs/installation_guide.md#2-install-the-u-module-leaf-springs) · [U1 recessed backstop](cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md) · [Cage and blade loads](simulations/u4m2/extreme_tests/round2_20261119/results/u_structure/u_assembly.json) |
-| [M5 structure and rotating seats](docs/project_index.md#m5-structure-and-rotating-seats) | [Bore-edge contact study](simulations/u4m2/lanes_20261113/evening_20261130/README.md) · [Retained-seat CAD](cad/lanes_u4m2/retained_seat_20261118/README.md) · [Pin and web checks](simulations/u4m2/extreme_tests/round2_20261119/results/m5_structure/) |
+| [M5 structure and rotating seats](docs/project_index.md#m5-structure-and-rotating-seats) | [Bore-edge contact study](simulations/u4m2/lanes_20261113/evening_20261130/README.md) · [Edge contact stress](simulations/u4m2/lanes_20261113/evening_20261202/README.md) · [Retained-seat CAD](cad/lanes_u4m2/retained_seat_20261118/README.md) · [Pin and web checks](simulations/u4m2/extreme_tests/round2_20261119/results/m5_structure/) |
 | [M6 guides and bonded mounts](docs/project_index.md#m6-guides-and-bonded-mounts) | [0.25 mm socket candidate](cad/lanes_u4m2/m6_bond_gap_20261119/README.md) · [Crowned land](cad/lanes_u4m2/m6_crowned_land_20261120/README.md) · [Corrected crown strain](reports/daily/Evening_Report_2026_11_28.md#32-corrected-crown-sections-give-only-46) |
 | [Rope routing and winch transmission](docs/project_index.md#rope-routing-and-winch-transmission) | [Shared-bore routing](reports/projects/rope_routing/M5_Seat_and_Shared_Bore_2026_11_19.md) · [Reversal tests](simulations/u4m2/extreme_tests/round2_20261119/results/rope_control/) |
 | [Motion control and tank clearance](docs/project_index.md#motion-control-and-tank-clearance) | [Full-cycle report](reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Twelve-rope tension appendix](simulations/u4m2/lanes_20261113/cycle_closeout_20261119/results/yaw_pitch/ROPE_TENSIONS.md) · [500 g fixed-winch data](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/per_step.csv.gz) |
@@ -38,6 +38,26 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 Dates follow the US Eastern calendar. Each entry links to its report or original study. [Report archive](reports/README.md) · [Time conventions](docs/time_conventions.md)
 
 ## 2 December 2026
+
+<a id="2-december-2026--evening-report-m5-bore-edge-contact-stress"></a>
+
+### Evening Report — local contact stress at the M5 bore exit edges
+
+The M5 NiTi rod bears on the PA12 hub-ring bore exit edges in the ±175° yaw phases, with 23.9 N on `ring_0` and 13.3 N on `ring_1`. A half-space contact model resolved the local contact pressure and the stress below the surface on the exact rod and rounded-edge geometry. Edge radii from 0.05 to 2 mm were tested.
+
+**Run start** 2 December 2026 at 20:02:38 EST (3 December 2026 at 01:02:38 UTC).
+
+| Check | Result |
+| --- | --- |
+| Peak contact pressure, `ring_0` / `ring_1` | 0.05 mm edge: **814 / 609 MPa**. 0.5 mm: **303 / 246 MPa**. 2 mm: **190 / 153 MPa**. |
+| Highest stress below the surface | **1.8–8.9×** the PA12 tensile strength of 50 MPa at every edge radius that fits the 3.05 mm ring. |
+| Allowable rod force without progressive deformation | About **2.2 N** at a 0.5 mm edge radius, **4.5–4.7 N** at 1 mm and **8.8–9.2 N** at 2 mm. The rod applies 23.9 N and 13.3 N. |
+| Grid check and solver check | Peak pressure changes by at most **0.10%** between the 128² and 256² grids. The solver matches the Hertz solution within 0.5%. |
+| Strain averaged over 0.5 mm at the edge | `ring_0` **1.33–1.37%**, above the 1.2% screen. `ring_1` 0.73–0.74%. Both are lower bounds. |
+
+Rounding or chamfering the edge cannot make the present rod force acceptable. The PA12 edge is expected to yield, with an estimated 14–118 µm of flattening, and to deform further under repeated yaw cycles. The next step is to move bend out of M5 and so remove the contact force. A conformal or bearing interface is the fallback. Linear elastic, frictionless, half-space model. No CAD change and no hardware data.
+
+[Evening Report](reports/daily/Evening_Report_2026_12_02.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261202/README.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261202/results/evening_20261202_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261202/HANDOFF.md)
 
 ### Three-entry search for the 168 wing fasteners
 
@@ -61,21 +81,9 @@ Evidence cutoff **2026-12-02 14:44:22 EST (2026-12-02 19:44:22 UTC)**. Earlier o
 
 ### Evening Report — M5 bore-edge contact loads in the PA12 strain screen
 
-The resolved rod/bore-edge contact forces from 30 November were applied as edge tractions on the CAD bore exit edges of the M5 hub rings, with the rod's reaction returned through its sleeves, in the archived linear FE body.
+The resolved rod and bore-edge contact loads were added to the M5 hub-ring strain screen. The `ring_1` 0.5 mm gauge rose from 2.37% to 2.65%. The 1.0 mm gauge rose from 1.10% to 1.21%, above the 1.2% screen. The governing crown gauge did not rise (4.19% to 4.12%). Mesh tiers agree within 1.14%. The strain at the edge itself was not resolved; the 2 December evening study resolves it.
 
-**Run start** 1 December 2026 at 20:02:07 EST (2 December 2026 at 01:02:07 UTC).
-
-| Check | Result |
-| --- | --- |
-| `ring_1` gauge, peak states 1,760 / 1,812 / 1,843 | 0.5 mm: **2.37% → 2.65%** (+12%). 1.0 mm: **1.10% → 1.21%**, now above the 1.2% screen. |
-| Governing crown gauge | Not raised: 4.19% → 4.12% (0.5 mm). The `ring_0` contact is on the opposite side of the ring from the crown peak. |
-| Mesh tiers (147,498 vs 228,446 tets) | Fixed gauge sites agree within **1.14%** (acceptance < 5%). |
-| Envelope, 64 resolved contact states (stride-20 yaw subset) | `ring_1` 0.5 mm max **2.36% → 2.63%**; the 1.0 mm gauge exceeds 1.2% in **3** states (max 1.219%), none before. |
-| CAD edge check | Bore exit edges in the CAD lattice lie 0.020–0.024 mm from the contact model's edges. |
-
-The strain at the contact edge itself is not resolved: edge-centred gauges read 0.6–2.7% depending on the assumed load patch and change by up to 21% between meshes. It needs a local contact model and the real edge radius. Linear FE, frictionless sharp edge, D0-frame wrenches; no hardware data.
-
-[Evening Report](reports/daily/Evening_Report_2026_12_01.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261201/README.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261201/results/evening_20261201_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261201/HANDOFF.md)
+[Evening Report](reports/daily/Evening_Report_2026_12_01.md) · [Study](simulations/u4m2/lanes_20261113/evening_20261201/README.md) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261201/HANDOFF.md)
 
 <a id="earlier-results"></a>
 
