@@ -37,25 +37,35 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 
 Dates follow the US Eastern calendar. Each entry links to its report or original study. [Report archive](reports/README.md) · [Time conventions](docs/time_conventions.md)
 
+## 3 December 2026
+
+<a id="3-december-2026--evening-report-bend-redistribution-at-the-m5-contact-pose"></a>
+
+### Evening Report — bend redistribution at the M5-contact pose
+
+The 12 winch commands were re-solved at two archived ±175° yaw poses (states 1,843 and 1,760) to move bend out of M5. The 500 g head kept its pointing (yaw and elevation within 0.03°). Each result is a sequence of quasi-static equilibria using the archived rod plant, rope law and controller acceptance check. It is a one-pose study, not a motion replay.
+
+**Run start** 3 December 2026 at 20:02:09 EST (4 December 2026 at 01:02:09 UTC).
+
+| Check | Result |
+| --- | --- |
+| Can both bend targets be met? | **Yes in the rod model.** M5 79.9° → **39.6°** and M6 44.7° → **28.6°**, with 150 N or 250 N peak tension and a ≥ 5.9 mm tank gap. This needs U1–U4 bent **25–31° each** (archived mission maximum 9°), and the head moves ≈ 0.5 m. |
+| Does that remove the M5 rod contact? | **No. It rises to 127–306 N** (archived 37 N). The extra B/C rope tension raises the M5 guide-station forces from 27 N to 68–147 N. |
+| What controls the contact? | **The M5 guide-station load (B + C rope tension), not the end bend alone.** With the B and C sums each capped at 50 N, the contact falls to **6.1 N (−84%)**. `ring_0` contact disappears, NiTi strain drops from 3.40% to 2.51%, and M6 has no contact. M5 stays at 44.6° and M6 at 33.6°, both above their targets. |
+| Pushing M5 to 40° by the most direct route | The bend moves into M6 (≈ 84°) and creates **23.3 N** of M6 contact. |
+| Verification | The archived equilibrium and contact (37.04 N) are reproduced exactly. Sensitivities match finite differences within 0.5%. The recorded command paths replay with the archived solver (≤ 1e-7 deviation). |
+
+No state yet meets every acceptance item. The best one still has 6.1 N of edge contact, above the 2.2–4.7 N tolerable for edge radii ≤ 1 mm, and exceeds the 250 N ceiling by 0.0007 N. Still unchecked: U modules at 25–31°, and the motion path. Next: redistribution with the guide-station load as an explicit constraint. No CAD change; 500 g payload; no backbone end ferrule; no hardware data.
+
+[Evening Report](reports/daily/Evening_Report_2026_12_03.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261203/README.md) · [All checked states](simulations/u4m2/lanes_20261113/evening_20261203/results/checked_states.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261203/results/evening_20261203_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261203/HANDOFF.md)
+
 ## 2 December 2026
 
 <a id="2-december-2026--evening-report-m5-bore-edge-contact-stress"></a>
 
 ### Evening Report — local contact stress at the M5 bore exit edges
 
-The M5 NiTi rod bears on the PA12 hub-ring bore exit edges in the ±175° yaw phases, with 23.9 N on `ring_0` and 13.3 N on `ring_1`. A half-space contact model resolved the local contact pressure and the stress below the surface on the exact rod and rounded-edge geometry. Edge radii from 0.05 to 2 mm were tested.
-
-**Run start** 2 December 2026 at 20:02:38 EST (3 December 2026 at 01:02:38 UTC).
-
-| Check | Result |
-| --- | --- |
-| Peak contact pressure, `ring_0` / `ring_1` | 0.05 mm edge: **814 / 609 MPa**. 0.5 mm: **303 / 246 MPa**. 2 mm: **190 / 153 MPa**. |
-| Highest stress below the surface | **1.8–8.9×** the PA12 tensile strength of 50 MPa at every edge radius that fits the 3.05 mm ring. |
-| Allowable rod force without progressive deformation | About **2.2 N** at a 0.5 mm edge radius, **4.5–4.7 N** at 1 mm and **8.8–9.2 N** at 2 mm. The rod applies 23.9 N and 13.3 N. |
-| Grid check and solver check | Peak pressure changes by at most **0.10%** between the 128² and 256² grids. The solver matches the Hertz solution within 0.5%. |
-| Strain averaged over 0.5 mm at the edge | `ring_0` **1.33–1.37%**, above the 1.2% screen. `ring_1` 0.73–0.74%. Both are lower bounds. |
-
-Rounding or chamfering the edge cannot make the present rod force acceptable. The PA12 edge is expected to yield, with an estimated 14–118 µm of flattening, and to deform further under repeated yaw cycles. The next step is to move bend out of M5 and so remove the contact force. A conformal or bearing interface is the fallback. Linear elastic, frictionless, half-space model. No CAD change and no hardware data.
+A half-space contact model resolved the stress where the M5 NiTi rod bears on the PA12 hub-ring bore exit edges (23.9 N `ring_0`, 13.3 N `ring_1`). For every edge radius from 0.05 to 2 mm, the stress below the surface is 1.8–8.9× the PA12 tensile strength. A rod force of only ≈ 2.2 N (0.5 mm radius) to 9 N (2 mm radius) would be tolerable. Rounding the edge alone cannot fix it. Grid change ≤ 0.10%, Hertz check within 0.5%.
 
 [Evening Report](reports/daily/Evening_Report_2026_12_02.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261202/README.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261202/results/evening_20261202_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261202/HANDOFF.md)
 
