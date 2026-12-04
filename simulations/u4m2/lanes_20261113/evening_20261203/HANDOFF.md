@@ -1,6 +1,6 @@
 # Next-run handoff — from the 3 December 2026 Evening Report
 
-Prepared at **2026-12-03 20:55 EST (2026-12-04 01:55 UTC)**. The run started at **2026-12-03 20:02:09 EST (2026-12-04 01:02:09 UTC)**.
+Prepared and pushed at **2026-12-03 20:53 EST (2026-12-04 01:53 UTC)** (commit `c1f65e9`). The run started at **2026-12-03 20:02:09 EST (2026-12-04 01:02:09 UTC)**.
 
 [Evening Report](../../../../reports/daily/Evening_Report_2026_12_03.md) · [Study and commands](README.md) · [Checked states](results/checked_states.md) · [Previous evening handoff](../evening_20261202/HANDOFF.md)
 
