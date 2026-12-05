@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/evening_20261203/verify_forward.py", line 18, in <module>
+    zf = drive.solve(z0, f["rest_m"])
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/backbone_20261108/closed_loop_cycle.py", line 42, in solve
+    got=root(lambda x:self.energy(x,rest)[1],z,method='hybr',
+             options={'xtol':1e-9,'maxfev':1200 if H is None else 100},**kw)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_root.py", line 254, in root
+    sol = _root_hybr(_wrapped_fun, x0, args=args, jac=jac, **options)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_minpack_py.py", line 250, in _root_hybr
+    retval = _minpack._hybrd(func, x0, args, 1, xtol, maxfev,
+                             ml, mu, epsfcn, factor, diag)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_root.py", line 216, in _wrapped_fun
+    return fun(*fargs)
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/backbone_20261108/closed_loop_cycle.py", line 42, in <lambda>
+    got=root(lambda x:self.energy(x,rest)[1],z,method='hybr',
+                      ~~~~~~~~~~~^^^^^^^^
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/backbone_20261108/length_cycle.py", line 59, in energy
+    E, _, d = self.r.evaluate(z, detail=True)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/shared_bore_20261119/rebalance.py", line 121, in evaluate
+    E, g, d = self.base.evaluate(z, T, gravity, True)
+              ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/lanes.py", line 151, in _evaluate
+    result = kernel_lanes(np.asarray(z), C, self.scale, self.K, self.mass, self.l, self.sub, self.guide_cells, self.routes, self.offsets3,
+                          self.planar.u, self.planar.w, gravity, self.gw, self.payload,
+                          getattr(self, 'bellmouth_profiles', None))
+  File "/home/user/ASRC_snake_body_design/simulations/u4m2/lanes_20261113/end_bellmouth_kernel.py", line 29, in span_geometry
+    raise ValueError('End guide must lie in front of its rigid end interface')
+ValueError: End guide must lie in front of its rigid end interface

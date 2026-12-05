@@ -1,0 +1,944 @@
+{
+  "runs": {
+    "s1760_cap250_min_m5": {
+      "accepted_steps": 14,
+      "start": {
+        "M5_bend_deg": 80.18462879581416,
+        "M6_bend_deg": 44.57447800851431,
+        "module_frame_bend_deg": [
+          3.233605299914916,
+          3.05381896396486,
+          2.8919396228017096,
+          2.7851169456853597,
+          89.20688284637164,
+          49.15877633792553
+        ],
+        "max_tension_N": 18.413685687144103,
+        "tank_clearance_after_allowance_mm": 28.9317908941656
+      },
+      "final": {
+        "M5_bend_deg": 40.07879443953237,
+        "M6_bend_deg": 81.85296314189625,
+        "module_frame_bend_deg": [
+          2.1046253902709293,
+          1.9611346092730393,
+          1.8282639821249573,
+          1.725792832045869,
+          45.163044094912976,
+          90.54941229786658
+        ],
+        "yaw_error_deg": -0.006504076414046267,
+        "elevation_error_deg": -0.007766056698077506,
+        "min_tension_N": 2.998670816876982,
+        "max_tension_N": 161.02687205960507,
+        "tank_clearance_after_allowance_mm": 17.025650120565608,
+        "fixed_winch_min_eig": 0.5694471499917224,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 7.619816813714795,
+      "meets_M5_le_40": true,
+      "meets_M6_le_29": false
+    },
+    "s1760_cap250_minimax": {
+      "accepted_steps": 83,
+      "start": {
+        "M5_bend_deg": 80.18462879581416,
+        "M6_bend_deg": 44.57447800851431,
+        "module_frame_bend_deg": [
+          3.233605299914916,
+          3.05381896396486,
+          2.8919396228017096,
+          2.7851169456853597,
+          89.20688284637164,
+          49.15877633792553
+        ],
+        "max_tension_N": 18.413685687144103,
+        "tank_clearance_after_allowance_mm": 28.9317908941656
+      },
+      "final": {
+        "M5_bend_deg": 39.6005939549312,
+        "M6_bend_deg": 28.605401910318285,
+        "module_frame_bend_deg": [
+          31.08480330830377,
+          30.314594776665228,
+          28.563164024235938,
+          26.513852821601123,
+          44.37136127519387,
+          32.30645557149969
+        ],
+        "yaw_error_deg": 0.008528748505511885,
+        "elevation_error_deg": 0.028377744463540466,
+        "min_tension_N": 2.9943255156710675,
+        "max_tension_N": 249.97848221993763,
+        "tank_clearance_after_allowance_mm": 5.941094429628514,
+        "fixed_winch_min_eig": 0.4021832024275945,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 116.47641493080606,
+      "meets_M5_le_40": true,
+      "meets_M6_le_29": true
+    },
+    "s1760_cap250_minimax_notank": {
+      "accepted_steps": 50,
+      "start": {
+        "M5_bend_deg": 80.18462879581416,
+        "M6_bend_deg": 44.57447800851431,
+        "module_frame_bend_deg": [
+          3.233605299914916,
+          3.05381896396486,
+          2.8919396228017096,
+          2.7851169456853597,
+          89.20688284637164,
+          49.15877633792553
+        ],
+        "max_tension_N": 18.413685687144103,
+        "tank_clearance_after_allowance_mm": 28.9317908941656
+      },
+      "final": {
+        "M5_bend_deg": 54.210725927326045,
+        "M6_bend_deg": 43.204066364429316,
+        "module_frame_bend_deg": [
+          21.355003424254008,
+          20.173263521409925,
+          18.630642610390378,
+          16.917818498169463,
+          60.62392793782182,
+          48.20734836443379
+        ],
+        "yaw_error_deg": 0.0014161290715719588,
+        "elevation_error_deg": 0.011533088036973282,
+        "min_tension_N": 2.991290767819104,
+        "max_tension_N": 249.99336591051556,
+        "tank_clearance_after_allowance_mm": 49.4159050177673,
+        "fixed_winch_min_eig": 0.6143239291367928,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 77.07672805422378,
+      "meets_M5_le_40": false,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap100_min_m5": {
+      "accepted_steps": 194,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 40.452168252510404,
+        "M6_bend_deg": 83.72013515935514,
+        "module_frame_bend_deg": [
+          1.7718588978527456,
+          1.5881235617901153,
+          1.4325195992583337,
+          1.3099304411005577,
+          45.585659930229454,
+          92.56498195774618
+        ],
+        "yaw_error_deg": 0.08514792757793543,
+        "elevation_error_deg": -0.11057874607099194,
+        "min_tension_N": 2.94103138244837,
+        "max_tension_N": 99.98156810970016,
+        "tank_clearance_after_allowance_mm": 19.558098266881736,
+        "fixed_winch_min_eig": 0.5568029672165032,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 6.102432500001752,
+      "meets_M5_le_40": false,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap100_minimax": {
+      "accepted_steps": 112,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 51.19981692806992,
+        "M6_bend_deg": 40.16672531968117,
+        "module_frame_bend_deg": [
+          21.45969691175623,
+          20.711238969139448,
+          19.123289800610934,
+          17.122611884347894,
+          56.512636325875214,
+          44.8991040620351
+        ],
+        "yaw_error_deg": 0.0015057359761669886,
+        "elevation_error_deg": 0.010749979306691415,
+        "min_tension_N": 2.9995704296450496,
+        "max_tension_N": 99.99959039678214,
+        "tank_clearance_after_allowance_mm": 44.61695745190498,
+        "fixed_winch_min_eig": 0.414200372783752,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 78.41683756585451,
+      "meets_M5_le_40": false,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap100_minimax_notank": {
+      "accepted_steps": 50,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 58.03880288884574,
+        "M6_bend_deg": 47.01741283892912,
+        "module_frame_bend_deg": [
+          15.705358931104254,
+          14.903915276946474,
+          13.707616385706283,
+          12.270240289356595,
+          64.18910705940011,
+          52.23565974599086
+        ],
+        "yaw_error_deg": 0.004827197315449894,
+        "elevation_error_deg": 0.008427778626906246,
+        "min_tension_N": 2.999578236234582,
+        "max_tension_N": 99.99840613921745,
+        "tank_clearance_after_allowance_mm": 53.11043036972981,
+        "fixed_winch_min_eig": 0.5929916812394956,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 56.5871308831136,
+      "meets_M5_le_40": false,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap150_minimax": {
+      "accepted_steps": 86,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 39.68292440827491,
+        "M6_bend_deg": 28.683083188427577,
+        "module_frame_bend_deg": [
+          30.351513547155196,
+          29.532110685596226,
+          27.712457179769267,
+          25.579871456595157,
+          44.066287019328264,
+          32.36061959682956
+        ],
+        "yaw_error_deg": 0.00013214058841981569,
+        "elevation_error_deg": 0.01002167755103045,
+        "min_tension_N": 2.9932576496616985,
+        "max_tension_N": 149.9897952812183,
+        "tank_clearance_after_allowance_mm": 5.942540460182691,
+        "fixed_winch_min_eig": 0.3611026323074743,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 113.17595286911585,
+      "meets_M5_le_40": true,
+      "meets_M6_le_29": true
+    },
+    "s1843_cap250_min_m5": {
+      "accepted_steps": 15,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 40.00773899274969,
+        "M6_bend_deg": 83.84283794545603,
+        "module_frame_bend_deg": [
+          1.2890037720285878,
+          1.2568645542933308,
+          1.269763537856256,
+          1.2996846569510998,
+          45.104020383830154,
+          92.76159935865489
+        ],
+        "yaw_error_deg": 0.00351486478959373,
+        "elevation_error_deg": -0.00243384771054167,
+        "min_tension_N": 2.999613215044297,
+        "max_tension_N": 154.02128770880063,
+        "tank_clearance_after_allowance_mm": 8.513544599280287,
+        "fixed_winch_min_eig": 0.5214545735067645,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 5.115316521129275,
+      "meets_M5_le_40": true,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap250_minimax": {
+      "accepted_steps": 76,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 39.56392021633652,
+        "M6_bend_deg": 28.56899512620553,
+        "module_frame_bend_deg": [
+          30.856974432704373,
+          30.073346440872147,
+          28.360667704347016,
+          26.375698461568547,
+          44.34420084665003,
+          32.26439482729999
+        ],
+        "yaw_error_deg": 0.009407975742135477,
+        "elevation_error_deg": 0.030154732542385432,
+        "min_tension_N": 2.9942757117148706,
+        "max_tension_N": 249.97859362462944,
+        "tank_clearance_after_allowance_mm": 5.903039613381658,
+        "fixed_winch_min_eig": 0.4271187080759708,
+        "checks_pass": true
+      },
+      "U_frame_bend_sum_final_deg": 115.66668703949207,
+      "meets_M5_le_40": true,
+      "meets_M6_le_29": true
+    },
+    "s1843_cap250_minimax_BC100": {
+      "accepted_steps": 184,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 42.45068225650308,
+        "M6_bend_deg": 31.438312018966165,
+        "module_frame_bend_deg": [
+          29.746214996665966,
+          28.781172609785294,
+          27.13693803076577,
+          25.34083273343648,
+          47.765844615110716,
+          35.47090051457959
+        ],
+        "yaw_error_deg": -0.0030416383640101685,
+        "elevation_error_deg": -0.00033708276977506557,
+        "min_tension_N": 2.9992689168363897,
+        "max_tension_N": 250.00079135613922,
+        "tank_clearance_after_allowance_mm": 5.9999091971709575,
+        "fixed_winch_min_eig": 0.5611201179957425,
+        "checks_pass": false
+      },
+      "U_frame_bend_sum_final_deg": 111.0051583706535,
+      "meets_M5_le_40": false,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap250_minimax_BC50": {
+      "accepted_steps": 198,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 44.64406197775096,
+        "M6_bend_deg": 33.63234863211005,
+        "module_frame_bend_deg": [
+          29.397950908838215,
+          28.246550536615274,
+          26.531303792510137,
+          24.729818349265503,
+          50.26377040273845,
+          37.90148977544303
+        ],
+        "yaw_error_deg": -0.003235690173568173,
+        "elevation_error_deg": -0.000517644532550321,
+        "min_tension_N": 2.9991926687116446,
+        "max_tension_N": 250.0007422436776,
+        "tank_clearance_after_allowance_mm": 5.959511837961834,
+        "fixed_winch_min_eig": 0.6162854531488138,
+        "checks_pass": false
+      },
+      "U_frame_bend_sum_final_deg": 108.90562358722913,
+      "meets_M5_le_40": false,
+      "meets_M6_le_29": false
+    },
+    "s1843_cap250_minimax_notank": {
+      "accepted_steps": 98,
+      "start": {
+        "M5_bend_deg": 79.9198729050007,
+        "M6_bend_deg": 44.72945216234849,
+        "module_frame_bend_deg": [
+          2.4134308502597412,
+          2.2872686244880054,
+          2.17660373129456,
+          2.109460249299426,
+          88.92734786417454,
+          49.2916150444812
+        ],
+        "max_tension_N": 18.72034191155565,
+        "tank_clearance_after_allowance_mm": 23.33808125110444
+      },
+      "final": {
+        "M5_bend_deg": 29.883143152833213,
+        "M6_bend_deg": 18.828232327407505,
+        "module_frame_bend_deg": [
+          44.33734148647141,
+          42.72865105529425,
+          40.381936865863835,
+          38.46486040593508,
+          33.49506026347644,
+          21.912186369863097
+        ],
+        "yaw_error_deg": 0.002123956245412728,
+        "elevation_error_deg": 0.0037909964569422527,
+        "min_tension_N": 2.9970329328359555,
+        "max_tension_N": 249.9961095182807,
+        "tank_clearance_after_allowance_mm": -32.73662502745093,
+        "fixed_winch_min_eig": 0.304606672896106,
+        "checks_pass": false
+      },
+      "U_frame_bend_sum_final_deg": 165.9127898135646,
+      "meets_M5_le_40": true,
+      "meets_M6_le_29": true
+    }
+  },
+  "edge": {
+    "M5:archived_1760": {
+      "converged": true,
+      "min_gap_mm": -0.005742097031345317,
+      "total_contact_force_N": 37.146133089528455,
+      "ring_forces_N": [
+        23.882679580730734,
+        13.26345350879772,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.03398048322486207,
+      "end_bend_deg": 80.18462879581416
+    },
+    "M5:archived_1843": {
+      "converged": true,
+      "min_gap_mm": -0.005675372934421663,
+      "total_contact_force_N": 37.044564347603355,
+      "ring_forces_N": [
+        23.813404501558782,
+        13.231159846044577,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.03398014647297476,
+      "end_bend_deg": 79.9198729050007
+    },
+    "M5:final_s1760_cap250_min_m5": {
+      "converged": true,
+      "min_gap_mm": -0.0018269195319019493,
+      "total_contact_force_N": 7.985533369366279,
+      "ring_forces_N": [
+        0.0,
+        7.985533369366279,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.026327657689702633,
+      "end_bend_deg": 40.07879443953237
+    },
+    "M5:final_s1760_cap250_minimax": {
+      "converged": true,
+      "min_gap_mm": -0.01487678019198646,
+      "total_contact_force_N": 130.8078672148174,
+      "ring_forces_N": [
+        67.43514906603767,
+        39.04243600977259,
+        24.330282139007164,
+        0.0
+      ],
+      "niti_peak_strain": 0.050401803844233144,
+      "end_bend_deg": 39.6005939549312
+    },
+    "M5:final_s1843_cap150_minimax": {
+      "converged": true,
+      "min_gap_mm": -0.022968288058832664,
+      "total_contact_force_N": 306.3601983680009,
+      "ring_forces_N": [
+        131.6917693383765,
+        40.55578091936129,
+        71.7309223672762,
+        62.38172574298691
+      ],
+      "niti_peak_strain": 0.06829448565123433,
+      "end_bend_deg": 39.68292440827491
+    },
+    "M5:final_s1843_cap250_min_m5": {
+      "converged": true,
+      "min_gap_mm": -0.0023375600284183395,
+      "total_contact_force_N": 7.331423503376586,
+      "ring_forces_N": [
+        0.0,
+        7.331423503376586,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.02564469910659226,
+      "end_bend_deg": 40.00773899274969
+    },
+    "M5:final_s1843_cap250_minimax": {
+      "converged": true,
+      "min_gap_mm": -0.01459029277008761,
+      "total_contact_force_N": 127.26272427987277,
+      "ring_forces_N": [
+        65.20732902427713,
+        38.94955581922693,
+        23.105839436368704,
+        0.0
+      ],
+      "niti_peak_strain": 0.0498567836184294,
+      "end_bend_deg": 39.56392021633652
+    },
+    "M5:final_s1843_cap250_minimax_BC100": {
+      "converged": true,
+      "min_gap_mm": -0.008073226966269775,
+      "total_contact_force_N": 37.37389749705431,
+      "ring_forces_N": [
+        13.60862006087457,
+        22.601566092801274,
+        1.1637113433784676,
+        0.0
+      ],
+      "niti_peak_strain": 0.03625163658290536,
+      "end_bend_deg": 42.45068225650308
+    },
+    "M5:final_s1843_cap250_minimax_BC50": {
+      "converged": true,
+      "min_gap_mm": -0.001940270572387992,
+      "total_contact_force_N": 6.097418121999023,
+      "ring_forces_N": [
+        0.0,
+        6.097418121999023,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.02509531840179999,
+      "end_bend_deg": 44.64406197775096
+    },
+    "M6:archived_1843": {
+      "converged": true,
+      "min_gap_mm": 0.9529996654000404,
+      "total_contact_force_N": 0.0,
+      "ring_forces_N": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.01642982371848773,
+      "end_bend_deg": 44.72945216234849
+    },
+    "M6:final_s1760_cap250_minimax": {
+      "converged": true,
+      "min_gap_mm": -0.0010715239626137851,
+      "total_contact_force_N": 2.678809906534463,
+      "ring_forces_N": [
+        0.0,
+        2.678809906534463,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.017274130638936142,
+      "end_bend_deg": 28.605401910318285
+    },
+    "M6:final_s1843_cap150_minimax": {
+      "converged": true,
+      "min_gap_mm": -0.00711957538780017,
+      "total_contact_force_N": 29.273678089018215,
+      "ring_forces_N": [
+        5.231812729266551,
+        19.657079899379312,
+        4.3847854603723535,
+        0.0
+      ],
+      "niti_peak_strain": 0.035822078584759255,
+      "end_bend_deg": 28.683083188427577
+    },
+    "M6:final_s1843_cap250_min_m5": {
+      "converged": true,
+      "min_gap_mm": -0.005969906653342072,
+      "total_contact_force_N": 23.293213498827644,
+      "ring_forces_N": [
+        16.115429353952088,
+        7.177784144875557,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.0312104996142635,
+      "end_bend_deg": 83.84283794545603
+    },
+    "M6:final_s1843_cap250_minimax": {
+      "converged": true,
+      "min_gap_mm": -0.00012418612257636408,
+      "total_contact_force_N": 0.3104653064409102,
+      "ring_forces_N": [
+        0.0,
+        0.3104653064409102,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.014880360448831354,
+      "end_bend_deg": 28.56899512620553
+    },
+    "M6:final_s1843_cap250_minimax_BC100": {
+      "converged": true,
+      "min_gap_mm": -0.0009489552716233085,
+      "total_contact_force_N": 2.4716796718941,
+      "ring_forces_N": [
+        0.0,
+        2.4716796718941,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.01784684398905911,
+      "end_bend_deg": 31.438312018966165
+    },
+    "M6:final_s1843_cap250_minimax_BC50": {
+      "converged": true,
+      "min_gap_mm": 1.1594283110510704,
+      "total_contact_force_N": 0.0,
+      "ring_forces_N": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "niti_peak_strain": 0.013163541898075308,
+      "end_bend_deg": 33.63234863211005
+    }
+  },
+  "checked_states": [
+    {
+      "case": "archived_1843",
+      "peak_tension_N": 18.72034191155565,
+      "group_sum_N": [
+        24.95,
+        46.97,
+        43.35
+      ],
+      "M5_bend_deg": 79.9198729050007,
+      "M6_bend_deg": 44.72945216234849,
+      "M5_station_force_N": [
+        26.53,
+        27.64
+      ],
+      "M6_station_force_N": [
+        7.45,
+        6.72
+      ],
+      "M5_contact_N": 37.044564347603355,
+      "M5_niti_strain": 0.03398014647297476,
+      "M5_rod_force_N": 20.945797956546023,
+      "M5_min_gap_mm": -0.005675372934421663,
+      "M6_contact_N": 0.0,
+      "M6_min_gap_mm": 0.9529996654000404,
+      "M6_niti_strain": 0.01642982371848773
+    },
+    {
+      "case": "archived_1760",
+      "peak_tension_N": 18.413685687144103,
+      "group_sum_N": [
+        25.5,
+        46.83,
+        43.51
+      ],
+      "M5_bend_deg": 80.18462879581416,
+      "M6_bend_deg": 44.57447800851431,
+      "M5_station_force_N": [
+        26.55,
+        27.63
+      ],
+      "M6_station_force_N": [
+        7.42,
+        6.74
+      ],
+      "M5_contact_N": 37.146133089528455,
+      "M5_niti_strain": 0.03398048322486207,
+      "M5_rod_force_N": 20.92917529663264,
+      "M5_min_gap_mm": -0.005742097031345317,
+      "M6_contact_N": null,
+      "M6_min_gap_mm": null,
+      "M6_niti_strain": null
+    },
+    {
+      "case": "final_s1760_cap250_min_m5",
+      "peak_tension_N": 161.02687205960507,
+      "group_sum_N": [
+        188.76,
+        44.27,
+        69.7
+      ],
+      "M5_bend_deg": 40.07879443953237,
+      "M6_bend_deg": 81.85296314189625,
+      "M5_station_force_N": [
+        16.21,
+        18.41
+      ],
+      "M6_station_force_N": [
+        21.56,
+        20.81
+      ],
+      "M5_contact_N": 7.985533369366279,
+      "M5_niti_strain": 0.026327657689702633,
+      "M5_rod_force_N": 8.53429698451489,
+      "M5_min_gap_mm": -0.0018269195319019493,
+      "M6_contact_N": null,
+      "M6_min_gap_mm": null,
+      "M6_niti_strain": null
+    },
+    {
+      "case": "final_s1760_cap250_minimax",
+      "peak_tension_N": 249.97848221993763,
+      "group_sum_N": [
+        569.63,
+        377.18,
+        110.41
+      ],
+      "M5_bend_deg": 39.6005939549312,
+      "M6_bend_deg": 28.605401910318285,
+      "M5_station_force_N": [
+        69.65,
+        78.9
+      ],
+      "M6_station_force_N": [
+        11.14,
+        12.36
+      ],
+      "M5_contact_N": 130.8078672148174,
+      "M5_niti_strain": 0.050401803844233144,
+      "M5_rod_force_N": 65.24882816358331,
+      "M5_min_gap_mm": -0.01487678019198646,
+      "M6_contact_N": 2.678809906534463,
+      "M6_min_gap_mm": -0.0010715239626137851,
+      "M6_niti_strain": 0.017274130638936142
+    },
+    {
+      "case": "final_s1843_cap100_min_m5",
+      "peak_tension_N": 99.98156810970016,
+      "group_sum_N": [
+        123.18,
+        38.1,
+        91.93
+      ],
+      "M5_bend_deg": 40.452168252510404,
+      "M6_bend_deg": 83.72013515935514,
+      "M5_station_force_N": [
+        18.75,
+        21.31
+      ],
+      "M6_station_force_N": [
+        29.13,
+        28.16
+      ],
+      "M5_contact_N": null,
+      "M5_niti_strain": null,
+      "M5_rod_force_N": null,
+      "M5_min_gap_mm": null,
+      "M6_contact_N": null,
+      "M6_min_gap_mm": null,
+      "M6_niti_strain": null
+    },
+    {
+      "case": "final_s1843_cap150_minimax",
+      "peak_tension_N": 149.9897952812183,
+      "group_sum_N": [
+        310.89,
+        566.12,
+        280.69
+      ],
+      "M5_bend_deg": 39.68292440827491,
+      "M6_bend_deg": 28.683083188427577,
+      "M5_station_force_N": [
+        130.24,
+        146.71
+      ],
+      "M6_station_force_N": [
+        28.36,
+        31.46
+      ],
+      "M5_contact_N": 306.3601983680009,
+      "M5_niti_strain": 0.06829448565123433,
+      "M5_rod_force_N": 149.08598399228296,
+      "M5_min_gap_mm": -0.022968288058832664,
+      "M6_contact_N": 29.273678089018215,
+      "M6_min_gap_mm": -0.00711957538780017,
+      "M6_niti_strain": 0.035822078584759255
+    },
+    {
+      "case": "final_s1843_cap250_min_m5",
+      "peak_tension_N": 154.02128770880063,
+      "group_sum_N": [
+        179.23,
+        44.56,
+        65.1
+      ],
+      "M5_bend_deg": 40.00773899274969,
+      "M6_bend_deg": 83.84283794545603,
+      "M5_station_force_N": [
+        15.64,
+        17.76
+      ],
+      "M6_station_force_N": [
+        20.64,
+        19.93
+      ],
+      "M5_contact_N": 7.331423503376586,
+      "M5_niti_strain": 0.02564469910659226,
+      "M5_rod_force_N": 8.231572283802096,
+      "M5_min_gap_mm": -0.0023375600284183395,
+      "M6_contact_N": 23.293213498827644,
+      "M6_min_gap_mm": -0.005969906653342072,
+      "M6_niti_strain": 0.0312104996142635
+    },
+    {
+      "case": "final_s1843_cap250_minimax",
+      "peak_tension_N": 249.97859362462944,
+      "group_sum_N": [
+        532.26,
+        384.19,
+        92.1
+      ],
+      "M5_bend_deg": 39.56392021633652,
+      "M6_bend_deg": 28.56899512620553,
+      "M5_station_force_N": [
+        67.86,
+        76.94
+      ],
+      "M6_station_force_N": [
+        9.28,
+        10.29
+      ],
+      "M5_contact_N": 127.26272427987277,
+      "M5_niti_strain": 0.0498567836184294,
+      "M5_rod_force_N": 62.83124219135079,
+      "M5_min_gap_mm": -0.01459029277008761,
+      "M6_contact_N": 0.3104653064409102,
+      "M6_min_gap_mm": -0.00012418612257636408,
+      "M6_niti_strain": 0.014880360448831354
+    },
+    {
+      "case": "final_s1843_cap250_minimax_BC100",
+      "peak_tension_N": 250.00079135613922,
+      "group_sum_N": [
+        537.1,
+        100.0,
+        100.0
+      ],
+      "M5_bend_deg": 42.45068225650308,
+      "M6_bend_deg": 31.438312018966165,
+      "M5_station_force_N": [
+        29.45,
+        33.14
+      ],
+      "M6_station_force_N": [
+        11.15,
+        12.27
+      ],
+      "M5_contact_N": 37.37389749705431,
+      "M5_niti_strain": 0.03625163658290536,
+      "M5_rod_force_N": 18.868526655592724,
+      "M5_min_gap_mm": -0.008073226966269775,
+      "M6_contact_N": 2.4716796718941,
+      "M6_min_gap_mm": -0.0009489552716233085,
+      "M6_niti_strain": 0.01784684398905911
+    },
+    {
+      "case": "final_s1843_cap250_minimax_BC50",
+      "peak_tension_N": 250.0007422436776,
+      "group_sum_N": [
+        519.18,
+        50.0,
+        50.0
+      ],
+      "M5_bend_deg": 44.64406197775096,
+      "M6_bend_deg": 33.63234863211005,
+      "M5_station_force_N": [
+        14.65,
+        16.74
+      ],
+      "M6_station_force_N": [
+        5.93,
+        6.5
+      ],
+      "M5_contact_N": 6.097418121999023,
+      "M5_niti_strain": 0.02509531840179999,
+      "M5_rod_force_N": 7.788790040008094,
+      "M5_min_gap_mm": -0.001940270572387992,
+      "M6_contact_N": 0.0,
+      "M6_min_gap_mm": 1.1594283110510704,
+      "M6_niti_strain": 0.013163541898075308
+    }
+  ]
+}

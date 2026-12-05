@@ -4,7 +4,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 
 **[Open the interactive 500 g design handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)**
 
-[Latest engineering results](#2-december-2026) · [Project index](#project-index) · [Prototype and assembly](#prototype) · [Next bench tests](#next-steps) · [Reports and presentations](reports/README.md)
+[Latest engineering results](#4-december-2026) · [Project index](#project-index) · [Prototype and assembly](#prototype) · [Next bench tests](#next-steps) · [Reports and presentations](reports/README.md)
 
 ## Interactive design handover
 
@@ -24,7 +24,7 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 | --- | --- |
 | [Wing fastener inspection](docs/project_index.md#wing-fastener-inspection) | [Three-opening study](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [Per-fastener and per-opening results](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/target_port_status.csv) · [Shared-fixture inspection sequences](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/connected_pairs.json) |
 | [U modules and NiTi springs](docs/project_index.md#u-modules-and-niti-springs) | [Leaf-spring installation](docs/installation_guide.md#2-install-the-u-module-leaf-springs) · [U1 recessed backstop](cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md) · [Cage and blade loads](simulations/u4m2/extreme_tests/round2_20261119/results/u_structure/u_assembly.json) |
-| [M5 structure and rotating seats](docs/project_index.md#m5-structure-and-rotating-seats) | [Bore-edge contact study](simulations/u4m2/lanes_20261113/evening_20261130/README.md) · [Retained-seat CAD](cad/lanes_u4m2/retained_seat_20261118/README.md) · [Pin and web checks](simulations/u4m2/extreme_tests/round2_20261119/results/m5_structure/) |
+| [M5 structure and rotating seats](docs/project_index.md#m5-structure-and-rotating-seats) | [Bore-edge contact study](simulations/u4m2/lanes_20261113/evening_20261130/README.md) · [Edge contact stress](simulations/u4m2/lanes_20261113/evening_20261202/README.md) · [Contact-aware redistribution](simulations/u4m2/lanes_20261113/evening_20261204/README.md) · [Retained-seat CAD](cad/lanes_u4m2/retained_seat_20261118/README.md) · [Pin and web checks](simulations/u4m2/extreme_tests/round2_20261119/results/m5_structure/) |
 | [M6 guides and bonded mounts](docs/project_index.md#m6-guides-and-bonded-mounts) | [0.25 mm socket candidate](cad/lanes_u4m2/m6_bond_gap_20261119/README.md) · [Crowned land](cad/lanes_u4m2/m6_crowned_land_20261120/README.md) · [Corrected crown strain](reports/daily/Evening_Report_2026_11_28.md#32-corrected-crown-sections-give-only-46) |
 | [Rope routing and winch transmission](docs/project_index.md#rope-routing-and-winch-transmission) | [Shared-bore routing](reports/projects/rope_routing/M5_Seat_and_Shared_Bore_2026_11_19.md) · [Reversal tests](simulations/u4m2/extreme_tests/round2_20261119/results/rope_control/) |
 | [Motion control and tank clearance](docs/project_index.md#motion-control-and-tank-clearance) | [Full-cycle report](reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Twelve-rope tension appendix](simulations/u4m2/lanes_20261113/cycle_closeout_20261119/results/yaw_pitch/ROPE_TENSIONS.md) · [500 g fixed-winch data](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/per_step.csv.gz) |
@@ -37,7 +37,51 @@ ASRC is a tendon-driven robot for fuel-tank inspection. Its U4+M2 front has four
 
 Dates follow the US Eastern calendar. Each entry links to its report or original study. [Report archive](reports/README.md) · [Time conventions](docs/time_conventions.md)
 
+## 4 December 2026
+
+<a id="4-december-2026--evening-report-contact-aware-bend-redistribution"></a>
+
+### Evening Report — contact-aware bend redistribution removes the M5 rod contact
+
+The 12 winch commands were re-solved at six archived ±175° yaw poses inside the M5 contact windows (states 880, 960, 1,700, 1,760, 1,843 and 1,880). The aim was to minimise the B + C rope tension, which governs the M5 guide-station load, while the 500 g head keeps its pointing. These are held poses on quasi-static command paths using the archived rod plant, rope law and controller acceptance, a targeted subset rather than a motion replay.
+
+**Run start** 4 December 2026 at 20:02:20 EST (5 December 2026 at 01:02:20 UTC).
+
+| Check | Result |
+| --- | --- |
+| Is the 3 Dec acceptance met? | **Yes, at all six poses in the rod/contact model.** M5 rod/bore contact falls from **25.8–37.1 N to 0 N** (gap +0.09 to +0.28 mm) with no M6 contact. Head error is ≤ 0.042°, tank gap ≥ 6.0 mm, tensions 2.89–127 N, and the controller acceptance passes. |
+| How? | The B rope sum (M5-anchored) falls from 42–47 N to **12–15 N**, and the M5 guide-station forces from 26–28 N to ≈ 11 N. The NiTi rod peak strain falls from 3.40% to 2.28–2.48%. U1–U4 stay at ≤ 3.8°, inside the archived 9° envelope. |
+| Cost | The A-group tension sum rises from ≈ 25 N to 120–174 N and the peak tension from ≈ 18 N to 69–127 N. The head moves 30–67 mm. **The bend moves into M6 (44.6–47.1° → 59–62°).** |
+| New governing issue | **M6 PA12 crown strain** (0.5 mm gauge) rises from 1.89–2.21% to **2.64–2.76%**, above the archived mission maximum of 2.208%. Capping M6 at 50° keeps it at 2.20–2.24%, with 0.24–1.47 N M5 contact, but needs ≈ 249 N peak tension at states 1,843 and 1,760. |
+| Verification | All six command paths replay with the archived solver (≤ 2.9e-7 deviation). Archived M6 inputs and the 28 Nov crown-strain mission maxima are reproduced exactly. |
+
+Stalled or failed:
+- Minimax runs with B/C caps ≤ 25 N or a 10 N station-force cap.
+- The hard caps at 20 and 30 N, which are infeasible from the archived state.
+
+Next: joint M5-contact / M6-crown optimisation with an A-tension penalty, then U guide loads under the raised A tension. No CAD change; 500 g payload; no backbone end ferrule; no hardware data.
+
+[Evening Report](reports/daily/Evening_Report_2026_12_04.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261204/README.md) · [Accepted states](simulations/u4m2/lanes_20261113/evening_20261204/results/accepted_states.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261204/results/evening_20261204_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261204/HANDOFF.md)
+
+## 3 December 2026
+
+<a id="3-december-2026--evening-report-bend-redistribution-at-the-m5-contact-pose"></a>
+
+### Evening Report — bend redistribution at the M5-contact pose
+
+Re-solving the winch commands at states 1,843 and 1,760 reached M5 ≤ 40° and M6 ≤ 29° at held 500 g pointing. This needed U1–U4 at 25–31°, and M5 contact then rose to 127–306 N. M5 contact follows the B/C tension (guide-station load). With B and C ≤ 50 N it is 6.1 N (archived 37 N). No state met every acceptance item.
+
+[Evening Report](reports/daily/Evening_Report_2026_12_03.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261203/README.md) · [All checked states](simulations/u4m2/lanes_20261113/evening_20261203/results/checked_states.md) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261203/HANDOFF.md)
+
 ## 2 December 2026
+
+<a id="2-december-2026--evening-report-m5-bore-edge-contact-stress"></a>
+
+### Evening Report — local contact stress at the M5 bore exit edges
+
+A half-space contact model resolved the stress where the M5 NiTi rod bears on the PA12 hub-ring bore exit edges (23.9 N `ring_0`, 13.3 N `ring_1`). For every edge radius from 0.05 to 2 mm, the stress below the surface is 1.8–8.9× the PA12 tensile strength. A rod force of only ≈ 2.2 N (0.5 mm radius) to 9 N (2 mm radius) would be tolerable. Rounding the edge alone cannot fix it. Grid change ≤ 0.10%, Hertz check within 0.5%.
+
+[Evening Report](reports/daily/Evening_Report_2026_12_02.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261202/README.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261202/results/evening_20261202_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261202/HANDOFF.md)
 
 ### Three-entry search for the 168 wing fasteners
 
@@ -61,21 +105,9 @@ Evidence cutoff **2026-12-02 14:44:22 EST (2026-12-02 19:44:22 UTC)**. Earlier o
 
 ### Evening Report — M5 bore-edge contact loads in the PA12 strain screen
 
-The resolved rod/bore-edge contact forces from 30 November were applied as edge tractions on the CAD bore exit edges of the M5 hub rings, with the rod's reaction returned through its sleeves, in the archived linear FE body.
+The resolved rod and bore-edge contact loads were added to the M5 hub-ring strain screen. The `ring_1` 0.5 mm gauge rose from 2.37% to 2.65%. The 1.0 mm gauge rose from 1.10% to 1.21%, above the 1.2% screen. The governing crown gauge did not rise (4.19% to 4.12%). Mesh tiers agree within 1.14%. The strain at the edge itself was not resolved; the 2 December evening study resolves it.
 
-**Run start** 1 December 2026 at 20:02:07 EST (2 December 2026 at 01:02:07 UTC).
-
-| Check | Result |
-| --- | --- |
-| `ring_1` gauge, peak states 1,760 / 1,812 / 1,843 | 0.5 mm: **2.37% → 2.65%** (+12%). 1.0 mm: **1.10% → 1.21%**, now above the 1.2% screen. |
-| Governing crown gauge | Not raised: 4.19% → 4.12% (0.5 mm). The `ring_0` contact is on the opposite side of the ring from the crown peak. |
-| Mesh tiers (147,498 vs 228,446 tets) | Fixed gauge sites agree within **1.14%** (acceptance < 5%). |
-| Envelope, 64 resolved contact states (stride-20 yaw subset) | `ring_1` 0.5 mm max **2.36% → 2.63%**; the 1.0 mm gauge exceeds 1.2% in **3** states (max 1.219%), none before. |
-| CAD edge check | Bore exit edges in the CAD lattice lie 0.020–0.024 mm from the contact model's edges. |
-
-The strain at the contact edge itself is not resolved: edge-centred gauges read 0.6–2.7% depending on the assumed load patch and change by up to 21% between meshes. It needs a local contact model and the real edge radius. Linear FE, frictionless sharp edge, D0-frame wrenches; no hardware data.
-
-[Evening Report](reports/daily/Evening_Report_2026_12_01.md) · [Study and commands](simulations/u4m2/lanes_20261113/evening_20261201/README.md) · [Summary figure](simulations/u4m2/lanes_20261113/evening_20261201/results/evening_20261201_summary.png) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261201/HANDOFF.md)
+[Evening Report](reports/daily/Evening_Report_2026_12_01.md) · [Study](simulations/u4m2/lanes_20261113/evening_20261201/README.md) · [Handoff](simulations/u4m2/lanes_20261113/evening_20261201/HANDOFF.md)
 
 <a id="earlier-results"></a>
 
