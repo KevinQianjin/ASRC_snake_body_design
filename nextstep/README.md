@@ -4,6 +4,12 @@ The extreme-test programme asks four separate questions. What motion can the ins
 
 [Complete six-page test plan (PDF)](U4M2_Extreme_Test_Plan_2026_11_19.pdf) · [First-round results, datasets and reproduction commands](../simulations/u4m2/extreme_tests/round1_20261119/README.md) · [Full-cycle baseline](../reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Prototype and materials](../docs/installation_guide.md)
 
+## Physical bench tests
+
+Start with the U1 NiTi leaf and its two printed PA12 seats. The first-article procedure covers contact order, both clearances, and load reversal. Page 15 lists the measurements and acceptance criteria for the follow-on tests through the 500 g dry-system trial. The workbook opens on HOLD until bench readings are entered.
+
+[Print the test plan (PDF)](physical_tests/ASRC_Physical_Test_Plan.pdf) · [Edit the procedure (Word)](physical_tests/ASRC_Physical_Test_Plan.docx) · [Record measurements and score the U1 trial (Excel)](physical_tests/ASRC_Bench_Measurements.xlsx)
+
 ## Free-space and repeated-duty follow-up
 
 Use the [angle and service-life report](../reports/projects/extreme_tests/Free_Space_and_Service_Life_2026_11_20.md) to set the bench conditions. Keep the 500 g payload and the production rope, crimp, guide and pin geometry.
