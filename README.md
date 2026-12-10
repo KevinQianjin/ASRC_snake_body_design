@@ -8,12 +8,43 @@ ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography
 
 ## Contents
 
-| System and motion | Inspection and modules | Loads, tests and evidence |
-| --- | --- | --- |
-| [Latest simulation result](#latest-simulation-result) | [Wing fasteners](#wing-fasteners) | [Rope routing and reversal](#rope-routing-and-reversal) |
-| [Robot configuration](#robot-configuration) | [Intact test tank](#intact-test-tank) | [Strength and service life](#strength-and-service-life) |
-| [Full motion cycle and rope tensions](#full-motion-cycle-and-rope-tensions) | [U modules and NiTi joint](#u-modules-and-niti-joint) | [Prototype and physical tests](#prototype) |
-| [Steering envelope](#steering-envelope) | [M5 seats and M6 guides](#m5-seats-and-m6-guides) | [Project directory and archives](#project-directory-and-archives) |
+1. **[Design overview](#design-overview)**
+   - [1.1 Latest simulation result](#latest-simulation-result)
+   - [1.2 Robot configuration](#robot-configuration)
+
+2. **[Motion and control](#motion-and-control)**
+   - [2.1 Full motion cycle and rope tensions](#full-motion-cycle-and-rope-tensions)
+     - [2.1.1 Tracking and tank clearance](#tracking-and-tank-clearance)
+     - [2.1.2 Rope tensions at the four turns](#rope-tensions-at-the-four-turns)
+   - [2.2 Steering envelope](#steering-envelope)
+   - [2.3 Rope routing and reversal](#rope-routing-and-reversal)
+
+3. **[Inspection coverage](#inspection-coverage)**
+   - [3.1 Wing fasteners](#wing-fasteners)
+     - [3.1.1 Verified routes by area](#verified-routes-by-area)
+     - [3.1.2 Access limits and mission schedule](#access-limits-and-mission-schedule)
+   - [3.2 Intact test tank](#intact-test-tank)
+
+4. **[Mechanical design and durability](#mechanical-design-and-durability)**
+   - [4.1 U modules and NiTi joint](#u-modules-and-niti-joint)
+   - [4.2 M5 seats and M6 guides](#m5-seats-and-m6-guides)
+     - [4.2.1 M5 seats and bore contact](#m5-seats-and-bore-contact)
+     - [4.2.2 M6 guides and crown strain](#m6-guides-and-crown-strain)
+   - [4.3 Strength and service life](#strength-and-service-life)
+
+5. **[Prototype](#prototype)**
+   - [5.1 Fabrication and assembly readiness](#fabrication-and-assembly-readiness)
+   - [5.2 Physical test sequence](#physical-test-sequence)
+     - [5.2.1 U1 first article](#u1-first-article)
+     - [5.2.2 M5, M6 and transmission](#m5-m6-and-transmission)
+     - [5.2.3 Inspection and complete arm](#inspection-and-complete-arm)
+   - [5.3 Test plan and scorecard](#test-plan-and-scorecard)
+
+6. **[Project directory and archives](#project-directory-and-archives)**
+   - [6.1 Design files and simulations](#design-files-and-simulations)
+   - [6.2 Reports and test records](#reports-and-test-records)
+
+## Design overview
 
 The latest simulation on main is the **4 December 2026 Evening Report**. The **10 December 2026** release added the physical test procedure and blank scorecard. The sections below give the latest supported findings for each study, including failed checks and the measurements still needed.
 
@@ -21,7 +52,7 @@ The latest simulation on main is the **4 December 2026 Evening Report**. The **1
 <a id="4-december-2026--evening-report-contact-aware-bend-redistribution"></a>
 <a id="latest-simulation-result--4-december-2026"></a>
 
-## Latest simulation result
+### Latest simulation result
 
 **M5 rod contact cleared at six simulated holds.** At six poses in the ±175° yaw manoeuvres, changing how the winches shared the load cleared the NiTi backbone rod from the M5 bore. The sum of the four M5-anchored B-rope tensions fell from 42–47 N to 12–15 N. The 500 g head kept its pointing direction while its position moved 30–67 mm.
 
@@ -34,7 +65,7 @@ The latest simulation on main is the **4 December 2026 Evening Report**. The **1
 
 This study used a 250 N controller ceiling. The wing inspection routes use a 30 N ceiling. A usable command sequence must limit M5 contact, M6 strain and A-rope tension together and then complete a full-motion replay. The six holds have no hardware validation. [Evening report](reports/daily/Evening_Report_2026_12_04.md) · [Six accepted poses](simulations/u4m2/lanes_20261113/evening_20261204/results/accepted_states.md) · [Study and reproduction commands](simulations/u4m2/lanes_20261113/evening_20261204/README.md)
 
-## Robot configuration
+### Robot configuration
 
 Four PA12 U modules and two M modules form a **576 mm** front. Each module is **96 mm** long. Each U module has four NiTi leaf springs. Each M module has its own **Ø1.80 mm NiTi backbone**, with a 66 mm free span between the end sleeves. The head and adapter share the **500 g** budget.
 
@@ -46,9 +77,15 @@ Four PA12 U modules and two M modules form a **576 mm** front. Each module is **
 
 M5 and M6 each have stations at −24, −12, +12 and +24 mm from the module centre. The inner M5 pair uses retained rotating seats. The other six stations use fixed guides. The archived motion cycle used 0.15 mm inner M6 bond gaps. The fit candidate uses 0.25 mm sockets at those two stations. The clearance model of the front uses a 63 mm body envelope and separate adapter geometry. The final sensor housing, harness and telescopic rear still need measured interfaces. [Configuration and assembly](docs/installation_guide.md#build-configuration) · [Module and guide CAD](cad/README.md) · [Design limitations](docs/limitations.md)
 
-## Full motion cycle and rope tensions
+[Back to contents](#contents)
+
+## Motion and control
+
+### Full motion cycle and rope tensions
 
 The nominal closed loop reached **1,380/1,380** reference targets through loaded straightening, insertion, right and left yaw with returns, upward and downward pitch with returns, and withdrawal. Neutral elevation is +20°. On 28 November the solver replayed the archived winch lengths with the U1 trial's added mass and original effective stiffness. That recheck covers **3,405 states in 11 phases**, distinct from the six revised M5 holds above. [Closed-loop report](reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Fixed-winch recheck](simulations/u4m2/lanes_20261113/closeout_20261128/README.md)
+
+#### Tracking and tank clearance
 
 | 500 g recheck | Result |
 | --- | --- |
@@ -56,6 +93,8 @@ The nominal closed loop reached **1,380/1,380** reference targets through loaded
 | All twelve ropes | **2.901–21.554 N** over 40,860 readings. The minimum was C-down at loaded start, step 0. The maximum was C-up during the upward-pitch return, step 2,432. |
 | Wall clearance after allowance | Minimum body/adapter bounds were **8.055 / 8.629 mm** at the sampled poses and **7.089 / 7.446 mm** across the 3,404 interpolated intervals. Both stayed above the 5 mm criterion. |
 | Numerical stability and sensitivity | **18/18** independent CAD and tangent checks passed. A positive tangent establishes local quasi-static stability. In a separate pitch-up test, reducing rope axial stiffness by 20% dropped C-down to **1.389 N**, below the 2.5 N floor. |
+
+#### Rope tensions at the four turns
 
 At the four turns, the entries below give **up / right / down / left** tension in newtons for each rope group. The CSV also includes every return, winch command and head pose. [Event rows](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/events.csv) · [Full per-step data](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/per_step.csv.gz) · [Force and clearance plot](simulations/u4m2/lanes_20261113/closeout_20261128/results/mission/mission_overview.png)
 
@@ -66,7 +105,7 @@ At the four turns, the entries below give **up / right / down / left** tension i
 | Pitch up +90° | 3.04 / 3.09 / 3.05 / 3.01 | 14.43 / 3.22 / 3.49 / 3.26 | 21.20 / 3.12 / 3.60 / 3.09 |
 | Pitch down −90° | 3.00 / 3.09 / 3.09 / 3.00 | 3.64 / 3.21 / 7.94 / 3.27 | 3.49 / 3.13 / 16.81 / 3.10 |
 
-## Steering envelope
+### Steering envelope
 
 With the **tank removed** and the 500 g head retained, the model followed the four main steering branches outward and back. Yaw is accumulated heading. Pitch follows a signed meridian from the +20° neutral direction. The first limiting check on these branches was the remaining rope wrap at an M5 or M6 exit.
 
@@ -81,9 +120,21 @@ With the **tank removed** and the 500 g head retained, the model followed the fo
 
 A separate fine-mesh check put the head axis **179.999965°** from neutral. Inside the tank, yaw and pitch restrict each other. At the +15 mm clamp station the tested pitch interval at +175° yaw was **−86° to +30°**. At +45 mm the same starting yaw failed the entry or clearance check. A trial +2° fixture tilt reduced one hold's gap to **4.463 mm**. At unchanged commands a trial ±2 N lateral harness load produced up to **44.26°** of pointing error across two holds. Two small-signal holds gave first-mode estimates of **0.58 and 1.40 Hz** with assumed inertia, damping and actuator lag. Dynamic stability, fracture and maximum hardware travel still need physical tests. [Free-space results and nine routes](reports/projects/extreme_tests/Free_Space_and_Service_Life_2026_11_20.md) · [Fine-grid limits](simulations/u4m2/extreme_tests/free_space_20261120/results/mesh/refined_transitions.json) · [Installed motion map](reports/projects/extreme_tests/Extreme_Simulation_Round_2_2026_11_19.md)
 
-## Wing fasteners
+### Rope routing and reversal
+
+The four C ropes cross from M5 to M6 through individual Ø2.50 mm shared bores. At **217 saved poses × four ropes**, the model checked the complete Ø2 mm rope against both end surfaces. The worst signed gap was **−0.002293 mm**, within the **0.005 mm** mesh allowance at intended bearing contact. All 217 holds re-equilibrated at the same winch lengths. Physical friction and wear at the bellmouths remain unmeasured. [Shared-bore result and pull-through fixture](reports/projects/rope_routing/M5_Seat_and_Shared_Bore_2026_11_19.md) · [Rope and CAD checks](simulations/u4m2/lanes_20261113/shared_bore_20261119/results/summary.json)
+
+With assumed friction **0.15** and drum play **0.10 mm**, the original commands fell below the 2.5 N tension floor at **794/3,405** states. A direction-aware take-up passed **7,084/7,084** first-mission states in the matched model. Simply reversing startup for the next block allowed tension to fall to **2.305 N**, with **186** breaches. An active reset raised the second-block minimum to **2.901 N** with **zero** breaches. Winch-side and distal force during reversal still need simultaneous measurement. [Transmission and take-up results](reports/projects/extreme_tests/Extreme_Simulation_Round_2_2026_11_19.md) · [Repeated-duty results](reports/projects/extreme_tests/Free_Space_and_Service_Life_2026_11_20.md#repeated-normal-duty-and-working-life)
+
+[Back to contents](#contents)
+
+## Inspection coverage
+
+### Wing fasteners
 
 The task register contains **168 marked fasteners** on three source CAD panels. A local probe check succeeded at **168/168**. An independently replayed whole-robot route additionally requires a loaded entry, tendon-driven approach, **1.5 s** settling, **10 s** heating and imaging of the same fastener, and complete withdrawal. The check includes five camera rays, five heater rays and nine heating-plane standoffs within **3–28 mm**.
+
+#### Verified routes by area
 
 | Source CAD region | Specified fasteners | Verified robot round trips | Still open |
 | --- | ---: | ---: | ---: |
@@ -92,40 +143,47 @@ The task register contains **168 marked fasteners** on three source CAD panels. 
 | Area 3 | 25 | 23 | 2 |
 | **Total** | **168** | **90** | **78** |
 
+#### Access limits and mission schedule
+
 - **Access and load margin.** All 90 accepted routes used the oval opening. The two circular openings were also screened. Six of the 78 open targets have a loaded viewing pose. On the Area 1 lower strip, **0/38** have a complete route. The search found correct optical alignment at poses where the body struck the opening rim. Tightening the rope window from 2.5–30 N to 2.75–29.75 N leaves **13/90** with a verified route. [Per-opening register](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/target_port_status.csv) · [Tension reserves](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/tension_reserve.json)
 - **Mission schedule.** The verified subset fits into **63 entries and 48.12 minutes** of simulated motion and exposure. One shared entry images nine different fasteners and returns outside in **145.32 s**. Exterior fixture relocation and thermal recovery require separate timing. [Entry schedule](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/inspection_schedule.json) · [Nine-target 3D replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html?pair=A3-002_A3-006_A3-007_A3-008_A3-009_A3-012_A3-013_A3-017_A3-020)
 - **Installed-wing verification remains 0/168.** The evidence still lacks a registered enclosing wing and in-service opening and fixture datums. Thermal defect detection needs calibration on specimens of known condition. An installed-wing wall-area percentage also needs a defined surface denominator. [Engineering report](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [Machine-readable coverage](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/coverage.json)
 
-## Intact test tank
+### Intact test tank
 
 The separate, two-opening test fixture has **345 fasteners** and a defined **4.933 m²** wall mask. The handover replay credits **73/345** fasteners with a complete simulated route and geometric capture. It records **442 exposures across 184 passes**. On the 5 mm area grid, **0.6084 m²** was captured, or **12.33%** against the **95%** objective.
 
 Of the 272 open bolts, 52 have a qualifying probe pose but lack a complete route, 218 failed the enclosure or final optical check in the sampled poses, and two lacked a qualifying camera-and-heater pose. The nominal camera visibility upper bound for this mask is **92.13%**. The induction coil supplies heat and the infrared camera observes the response. Physical defect sensitivity remains unmeasured. [Intact-tank replay and audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/fastener-inspection.html#fixture-audit) · [345-bolt evidence register](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/test-tank-fastener-checks.csv)
 
-## U modules and NiTi joint
+[Back to contents](#contents)
+
+## Mechanical design and durability
+
+### U modules and NiTi joint
 
 In the four-blade U1 load-sharing model at step 1,510, the blades carried **41.53 N** and the PA12 cage **50.79 N** of compression. Peak tensile blade strain was **0.492%** for the stated tab and cage stiffness assumptions. Physical tab stiffness and cage load share still need measurement. [Load-sharing model and results](simulations/u4m2/extreme_tests/round2_20261119/results/u_structure/u_assembly.json)
 
 The first mechanical joint fits **one U1 NiTi Leaf 02**. Its two PA12 seats, shoulder keys and recessed proximal shoe transfer compression into the lip of its own disk. In straight CAD, the heel travels **0.060 mm** to the shoe and the shoe travels **0.050 mm** to the lip. At lip contact, **0.07776 mm** remains to the seated screw head and **0.090 mm** to the mating face. Nominal reversal play across both ends is **0.610 mm**. The mass estimate adds **2.226 g** at U1. The other blade positions still need separate fit and load evidence. [Joint sections and fit checks](cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md) · [Leaf 02 machining geometry](cad/manufacturing_setup/U_leaf_spring_02.step)
 
-## M5 seats and M6 guides
+### M5 seats and M6 guides
+
+#### M5 seats and bore contact
 
 | Component and question | Result and remaining limit |
 | --- | --- |
 | **M5 retained seats.** Can the guide follow the web? | A **0.15 mm hub chamfer** moved the nearest pair from the returning rib and hub to the rib and fork in the critical bend. At the +12 mm station the refined gap increased from **0.04152 to 0.07483 mm**. The seat uses a Ø0.60 mm pin. In the separate P3 fixture, reducing the pilot bore from Ø1.50 to Ø1.46 mm reduced nominal free reversal by **67%**. Pin restraint and web motion need two-view bench measurements. [Seat comparison](reports/projects/rope_routing/M5_Seat_and_Shared_Bore_2026_11_19.md) · [P3 fixture results](simulations/u4m2/lanes_20261113/p3_pin_fixture_20261119/README.md) |
 | **M5 rod and PA12 bore.** Where does contact concentrate? | In the archived yaw states the rod bears on two facing bore edges. The local elastic screen gave peak pressure of **190–814 MPa** at ring 0 for edge radii from 0.05 to 2 mm. The maximum subsurface stress was **1.8–8.9×** the 50 MPa PA12 reference. Rounding alone left an overload. Across the 64 resolved contact states in the M5 strain study, the contact-loaded 0.5 mm gauge reached **4.10%** at the crown and **2.63%** at ring 1. [Resolved edge loads](reports/daily/Evening_Report_2026_11_30.md) · [PA12 strain envelope](reports/daily/Evening_Report_2026_12_01.md) · [Local stress study](reports/daily/Evening_Report_2026_12_02.md) |
+
+#### M6 guides and crown strain
+
+| Component and question | Result and remaining limit |
+| --- | --- |
 | **M6 guides and adhesive.** Does the guide clear the moving body? | The **0.25 mm** inner socket candidate cleared the nominal body at both stations over **3,405 states**. Refined tilt checks near the phase minima found **0 contacts in 776 probes** at the tested ±0.2° tilts. The crowned land's smallest reported gap across the two stations was **0.0784 mm**. Modelled area-mean axial bond shear was **2.48 / 3.60 MPa** at assumed adhesive shear moduli of 0.5 / 1.5 GPa. As-printed tolerances, cured tilt and adhesive resistance remain open. [Whole-mission bond loads](reports/daily/Evening_Report_2026_11_25.md) · [Tilt checks](reports/daily/Morning_Report_2026_11_26.md) |
 | **M6 backbone and crown.** Where does the body strain govern? | The coupled 183-state study found **no rod/bore contact** and up to **1.71%** NiTi bending strain. On the archived mission the corrected 0.42 mm crown profile reduced PA12 gauge strain from **2.208% to 2.085%** on one mesh and **2.201% to 2.112%** on the finer tier. The supported reduction is **4–6%**. Both exceed the 1.2% screen. The revised December holds raise crown strain further. [Backbone clearance and support](reports/daily/Morning_Report_2026_11_27.md) · [Corrected crown comparison](reports/daily/Evening_Report_2026_11_28.md) |
 
 Guide position also affects steering. In a separate compliant-support model at three loaded holds, M6 C-rope hole centres moved **2.07–2.18 mm**. With the original winch lengths the head missed by **1.509–1.563°**. Recentering the routing and correcting the winches brought the error to **0.028–0.197°** in those six cases. [Guide displacement and command corrections](simulations/u4m2/extreme_tests/round2_20261119/results/motion_limits/disturbed_holds.json)
 
-## Rope routing and reversal
-
-The four C ropes cross from M5 to M6 through individual Ø2.50 mm shared bores. At **217 saved poses × four ropes**, the model checked the complete Ø2 mm rope against both end surfaces. The worst signed gap was **−0.002293 mm**, within the **0.005 mm** mesh allowance at intended bearing contact. All 217 holds re-equilibrated at the same winch lengths. Physical friction and wear at the bellmouths remain unmeasured. [Shared-bore result and pull-through fixture](reports/projects/rope_routing/M5_Seat_and_Shared_Bore_2026_11_19.md) · [Rope and CAD checks](simulations/u4m2/lanes_20261113/shared_bore_20261119/results/summary.json)
-
-With assumed friction **0.15** and drum play **0.10 mm**, the original commands fell below the 2.5 N tension floor at **794/3,405** states. A direction-aware take-up passed **7,084/7,084** first-mission states in the matched model. Simply reversing startup for the next block allowed tension to fall to **2.305 N**, with **186** breaches. An active reset raised the second-block minimum to **2.901 N** with **zero** breaches. Winch-side and distal force during reversal still need simultaneous measurement. [Transmission and take-up results](reports/projects/extreme_tests/Extreme_Simulation_Round_2_2026_11_19.md) · [Repeated-duty results](reports/projects/extreme_tests/Free_Space_and_Service_Life_2026_11_20.md#repeated-normal-duty-and-working-life)
-
-## Strength and service life
+### Strength and service life
 
 | Question | What the available evidence supports |
 | --- | --- |
@@ -135,20 +193,38 @@ With assumed friction **0.15** and drum play **0.10 mm**, the original commands 
 
 [Strength, fracture and repeated-duty report](reports/projects/extreme_tests/Free_Space_and_Service_Life_2026_11_20.md) · [Component demand table](simulations/u4m2/extreme_tests/design_limit_sweep_20261122/component_stress_sweep.csv) · [Fatigue channels](simulations/u4m2/extreme_tests/design_limit_sweep_20261122/fatigue_demand.csv)
 
+[Back to contents](#contents)
+
 <a id="prototype-cad-status"></a>
 <a id="next-steps"></a>
 
 ## Prototype
 
-**Fabrication and assembly readiness.** The handover inventories **62 prototype PA12 pieces across 23 part entries**. All 32 audited geometry entries were watertight. Nominal checks passed on seven face joints, twelve straight rope routes and two backbone passages. **None of the six one-piece fixed guide frames has a verified rigid installation path** among the tested translations. Split sectors have geometric paths at the four ±24 mm stations. The two inner M6 stations, sector joining, tool access and tolerance still need verification. These results support coupon manufacture and fit trials. Full-arm assembly and loaded operation remain open. [Print list and assembly guide](docs/installation_guide.md) · [Part-by-part CAD audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/build-verification.json) · [Split-guide trials](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/guide-split-screen.json)
+### Fabrication and assembly readiness
 
-**Physical test sequence.** The 10 December plan starts with the U1 Leaf 02 and two printed PA12 seats. Use the exact Leaf 02 STEP for this sample. The available profile DXF was derived from Leaf 01. The machining handoff still needs the selected machine, postprocessor, material lot and finishing process. [NiTi machining handoff](docs/niti_file_to_machine_setup.md) · [U1 parts and fixture](cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md)
+The handover inventories **62 prototype PA12 pieces across 23 part entries**. All 32 audited geometry entries were watertight. Nominal checks passed on seven face joints, twelve straight rope routes and two backbone passages. **None of the six one-piece fixed guide frames has a verified rigid installation path** among the tested translations. Split sectors have geometric paths at the four ±24 mm stations. The two inner M6 stations, sector joining, tool access and tolerance still need verification. These results support coupon manufacture and fit trials. Full-arm assembly and loaded operation remain open. [Print list and assembly guide](docs/installation_guide.md) · [Part-by-part CAD audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/build-verification.json) · [Split-guide trials](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/guide-split-screen.json)
 
-1. **U1 first article.** Test three slow reversals at ±2 N in the exposed fixture, then ±5 N if clear, then ±2 N with the mating witness. Confirm the shoe reaches its own PA12 lip first. Both measured gaps must stay positive after subtracting their individual uncertainties. Record local motion, backlash, stiffness, permanent set and damage. The scorecard is on **HOLD** awaiting physical readings. Passing advances that design to a supported whole-U fit trial.
-2. **M5, M6 and transmission.** Measure signed P3 pin and web motion, M6 guide movement and crown strain, bond slip, and rope force on both ends through reversal. Use calibrated, synchronised channels before progressing to a loaded assembly.
-3. **Inspection and complete arm.** Verify the heating and imaging recipe on known sound and defective coupons. Then run the 500 g dry cycle with the actual head and harness, twelve rope loads, 3D pose, gaps and per-target images. Repeated-duty specimens establish life and failure mode.
+### Physical test sequence
+
+The 10 December plan starts with the U1 Leaf 02 and two printed PA12 seats. Use the exact Leaf 02 STEP for this sample. The available profile DXF was derived from Leaf 01. The machining handoff still needs the selected machine, postprocessor, material lot and finishing process. [NiTi machining handoff](docs/niti_file_to_machine_setup.md) · [U1 parts and fixture](cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md)
+
+#### U1 first article
+
+Test three slow reversals at ±2 N in the exposed fixture, then ±5 N if clear, then ±2 N with the mating witness. Confirm the shoe reaches its own PA12 lip first. Both measured gaps must stay positive after subtracting their individual uncertainties. Record local motion, backlash, stiffness, permanent set and damage. The scorecard is on **HOLD** awaiting physical readings. Passing advances that design to a supported whole-U fit trial.
+
+#### M5, M6 and transmission
+
+Measure signed P3 pin and web motion, M6 guide movement and crown strain, bond slip, and rope force on both ends through reversal. Use calibrated, synchronised channels before progressing to a loaded assembly.
+
+#### Inspection and complete arm
+
+Verify the heating and imaging recipe on known sound and defective coupons. Then run the 500 g dry cycle with the actual head and harness, twelve rope loads, 3D pose, gaps and per-target images. Repeated-duty specimens establish life and failure mode.
+
+### Test plan and scorecard
 
 [Printable test plan (PDF)](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf) · [Editable plan (Word)](nextstep/physical_tests/ASRC_Physical_Test_Plan.docx) · [Measurement workbook and scorecard (Excel)](nextstep/physical_tests/ASRC_Bench_Measurements.xlsx)
+
+[Back to contents](#contents)
 
 <a id="daily-updates"></a>
 <a id="earlier-results"></a>
@@ -157,9 +233,18 @@ With assumed friction **0.15** and drum play **0.10 mm**, the original commands 
 
 ## Project directory and archives
 
+### Design files and simulations
+
 | Looking for | Start here |
 | --- | --- |
 | A component, input or supplier file | [Project index](docs/project_index.md) · [CAD catalogue](cad/README.md) · [Material data](data/materials/README.md) · [Repository map](docs/repository_map.md) |
 | A solver, dataset or replay | [Simulation catalogue](simulations/README.md) · [3D mission handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#mission) · [Offline free-space replay](simulations/u4m2/extreme_tests/free_space_20261120/results/replay/ASRC-500g-3D-Replay.zip?raw=true) |
+
+### Reports and test records
+
+| Looking for | Start here |
+| --- | --- |
 | A report or an earlier result | [Daily editions by date](reports/README.md#daily-editions) · [Weekly presentations and replays](reports/README.md#weekly-presentations-and-motion-replays) · [Original dated timeline and source links](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/e68cad93d62559ca4e3002bbd1e5fc598b481b6b/README.md#daily-updates) |
 | A prototype decision or test | [Physical bench programme](nextstep/README.md#physical-bench-tests) · [Design limitations](docs/limitations.md) |
+
+[Back to contents](#contents)
