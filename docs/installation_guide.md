@@ -95,7 +95,9 @@ Quantities below are installed quantities for one front. Add stock separately fo
 
 ### 2. Install the U-module leaf springs
 
-For an adhesive-free single-leaf fit trial, use the [proximal and distal mechanical joint coupons](../cad/lanes_u4m2/u_leaf_mechanical_joint/README.md). They include section drawings and U4 anchor clearances. The bonded assembly below is the existing full-module baseline.
+For the adhesive-free fit trial on U1 Leaf 02, use the recessed proximal coupon and its matching distal coupon. The animation shows how to seat the leaf and install the keys, backstop, nuts and screws. [Watch the assembly animation](../cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md#assembly-animation) · [Coupon files and hardware](../cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md#print-and-buy-for-one-fit-assembly) · [U4 anchor clearances](../cad/lanes_u4m2/u_leaf_mechanical_joint/README.md#geometry-and-u4-clearance)
+
+The bonded assembly below is the existing full-module baseline.
 
 The dark-purple, nearly straight members in the CRAFT U-module illustration are the **leaf springs**. Each illustrated spring is a pair of blades that draw closer together near the middle. In the 96 mm ASRC module one pair runs along +Y and the other along −Y. The four zigzag Octo-Flex ribs are integral to the PA12 body. The dark-purple blades are separate inserts. [Original labelled CRAFT figure](https://github.com/ContinuumRoboticsLab/CRAFT/blob/d90b56b1eef5c3dbd116e9e19423d34a606f3b29/media/craft_overview.png)
 

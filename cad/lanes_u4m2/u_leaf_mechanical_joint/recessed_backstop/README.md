@@ -4,6 +4,12 @@ The updated shoe transfers compression from the NiTi heel into the PA12 lip on i
 
 [Proximal CAD sections](results/U1_compression_sections.png) · [Bench fixture layout](results/U1_bench_fixture.png) · [Nominal fit checks](results/verification.json) · [500 g mission assessment](../../../../simulations/u4m2/lanes_20261113/closeout_20261128/README.md)
 
+## Assembly animation
+
+The 71-second video follows U1 Leaf 02 from the proximal entry to the distal blind seat, with captions in Traditional Chinese and English. At 00:35, the backstop wings slide behind the proximal PA12 lips. At 00:58, the distal section shows the screw passing through the shoulder key into the square nut. The final clearances are nominal CAD values for the straight trial assembly. [Download the MP4 with chapters](media/ASRC_U1_Leaf02_Assembly_TC_EN.mp4?raw=1)
+
+![U1 Leaf 02 installation, showing the leaf, both shoulder keys, proximal backstop, square nuts and countersunk screws](media/ASRC_U1_Leaf02_Assembly_TC_EN.gif)
+
 ## Mechanical changes and measured CAD clearances
 
 The proximal screw and nut move from y = 21.12 to 20.10 mm at x = 6.40 mm. The shoe has a 0.80 mm thick bridge and a relieved retainer eye. The wings engage the flanks of the PA12 lip. The screw remains engaged with the shoe and key laterally through the available axial play. Its countersunk head seats in the PA12. The outside disk surface is d = 0 and d increases into the module. Proximal z = −48 + d and distal z = +48 − d in the U module frame.
