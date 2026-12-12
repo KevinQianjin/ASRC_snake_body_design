@@ -6,6 +6,8 @@ ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography
 
 **[Open the interactive design handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [Replay an inspection in 3D](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html) · [Download the physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
 
+**[Inspection in Motion](docs/media/inspection-in-motion/README.md)** · [30-second trailer](docs/media/inspection-in-motion/ASRC_Promo_30s.mp4?raw=true) · [90-second film in 1080p](docs/media/inspection-in-motion/ASRC_Cinematic_Promo_1080p.mp4?raw=true) · [4K film and Blender files](docs/media/inspection-in-motion/README.md#downloads)
+
 ## Contents
 
 1. **[Design overview](#design-overview)**
@@ -238,6 +240,7 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 | Looking for | Start here |
 | --- | --- |
 | A component, input or supplier file | [Project index](docs/project_index.md) · [CAD catalogue](cad/README.md) · [Material data](data/materials/README.md) · [Repository map](docs/repository_map.md) |
+| Project films and editable 3D scenes | [Inspection in Motion](docs/media/inspection-in-motion/README.md) · [Frame guide](docs/media/inspection-in-motion/ASRC_Frame_Guide.jpg) |
 | A solver, dataset or replay | [Simulation catalogue](simulations/README.md) · [3D mission handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#mission) · [Offline free-space replay](simulations/u4m2/extreme_tests/free_space_20261120/results/replay/ASRC-500g-3D-Replay.zip?raw=true) |
 
 ### Reports and test records

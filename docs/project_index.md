@@ -2,6 +2,8 @@
 
 Use this page to find the geometry, code and evidence for a component or test. For a chronological account, open the [daily updates](../README.md#daily-updates). The [repository map](repository_map.md) explains where files live.
 
+[Inspection in Motion](media/inspection-in-motion/README.md) follows the 500 g robot through steering and a simulated inspection of fastener A3-023. The film page includes a trailer, subtitles and editable Blender files.
+
 ## Wing fastener inspection
 
 The 500 g robot is assessed against 168 marked rivets on three native CAD panels. Each simulated thermal acquisition checks the camera and heating paths on the same rivet. The per-opening register separates complete robot returns, loaded inspection poses and unresolved approaches.
