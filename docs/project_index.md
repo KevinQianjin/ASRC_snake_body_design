@@ -2,7 +2,9 @@
 
 Use this page to find the geometry, code and evidence for a component or test. For a chronological account, open the [daily updates](../README.md#daily-updates). The [repository map](repository_map.md) explains where files live.
 
-[Inspection in Motion](media/inspection-in-motion/README.md) follows the 500 g robot through steering and a simulated inspection of fastener A3-023. The film page includes a trailer, subtitles and editable Blender files.
+[Inspection in Motion · 19 visits](media/inspection-in-motion/fixed-mount-19/README.md) includes the single-oval mission, 4K and HD masters, two trailers and editable Blender sources.
+
+[Original film](media/inspection-in-motion/README.md) follows the 500 g robot through steering and a simulated inspection of fastener A3-023. The film page includes a trailer, subtitles and editable Blender files.
 
 ## Wing fastener inspection
 

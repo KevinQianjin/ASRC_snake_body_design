@@ -14,7 +14,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 [Read the study](simulations/u4m2/lanes_20261113/wing_stationary_20261212/README.md) · [Illustrated plan (PDF)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Plan.pdf) · [Schedule and tendon forces (Excel)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Schedule.xlsx?raw=true) · [Reproduction kit (ZIP)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Evidence.zip?raw=true) · [Physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
 
-[Inspection in Motion · original film and trailer](docs/media/inspection-in-motion/README.md) · [Project directory](#project-directory-and-archives)
+**[Watch the film](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/fixed-mount-19/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
 
 ## Contents
 
@@ -88,7 +88,7 @@ The latest inspection study began on **12 December 2026**. The separate structur
 | Rope and structure | Peak rope tension rose from about 18 N to **69–127 N**. M6 bent to **59–62°** and its PA12 crown strain rose from 1.89–2.21% to **2.64–2.76%** on the 0.5 mm gauge. The screening value is 1.2%. |
 | Alternative tested | Capping M6 bend at about 50° reduced crown strain to **2.20–2.24%**, left **0.24–1.47 N** of M5 contact, and required about **249 N** peak rope tension at two key poses. |
 
-This study used a 250 N controller ceiling. The wing inspection routes use a 30 N ceiling. A usable command sequence must limit M5 contact, M6 strain and A-rope tension together and then complete a full-motion replay. The six holds have no hardware validation. [Evening report](reports/daily/Evening_Report_2026_12_04.md) · [Six accepted poses](simulations/u4m2/lanes_20261113/evening_20261204/results/accepted_states.md) · [Study and reproduction commands](simulations/u4m2/lanes_20261113/evening_20261204/README.md)
+This study used a 250 N controller ceiling. The earlier wing study used a 30 N ceiling. The 19-visit schedule uses a 26 N ceiling. A usable command sequence must limit M5 contact, M6 strain and A-rope tension together and then complete a full-motion replay. The six holds have no hardware validation. [Evening report](reports/daily/Evening_Report_2026_12_04.md) · [Six accepted poses](simulations/u4m2/lanes_20261113/evening_20261204/results/accepted_states.md) · [Study and reproduction commands](simulations/u4m2/lanes_20261113/evening_20261204/README.md)
 
 ### Robot configuration
 

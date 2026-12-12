@@ -1,4 +1,8 @@
-# ASRC | Inspection in Motion
+# Inspection in Motion · Original edition
+
+**[Latest film · 168 targets in 19 visits](fixed-mount-19/README.md)** · [Watch online](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)
+
+This archive preserves the earlier A3-023 study.
 
 [Download the 90-second film in 1080p](ASRC_Cinematic_Promo_1080p.mp4?raw=true) · [Watch the 30-second trailer](ASRC_Promo_30s.mp4?raw=true) · [Open the interactive handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)
 
