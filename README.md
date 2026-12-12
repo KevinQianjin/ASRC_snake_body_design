@@ -1,10 +1,12 @@
 # ASRC snake-body design
 
-ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography. The **500 g U4+M2** model completes its reference steering cycle. The wing study verifies complete robot routes for **90 of 168** specified fasteners on the source CAD panels. Physical inspection performance, installed-wing access and whole-robot strength remain open.
+ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography. The **500 g U4+M2** model completes its reference steering cycle. The wing study verifies complete robot routes for **114 of 168** specified fasteners on the source CAD panels. Physical inspection performance, installed-wing access and whole-robot strength remain open.
 
 <a id="interactive-design-handover"></a>
 
-**[Open the interactive design handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [Replay an inspection in 3D](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html) · [Download the physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+**[Open the interactive design handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [Earlier online inspection replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html) · [Download the physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+
+**[Download the latest 3D inspection replay](simulations/u4m2/lanes_20261113/wing_access_20261211/results/ASRC-Wing-Inspection-2026-12-11.html?raw=true)** · [Two-page brief](simulations/u4m2/lanes_20261113/wing_access_20261211/results/ASRC-Wing-Inspection-Brief-2026-12-11.pdf) · [Read the 114-route study](simulations/u4m2/lanes_20261113/wing_access_20261211/README.md) · [Check all 168 fasteners](simulations/u4m2/lanes_20261113/wing_access_20261211/results/fasteners.csv)
 
 **[Inspection in Motion](docs/media/inspection-in-motion/README.md)** · [30-second trailer](docs/media/inspection-in-motion/ASRC_Promo_30s.mp4?raw=true) · [90-second film in 1080p](docs/media/inspection-in-motion/ASRC_Cinematic_Promo_1080p.mp4?raw=true) · [4K film and Blender files](docs/media/inspection-in-motion/README.md#downloads)
 
@@ -12,6 +14,8 @@ ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography
 
 1. **[Design overview](#design-overview)**
    - [1.1 Latest simulation result](#latest-simulation-result)
+     - [1.1.1 Wing inspection routes](#wing-inspection-routes)
+     - [1.1.2 M5 contact and structural trade-off](#m5-contact-and-structural-trade-off)
    - [1.2 Robot configuration](#robot-configuration)
 
 2. **[Motion and control](#motion-and-control)**
@@ -48,15 +52,23 @@ ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography
 
 ## Design overview
 
-The latest simulation on main is the **4 December 2026 Evening Report**. The **10 December 2026** release added the physical test procedure and blank scorecard. The sections below give the latest supported findings for each study, including failed checks and the measurements still needed.
+The latest inspection study began on **11 December 2026**. The separate structural study and the [physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf) remain applicable. The project has no hardware release.
+
+### Latest simulation result
+
+#### Wing inspection routes
+
+**114 of 168 fasteners (67.9%) have complete simulated round trips**, up from 90. **Area 3 now has a full route for each of its 25 fasteners.** The 500 g robot reached ten lower-strip fasteners in Area 1 for the first time. On A1-006, steering displaced the head **101.8 mm** relative to the carriage while the carriage assisted by **20.6 mm**. The final M6 module reached **26.90°** against a 27° planning limit.
+
+The [3D replay](simulations/u4m2/lanes_20261113/wing_access_20261211/results/ASRC-Wing-Inspection-2026-12-11.html?raw=true) starts at A1-006. Download the HTML and open it locally in a WebGL browser. Choose **Play verified schedule** to follow all 83 entries and the completed exposures. The display tracks all twelve rope loads. [Coverage and limits](#wing-fasteners) · [New route data](simulations/u4m2/lanes_20261113/wing_access_20261211/results/new_routes.csv) · [Full report](simulations/u4m2/lanes_20261113/wing_access_20261211/README.md)
 
 <a id="4-december-2026"></a>
 <a id="4-december-2026--evening-report-contact-aware-bend-redistribution"></a>
 <a id="latest-simulation-result--4-december-2026"></a>
 
-### Latest simulation result
+#### M5 contact and structural trade-off
 
-**M5 rod contact cleared at six simulated holds.** At six poses in the ±175° yaw manoeuvres, changing how the winches shared the load cleared the NiTi backbone rod from the M5 bore. The sum of the four M5-anchored B-rope tensions fell from 42–47 N to 12–15 N. The 500 g head kept its pointing direction while its position moved 30–67 mm.
+**4 December 2026.** **M5 rod contact cleared at six simulated holds.** At six poses in the ±175° yaw manoeuvres, changing how the winches shared the load cleared the NiTi backbone rod from the M5 bore. The sum of the four M5-anchored B-rope tensions fell from 42–47 N to 12–15 N. The 500 g head kept its pointing direction while its position moved 30–67 mm.
 
 | Quantity at the six selected poses | Result with the revised commands |
 | --- | --- |
@@ -138,18 +150,21 @@ The task register contains **168 marked fasteners** on three source CAD panels. 
 
 #### Verified routes by area
 
-| Source CAD region | Specified fasteners | Verified robot round trips | Still open |
-| --- | ---: | ---: | ---: |
-| Area 1 | 80 | 31 | 49 |
-| Area 2 | 63 | 36 | 27 |
-| Area 3 | 25 | 23 | 2 |
-| **Total** | **168** | **90** | **78** |
+| Source CAD region | Targets | Previous routes | Current routes | Still open |
+| --- | ---: | ---: | ---: | ---: |
+| Area 1 | 80 | 31 | **48** | 32 |
+| Area 2 | 63 | 36 | **41** | 22 |
+| Area 3 | 25 | 23 | **25** | 0 |
+| **Total** | **168** | **90** | **114** | **54** |
+
+![All 168 fasteners by native panel and highest verified access level](simulations/u4m2/lanes_20261113/wing_access_20261211/results/coverage_map.svg)
 
 #### Access limits and mission schedule
 
-- **Access and load margin.** All 90 accepted routes used the oval opening. The two circular openings were also screened. Six of the 78 open targets have a loaded viewing pose. On the Area 1 lower strip, **0/38** have a complete route. The search found correct optical alignment at poses where the body struck the opening rim. Tightening the rope window from 2.5–30 N to 2.75–29.75 N leaves **13/90** with a verified route. [Per-opening register](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/target_port_status.csv) · [Tension reserves](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/tension_reserve.json)
-- **Mission schedule.** The verified subset fits into **63 entries and 48.12 minutes** of simulated motion and exposure. One shared entry images nine different fasteners and returns outside in **145.32 s**. Exterior fixture relocation and thermal recovery require separate timing. [Entry schedule](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/inspection_schedule.json) · [Nine-target 3D replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html?pair=A3-002_A3-006_A3-007_A3-008_A3-009_A3-012_A3-013_A3-017_A3-020)
-- **Installed-wing verification remains 0/168.** The evidence still lacks a registered enclosing wing and in-service opening and fixture datums. Thermal defect detection needs calibration on specimens of known condition. An installed-wing wall-area percentage also needs a defined surface denominator. [Engineering report](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [Machine-readable coverage](simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/coverage.json)
+- **Access.** All 114 accepted routes use the oval opening. The two circular openings still have no complete route. The Area 1 lower strip advanced from 0 to **10/38**. Of the 54 open targets, 5 have a loaded viewing pose, 30 have a geometric candidate and 19 have only local probe evidence. [Open targets and next checks](simulations/u4m2/lanes_20261113/wing_access_20261211/results/open_targets.csv) · [All 504 target and opening records](simulations/u4m2/lanes_20261113/wing_access_20261211/results/target_port_status.csv) · [Remaining loaded poses](simulations/u4m2/lanes_20261113/wing_access_20261211/results/selected_static.json)
+- **Motion and timing.** The verified subset takes **83 entries and 62.51 minutes** in the simulation, including 114 exposures with no repeats. One entry captures A3-021, A3-023 and A3-022 in **57.13 s**. Separate entries for each target would take 80.48 minutes. Moving the exterior fixture between entries and allowing the surface to cool require separate timing. [Schedule](simulations/u4m2/lanes_20261113/wing_access_20261211/results/inspection_schedule.json) · [12-rope traces for all 24 additions](simulations/u4m2/lanes_20261113/wing_access_20261211/results/new_timeline.csv)
+- **Operating margin.** Tightening the numerical tension window from 2.5–30 N to 2.75–29.75 N retains **15/114** targets. 7 of 24 new routes passed all twelve single-axis fixture offset checks at motion boundaries. Only **A2-004** met both screens among the additions. This makes it a useful first bench candidate. [Tension reserves](simulations/u4m2/lanes_20261113/wing_access_20261211/results/tension_reserve.json) · [Fixture offsets](simulations/u4m2/lanes_20261113/wing_access_20261211/results/fixture_sensitivity.csv)
+- **Installed-wing verification remains 0/168.** The study needs the enclosing wing, access and fixture datums registered to the source panels, a surface mask for area coverage and thermal calibration against specimens of known condition. [Current evidence](simulations/u4m2/lanes_20261113/wing_access_20261211/results/coverage.json) · [Previous 90-route study](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md)
 
 ### Intact test tank
 
