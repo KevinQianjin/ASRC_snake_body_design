@@ -6,6 +6,7 @@ Use the [engineering project index](../docs/project_index.md) for links across C
 
 | Study | What to open |
 |---|---|
+| Single-oval inspection · 19 visits | [Full schedule](u4m2/lanes_20261113/wing_stationary_20261212/README.md) · [All 168 holds](u4m2/lanes_20261113/wing_stationary_20261212/results/axial/captures.csv) · [Study history](../README.md#inspection-history) |
 | Extreme tests | [Both rounds and result folders](u4m2/extreme_tests/README.md) · [Round 1 critical poses](u4m2/extreme_tests/round1_20261119/README.md) · [Round 2 validation and reproduction](u4m2/extreme_tests/round2_20261119/README.md#reproduction) |
 | Controlled yaw, pitch, return and withdrawal | [Full mission](u4m2/lanes_20261113/cycle_closeout_20261119/README.md) · [Twelve-rope tensions](u4m2/lanes_20261113/cycle_closeout_20261119/results/yaw_pitch/ROPE_TENSIONS.md) · [Installed motion map](u4m2/extreme_tests/round2_20261119/results/motion_limits/combined_motion.png) |
 | M5 seats, hub, pin and coupon | [Large-rotation shell](u4m2/lanes_20261113/m5_large_rotation_20261118/README.md) · [Retained seats](u4m2/lanes_20261113/m5_retained_seat_20261118/README.md) · [Coupon test](u4m2/lanes_20261113/m5_seat_bench_20261119/README.md) · [P3 fixture and forms](u4m2/lanes_20261113/p3_pin_fixture_20261119/README.md) |

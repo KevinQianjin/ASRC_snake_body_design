@@ -1,14 +1,20 @@
-# ASRC snake-body design
+# ASRC · Inspection in Motion
 
-ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography. The **500 g U4+M2** model completes its reference steering cycle. The wing study verifies complete robot routes for **127 of 168** specified fasteners on the source CAD panels. Physical inspection performance, installed-wing access and whole-robot strength remain open.
+A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** model reaches all **168 specified fasteners in 19 visits** through one downward-facing oval. The rear mount stays fixed during each visit. The snake steers and slides along the entry axis between stationary captures.
 
 <a id="interactive-design-handover"></a>
 
-**[Open the interactive design handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [Earlier online inspection replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html) · [Download the physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+**[Interactive handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [Play the full 19-visit mission](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html) · [Find a fastener](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html?target=A1-036) · [Engineering Q&A](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#qa)
 
-**[Download the latest 3D inspection replay](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/ASRC-Wing-Inspection-2026-12-12.html?raw=true)** · [Two-page brief](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/ASRC-Wing-Inspection-Brief-2026-12-12.pdf) · [Read the 127-route study](simulations/u4m2/lanes_20261113/wing_steering_20261212/README.md) · [Check all 168 fasteners](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/fasteners.csv)
+| Simulated captures | Visits | External moves | Nominal time | Payload |
+|---:|---:|---:|---:|---:|
+| **168 / 168** | **19** | 18 | **45 min 19.95 s** | 500 g |
 
-**[Inspection in Motion](docs/media/inspection-in-motion/README.md)** · [30-second trailer](docs/media/inspection-in-motion/ASRC_Promo_30s.mp4?raw=true) · [90-second film in 1080p](docs/media/inspection-in-motion/ASRC_Cinematic_Promo_1080p.mp4?raw=true) · [4K film and Blender files](docs/media/inspection-in-motion/README.md#downloads)
+**Simulation only.** Coverage counts individual camera and heating opportunities in a registered bay with modeled closures. Installed-wing access, actual thermograms, defect detection and service life still require physical evidence.
+
+[Read the study](simulations/u4m2/lanes_20261113/wing_stationary_20261212/README.md) · [Illustrated plan (PDF)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Plan.pdf) · [Schedule and tendon forces (Excel)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Schedule.xlsx?raw=true) · [Reproduction kit (ZIP)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Evidence.zip?raw=true) · [Physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+
+[Inspection in Motion · original film and trailer](docs/media/inspection-in-motion/README.md) · [Project directory](#project-directory-and-archives)
 
 ## Contents
 
@@ -29,6 +35,8 @@ ASRC is a tendon-driven robot for inspecting fuel-tank fasteners by thermography
    - [3.1 Wing fasteners](#wing-fasteners)
      - [3.1.1 Verified routes by area](#verified-routes-by-area)
      - [3.1.2 Access limits and mission schedule](#access-limits-and-mission-schedule)
+     - [3.1.3 Visit and time comparison](#visit-and-time-comparison)
+     - [3.1.4 Inspection history](#inspection-history)
    - [3.2 Intact test tank](#intact-test-tank)
 
 4. **[Mechanical design and durability](#mechanical-design-and-durability)**
@@ -58,9 +66,12 @@ The latest inspection study began on **12 December 2026**. The separate structur
 
 #### Wing inspection routes
 
-**127 of 168 fasteners (75.6%) have complete simulated round trips**, up from 114. The 500 g robot now reaches all **38 upper-strip fasteners** in Area 1. The lower strip advanced from **10 to 20 of 38**. On A1-073, steering turned the viewing axis **110°** and moved the head **275.7 mm** relative to the carriage. The 13 new routes passed 64 of 156 fixture offset checks. None passed all twelve offsets.
+**12 December 2026 · Single-oval mission.** The 19-visit schedule retains twelve groups and reorganizes another 68 fasteners from eight visits into seven. Each visit serves 3–29 targets. Visit 15 crosses from A2-035 on the upper skin to A1-036 on the lower skin. Five extra waypoints resolve a rejected probe sweep. A1-052 completes the list at 45:06.507. The arm finishes withdrawing at 45:19.946.
 
-The [offline 3D replay](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/ASRC-Wing-Inspection-2026-12-12.html?raw=true) starts at A1-003. Download the HTML and open it in a WebGL browser. Use **Play verified schedule** for all 87 entries, with exposure markers and all twelve rope loads. Open **Why the final turn changed** to replay the last approach to A1-064 at quarter speed. [Coverage and limits](#wing-fasteners) · [New route data](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/new_routes.csv) · [Full report](simulations/u4m2/lanes_20261113/wing_steering_20261212/README.md)
+- [24,043 logged states and 24,755 sweep checks](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/summary.json) cover entry, in-bay travel, withdrawal and 18 exterior transfers. The rear frame rotates 0° during each visit. The maximum simulated rear displacement is below 0.000001 mm.
+- [The full trajectory](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/segments.csv) reaches 2.50073–25.99927 N across 12 tendons. The largest M5 and M6 bends are 97.99932° and 23.99960°. The nominal limits are 2.5–26 N, 98° and 24° respectively.
+- [Margin sensitivity](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/additional_guards.csv) changes the interpretation. Only **46 of 168** stationary poses retain an additional 0.01 N in force, 0.01° in bend, 0.01 mm in clearance and 0.01 mm in front range simultaneously. This diagnostic gives no hardware safety factor.
+- The [3,405-step reference cycle](#full-motion-cycle-and-rope-tensions) below is a different experiment. Its peak load, tank clearances and time base do not apply to the 19-visit scan.
 
 <a id="4-december-2026"></a>
 <a id="4-december-2026--evening-report-contact-aware-bend-redistribution"></a>
@@ -146,25 +157,44 @@ With assumed friction **0.15** and drum play **0.10 mm**, the original commands 
 
 ### Wing fasteners
 
-The task register contains **168 marked fasteners** on three source CAD panels. A local probe check succeeded at **168/168**. An independently replayed whole-robot route additionally requires a loaded entry, tendon-driven approach, **1.5 s** settling, **10 s** heating and imaging of the same fastener, and complete withdrawal. The check includes five camera rays, five heater rays and nine heating-plane standoffs within **3–28 mm**.
+[![Map of 168 fastener centers and visit assignments across the lower skin, upper skin and end panel](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/Coverage.png)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Plan.pdf)
 
 #### Verified routes by area
 
-| Source CAD region | Targets | Previous routes | Current routes | Still open |
-| --- | ---: | ---: | ---: | ---: |
-| Area 1 | 80 | 48 | **60** | 20 |
-| Area 2 | 63 | 41 | **42** | 21 |
-| Area 3 | 25 | 25 | **25** | 0 |
-| **Total** | **168** | **114** | **127** | **41** |
+| Registered panel | Target IDs | Simulated captures in shared visits | Remaining |
+|---|---:|---:|---:|
+| A1 · Lower skin | 80 | 80 | 0 |
+| A2 · Upper skin | 63 | 63 | 0 |
+| A3 · End panel | 25 | 25 | 0 |
+| **Total** | **168** | **168** | **0** |
 
-![All 168 fasteners by native panel and highest verified access level](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/coverage_map.svg)
+Each ID has a [separate capture record](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/captures.csv) with five camera rays, five heating rays and a nine-point working-distance check. The set count says nothing about the percentage of tank surface scanned. The three CAD panels share a frame. Missing walls use 5 mm simulation closures. Both circular openings are blocked.
 
 #### Access limits and mission schedule
 
-- All **127** complete routes pass through the original oval opening. Neither circular opening has a verified route. Of the 41 open targets, 4 have a loaded viewing pose, 18 have a geometric candidate and 19 have only local probe evidence. [Open targets and next checks](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/open_targets.csv) · [All 504 target and opening records](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/target_port_status.csv) · [Remaining loaded poses](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/selected_static.json)
-- The schedule covers 127 distinct fasteners in **87 entries and 66 min 58 s**. Sharing 28 entries saves 23 min 8 s compared with separate visits. Setup changes and cooling require separate timing. [Schedule](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/inspection_schedule.json) · [12-rope traces for the 13 additions](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/new_timeline.csv)
-- A **6.5 mm** temporary feed adjustment at A1-064 raised the sampled minimum probe clearance from 4.546 to 5.306 mm. The swept lower bound for those last two segments is **5.010 mm** against a 5 mm requirement. Only **16/127** targets retain a route under a narrower 2.75–29.75 N tension window. The only new one, A2-001, passed just 1 of 12 offset checks. [Approach comparison](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/terminal_comparison.svg) · [Tension reserves](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/tension_reserve.json) · [Fixture offsets](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/fixture_sensitivity.csv)
-- **Installed-wing verification remains 0/168.** The study still needs the enclosing wing and fixture registered to the source panels, a surface mask for area coverage and thermal calibration against specimens of known condition. [Current evidence](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/coverage.json) · [Previous 114-route study](simulations/u4m2/lanes_20261113/wing_access_20261211/README.md) · [Earlier 90-route study](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md)
+[The 19 visits](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/visits.csv) begin and end below the tank. Each hold reserves 1.5 s for settling and 10 s for heating and imaging. The nominal clock includes 32:12 of dwell and 13:07.95 of motion. Actual latching, setup, acceleration and thermal recovery times remain unknown. [All 18 external transfers](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/transfers.csv) occur after full withdrawal.
+
+Sixteen visits use axial movement during scanning. Allow **204.39 mm** for the largest scan span, **576.94 mm** for the largest single visit including insertion and withdrawal, and **588.06 mm** across the entire schedule including exterior changes. Verify fixture travel, support stiffness, feed alignment and external obstructions before a bench run.
+
+#### Visit and time comparison
+
+| Rear fixed during each visit | Insertions | Peak internal span | Nominal time |
+|---|---:|---:|---:|
+| [Depth locked during scans](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/locked/visits.csv) | 29 | 0 mm | 51:39.68 |
+| [Short feed](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/short/visits.csv) | 23 | 38.40 mm | 48:43.50 |
+| [Moderate feed](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/balance/visits.csv) | 22 | 84.07 mm | 46:57.28 |
+| [Previous rapid schedule](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/fast/visits.csv) | 20 | 203.00 mm | 45:55.23 |
+| [Selected schedule](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/visits.csv) | **19** | **204.39 mm** | **45:19.95** |
+
+The selected schedule saves **35.28 seconds** over the previous 20 visits. A [19-ID incompatibility witness](simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/selection.json) and an integer assignment agree on the minimum for **365 saved candidate visits**. Alternative mounting positions or newly solved poses could change this minimum.
+
+#### Inspection history
+
+| Earlier experiment | Why it differs |
+|---|---|
+| [90](simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [114](simulations/u4m2/lanes_20261113/wing_access_20261211/README.md) · [127](simulations/u4m2/lanes_20261113/wing_steering_20261212/README.md) · [144](simulations/u4m2/lanes_20261113/wing_corridors_20261212/README.md) | Individual round trips on source panels under different access assumptions. [Earlier 127-target replay](simulations/u4m2/lanes_20261113/wing_steering_20261212/results/ASRC-Wing-Inspection-2026-12-12.html?raw=true). |
+| [Round opening trials](simulations/u4m2/lanes_20261113/wing_tension_20261212/README.md) | Alternative access and relaxed loading. The selected schedule uses the oval only. |
+| [17 visits](simulations/u4m2/lanes_20261113/wing_oval_20261212/README.md) · [14 visits](simulations/u4m2/lanes_20261113/wing_limits_20261212/README.md) · [12 visits](simulations/u4m2/lanes_20261113/wing_reserve_20261212/README.md) | The rear support could move during scanning. The shorter counts require a different mechanism. |
 
 ### Intact test tank
 

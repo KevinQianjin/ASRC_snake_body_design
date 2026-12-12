@@ -1,0 +1,42 @@
+id,before,after,opening,ranked_pose_tests,nonlinear_fits,fit_results,camera_shift_trials,full_path_placement_trials,withdrawal_attempts,withdrawal_proposals,deepest_backward_endpoint_mm,proposed_path_placements,rejections,accepted_source,trace_sha256,axial_tests,axial_hits,control_fits,fitted_endpoints,control_trials,method
+A1-016,Geometric candidate,Verified round trip,oval,73920,9,M6_above_limit (2) | insufficient_sweep_reserve (1) | loaded (1) | probe_guard (2) | view (3),28677,0,4,1,29.868767800956523,0,,A1-016_other_oval_2_5_pivot_166_leave_t,6c9a9ace7da11ad3add6f16496d10cf5261fe2d05f499470df0f76382e537ee5,0,0,0,0,,original
+A1-020,Geometric candidate,Verified round trip,oval,73920,15,M6_above_limit (3) | probe_guard (6) | view (6),73742,6145,2,1,84.59516586252914,0,"AssertionError Not equal to tolerance rtol=0, atol=1e-05 Mismatched elements: 3 / 3 (100%) Max absolute difference among violations: 0.6875 Max relative difference among violations: 0.09170817 ACTUAL: array([ 5.124952, 5. , 24.609678]) DESIRED: array([ 5.642407, 5.017578, 23.922178])",A1-020_lock_A1-016_other_oval_2_5_pivot_166_leave_0_4_fine_1813_approach_t_feed,a8309a2a9b959560411b048cf5320a0ab654d302f82adaa84af9b6902a38b4b0,0,0,0,0,,original
+A1-022,Loaded hold only,Verified round trip,oval,73920,1,loaded (1),0,0,1,1,82.26540979122682,0,,A1-022_fresh_clip_base_A1-012_arc_t,c2462e4e59289b2fea23a648106c8607b5f00a75a2a06507a0f0020582caee69,0,0,0,0,,original
+A1-024,Probe only,Probe only,,73920,16,M6_above_limit (5) | probe_guard (2) | view (9),57358,12290,0,0,,0,,,,0,0,1,0,A1-024_via_A1-022.json,
+A1-026,Geometric candidate,Verified round trip,oval,73920,1,loaded (1),0,3074,1,1,83.36692315459715,0,,A1-026_renew_clip_A1-022_fresh_clip_base_A1-012_arc_arc_t,55788a9b718ca6c645601b0e25c1f7e5fa9a9d3fa7360ed81423c6f5b34e9b7c,0,0,0,0,,original
+A1-028,Geometric candidate,Geometric candidate,,73920,6,M6_above_limit (4) | probe_guard (2),12291,0,0,0,,0,,,,0,0,1,0,A1-028_via_A1-026.json,
+A1-030,Geometric candidate,Verified round trip,oval,73920,4,M6_above_limit (2) | loaded (1) | view (1),0,3074,1,1,74.54968999717894,0,,A1-030_onward_clip_A1-026_renew_clip_A1-022_fresh_clip_base_A1-012_arc_arc_arc_t,4fd3541c49348cfca616b55fc5873bc4f3820ad40b23efe2593f497eca2f2693,0,0,0,0,,original
+A1-032,Geometric candidate,Geometric candidate,,73920,3,M6_above_limit (3),0,0,0,0,,0,,,,0,0,1,0,A1-032_via_A1-030.json,
+A1-034,Geometric candidate,Geometric candidate,,73920,11,M6_above_limit (11),0,3074,0,0,,0,,,,0,0,1,0,A1-034_via_A1-030.json,
+A1-036,Geometric candidate,Geometric candidate,,73920,3,M6_above_limit (3),0,0,0,0,,0,,,,0,0,1,0,A1-036_via_A1-030.json,
+A1-038,Geometric candidate,Geometric candidate,,73920,7,M6_above_limit (6) | body_at_native_rim (1),0,3074,0,0,,0,,,,0,0,1,0,A1-038_via_A1-030.json,
+A1-040,Geometric candidate,Geometric candidate,,73920,3,M6_above_limit (3),0,0,0,0,,0,,,,0,0,1,0,A1-040_via_A1-046.json,
+A1-042,Geometric candidate,Geometric candidate,,73920,11,M6_above_limit (8) | body_at_native_rim (2) | probe_guard (1),8194,3074,0,0,,0,,,,0,0,1,0,A1-042_via_A1-046.json,
+A1-044,Geometric candidate,Geometric candidate,,73920,3,M6_above_limit (3),0,0,0,0,,0,,,,0,0,1,0,A1-044_via_A1-046.json,
+A1-046,Geometric candidate,Verified round trip,oval,73920,5,M6_above_limit (2) | body_at_native_rim (2) | loaded (1),0,3074,1,1,74.0351955964694,0,,A1-046_rotate_oval_0_arc_t,d465d63b964e85e0366c4b5e5400b62e95096636911d32a210c8070669a413a8,0,0,0,0,,original
+A1-048,Geometric candidate,Geometric candidate,,73920,6,M6_above_limit (6),0,6145,0,0,,0,,,,0,0,1,0,A1-048_via_A1-046.json,
+A1-052,Geometric candidate,Geometric candidate,,73920,16,M6_above_limit (10) | body_at_native_rim (1) | probe_guard (2) | rear_at_native_rim (1) | view (2),49163,12290,0,0,,0,,,,0,0,1,0,A1-052_via_A1-050.json,
+A1-056,Geometric candidate,Geometric candidate,,73920,16,M6_above_limit (8) | body_guard (1) | probe_guard (4) | view (3),98324,12290,0,0,,0,,,,0,0,1,0,A1-056_via_A1-060.json,
+A1-079,Geometric candidate,Verified round trip,oval,73920,4,head_at_native_rim (2) | loaded (1) | view (1),4097,18434,2,1,9.779215114633786,3,Rejected articulation_interval_margin,A1-079_trim_A1-079_rotate_oval_0_6_tuned_814_tip_0_t,70d97a8417b49b4dad9a51b446b6434dd87665bf75395a98dc4ea177865eff0f,0,0,0,0,,original
+A1-080,Geometric candidate,Verified round trip,oval,73920,3,loaded (1) | probe_guard (2),0,6145,1,0,23.465746835645753,2,,A1-080_trim_partial_A1-080_rotate_oval_0_body_0_t,df8f3e96d26db08515e051c3d5e454c7932aeba316871d1335618627cb9a24b4,0,0,0,0,,original
+A2-003,Probe only,Verified round trip,rib-2,73920,4,M6_above_limit (1) | loaded (2) | probe_guard (1),0,0,2,0,86.17612898387698,0,Rejected body_guard,A2-003_refined,abbcf1900ecc9e9b9007ea5fda9c4afdb579ddbc5118417cf88235fe6f077367,83408,17,0,0,,refined body and swept shaft
+A2-006,Loaded hold only,Verified round trip,rib-2,73920,4,loaded (2) | rear_at_native_rim (1) | unresolved (1),0,0,2,0,42.267243366363786,0,,A2-006_refined,257202c5f77485761a491233c2469a9a85bc4b2d158126fa2ce6ae642667bb44,91106,8,0,0,,refined body and swept shaft
+A2-009,Loaded hold only,Verified round trip,rib-2,73920,4,loaded (2) | probe_guard (1) | unresolved (1),0,0,2,0,33.80313962734602,0,,A2-009_refined,f4a00e54cd8f652e9d64f15cb0db0eedccc2f9a117506aa90996eab6225eda1e,97253,0,1,2,A2-009_branches.json,refined body and swept shaft
+A2-012,Loaded hold only,Verified round trip,rib-2,73920,4,M6_above_limit (2) | axis (1) | loaded (1),0,0,1,0,4.843798355766893,0,,A2-012_refined,167542ab2957ecac235944f19df7e3de27ad1881510ecae18199815a7dfa9585,100586,0,1,2,A2-012_branches.json,refined body and swept shaft
+A2-015,Probe only,Verified round trip,rib-2,73920,2,body_guard (1) | loaded (1),0,0,1,0,1.0223814986977455,0,,A2-015_refined,31bd2b4e8aa62783ca1aeae7777610b0400ee11f3eba1a50aea78867f8d03ec3,102248,0,1,2,A2-015_branches.json,refined body and swept shaft
+A2-018,Probe only,Verified round trip,rib-2,73920,2,loaded (1) | probe_guard (1),0,0,1,0,15.623510705139989,0,,A2-018_refined,737de6558844f6004bec44638e81dc88bef47117ecdac82bb0746693c66f8c14,103186,0,1,2,A2-018_branches.json,refined body and swept shaft
+A2-021,Probe only,Verified round trip,rib-2,73920,3,body_at_native_rim (1) | body_guard (2),0,0,0,0,,0,,A2-021_refined,5d3218ab4a3e44214f828371410122f9403fead32db07fdf29e63137e12a8a41,103412,0,1,2,A2-021_branches.json,refined body and swept shaft
+A2-024,Probe only,Verified round trip,rib-2,73920,3,body_at_native_rim (1) | body_guard (1) | probe_guard (1),0,0,0,0,,0,,A2-024_refined,dd5cf1ff217dfdf437ce8a41d9fb24ad3268edf6cd4640d7b831d7b744ce7795,103412,0,1,2,A2-024_branches.json,refined body and swept shaft
+A2-027,Probe only,Verified round trip,rib-2,73920,2,M6_above_limit (1) | body_at_native_rim (1),0,0,0,0,,0,,A2-027_refined,2076744b37bfeac331c68f2319ca331a9caaef521a5dc073c26ef98bda2694e7,103412,0,1,2,A2-027_branches.json,refined body and swept shaft
+A2-030,Probe only,Probe only,,73920,3,body_at_native_rim (1) | probe_guard (2),0,0,0,0,,0,,,,103412,0,3,0,A2-030_branches.json | A2-030_trim.json | A2-030_narrow.json,
+A2-033,Probe only,Probe only,,73920,3,body_at_native_rim (1) | body_guard (1) | insufficient_sweep_reserve (1),0,0,0,0,,0,,,,103412,0,2,0,A2-033_branches.json | A2-033_trim.json,
+A2-036,Probe only,Probe only,,73920,3,body_at_native_rim (1) | body_guard (1) | probe_guard (1),0,0,0,0,,0,,,,103412,0,2,0,A2-036_branches.json | A2-036_trim.json,
+A2-039,Probe only,Probe only,,73920,2,M6_above_limit (2),0,0,0,0,,0,,,,103412,0,1,0,A2-039_branches.json,
+A2-042,Probe only,Probe only,,73920,3,body_at_native_rim (2) | probe_guard (1),0,0,0,0,,0,,,,103412,0,1,0,A2-042_branches.json,
+A2-045,Probe only,Probe only,,73920,3,M6_above_limit (1) | probe_guard (2),0,0,0,0,,0,,,,103412,0,1,0,A2-045_branches.json,
+A2-048,Probe only,Probe only,,73920,3,body_at_native_rim (3),0,0,0,0,,0,,,,103412,0,1,0,A2-048_branches.json,
+A2-051,Probe only,Probe only,,73920,2,M6_above_limit (2),0,0,0,0,,0,,,,103412,0,1,0,A2-051_branches.json,
+A2-054,Probe only,Probe only,,73920,2,M6_above_limit (2),0,0,0,0,,0,,,,103412,0,1,0,A2-054_branches.json,
+A2-057,Probe only,Probe only,,73920,2,M6_above_limit (2),0,0,0,0,,0,,,,103412,0,1,0,A2-057_branches.json,
+A2-060,Probe only,Probe only,,73920,2,M6_above_limit (2),0,0,0,0,,0,,,,103412,0,1,0,A2-060_branches.json,
+A2-063,Probe only,Probe only,,73920,2,M6_above_limit (2),0,0,0,0,,0,,,,103412,0,1,0,A2-063_branches.json,

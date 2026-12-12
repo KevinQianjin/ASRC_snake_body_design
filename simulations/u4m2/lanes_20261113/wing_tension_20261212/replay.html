@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASRC | Continuous underside inspection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#142c37;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1410px;padding:24px clamp(12px,3vw,48px);margin:auto}header,.row{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+header{justify-content:space-between;margin-bottom:19px}small,h3,.eyebrow{color:#416775;font-weight:650}h3,.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.14em}
+h1{font-size:clamp(26px,3vw,40px);letter-spacing:-.055em;margin:2px 0 0;line-height:1.15}h2{font-size:19px;letter-spacing:-.03em;margin:0 0 8px}
+a,button,select,input{font:inherit}button,select{border:1px solid #c3d2d3;background:white;color:#183242;border-radius:7px;font-size:14px;padding:8px 12px;cursor:pointer}button:hover,select:hover{border-color:#00a68c}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #31c8b4}
+#stops{gap:5px;margin:6px 0 14px}#stops button{font-size:12px;padding:5px 8px;font-weight:650}
+#stops .current{border-color:#a05b15;background:#fff3d8;color:#8f4e0c}
+#stops .done{color:white;background:#007461;border-color:#007461}
+#comparison{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:12px 0}
+#comparison .metric{background:#f1f6f6;border-radius:9px;padding:12px 15px;font-size:13px}
+.metric b{font-size:20px;display:block}.comparison-bar{background:#d3e1e3;overflow:hidden;height:9px;border-radius:4px;margin-top:7px}.comparison-bar i{display:block;height:100%;background:#298f82}
+#downloads a{font-size:13px;color:#08695c;padding:7px 10px;font-weight:600;background:#e8f3ef;border-radius:6px;text-decoration:none}
+#downloads a:hover{text-decoration:underline}.caption{max-width:94%}
+#m6.hot{color:#ae4718}#status{padding:9px 13px;background:#fff3da;border-left:3px solid #d89635;color:#754915;font-size:13px;margin-bottom:16px}
+#moment{font-size:13px;color:#446273;margin-bottom:10px}
+#play{background:#087669;color:white;border-color:#087669;min-width:84px}
+.grid{display:grid;grid-template-columns: minmax(0,1fr) minmax(340px,32%);gap:15px}.card{border:1px solid #d1ddde;background:white;border-radius:14px;overflow:hidden}
+#viewer{display:block;width:100%;height:clamp(375px,51vh,660px);cursor:grab;touch-action:none}#viewer:active{cursor:grabbing}.scene{position:relative;background:#0c1f2b;color:#f5faff}
+.tag,.caption{position:absolute;left:14px;pointer-events:none;padding:7px 11px;background:#071923db;border-radius:5px;font-size:13px}.tag{top:14px}.caption{bottom:12px;color:#cce1e7;font-size:12px}
+#phase{color:#8cf2d7;font-weight:650}aside,.panel{padding:18px}aside p,.sub{margin:5px 0 14px;font-size:13px;color:#55717c}
+.controls{padding:15px}#scrub{flex:1;min-width:80px;accent-color:#087669}#clock{font-weight:620;font-size:14px}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d7e3e2;border-radius:8px;overflow:hidden;margin:12px 0 14px;border:1px solid #d7e3e2}
+.stat>div{background:#f6f9f8;padding:8px 12px;font-size:12px;color:#53717b}.stat b{color:#163843;font-size:19px;display:block;font-weight:650}
+.rope{display:grid;grid-template-columns:70px 1fr 53px;align-items:center;font-size:12px;gap:7px;height:24px}
+.track{position:relative;background:#ecf1f3;height:10px;border-radius:3px}.track:after{content:"";position:absolute;top:-3px;height:16px;left:var(--prior);width:1px;background:#394953}
+.track i{display:block;height:100%;background:#039c90;border-radius:3px}.rope b{text-align:right}.hot i{background:#e58123}.hot b{color:#994822}
+.rope:nth-child(4n+5){margin-top:7px;border-top:1px solid #dae3e4;padding-top:5px;height:30px}
+.grow{flex:1}.k{margin-bottom:10px}.summary{background:#e3efeb;padding:10px 14px;border-radius:9px;color:#165c51;font-size:13px}.summary b{font-size:18px}
+#trend{display:block;width:100%;height:88px;cursor:crosshair;margin:6px 0}.chip{font-weight:650;border-radius:8px;display:inline-block;padding:6px 10px;background:#e8f1f1;font-size:13px}
+.panel{margin-top:15px}.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(67px,1fr));gap:4px}
+.map button{font-size:12px;font-weight:600;padding:8px 3px;border-color:transparent;background:#eff3f4;color:#496273}
+.map .verified{background:#007461;color:white}.map .hold{background:#ffe8c9;color:#7f400b}.map .candidate{background:#c8e5f8;color:#234c73}
+#why{padding:12px 0}.key{font-size:12px;display:flex;flex-wrap:wrap;gap:12px;color:#4b6570}.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+footer{font-size:13px;color:#496273;padding:16px 2px}#err{color:#a52319}.hint{margin:0 0 8px;font-size:12px;color:#456270}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding:12px}.tag,.caption{left:7px}.caption{font-size:10px}.row button{padding:7px 8px}.row small{font-size:11px}#viewer{height:410px}}
+</style>
+<main><header><div><div class="eyebrow">ASRC &nbsp; / &nbsp; U4 + M2 &nbsp; / &nbsp; 500 g &nbsp; / &nbsp; Simulation</div><h1>Continuous underside inspection</h1></div><div class="summary" id="total">Loading local evidence…</div></header>
+<div id="status"><b>Exploratory simulation.</b> The 30 N and 27° markers are for comparison. No upper rope or M6 limit applies to the new search. These values do not establish safe operating limits.</div>
+<div id="err" role="alert"></div>
+<div class="grid">
+<div class="card">
+<div class="scene"><canvas id="viewer" aria-label="Rotate the source panels and body with drag, zoom with scroll"></canvas>
+<div class="tag"><b id="which"></b> &nbsp; / &nbsp; <span id="phase"></span></div>
+<div class="caption">↑ Up &nbsp; · &nbsp; Green after exposure &nbsp; · &nbsp; Gold target &nbsp; · &nbsp; Blue body &nbsp; · &nbsp; Purple head trail &nbsp; · &nbsp; Drag to orbit</div></div>
+<div class="controls">
+<div class="row"><strong class="grow">Inspection sequence</strong><small id="counter"></small></div>
+<div class="row" id="stops" aria-label="Seek to an exposure"></div>
+<div class="row"><button id="play">Play</button><input id="scrub" aria-label="Time" type="range" min="0" max="100" step="0.001"><span id="clock"></span><select id="rate" aria-label="Playback speed"><option>0.5</option><option>1</option><option selected>2</option><option>5</option></select>×</div>
+<div class="row" style="margin-top:11px"><select id="targets" aria-label="Inspection run"></select><button id="start">Entry</button><button id="peak">Peak load</button><button id="steep">Peak bend</button><button id="shot">Imaging</button><button id="exit">Return</button></div>
+<div class="row" style="margin-top:10px"><button id="home">Full view</button><button id="near">Follow head</button><button id="under">Below port</button><label><input id="show-trail" type="checkbox" checked> Head trail</label></div>
+</div></div>
+<aside class="card"><h2>Loads along the route</h2><div class="sub" id="description"></div>
+<div class="stat"><div>Insertion tilt from up<b id="angle"></b></div><div>Minimum sweep bound<b id="gap"></b></div><div>Peak in motion or hold<b id="high"></b></div><div>Current M6 bend<b id="m6"></b></div></div>
+<div id="moment"></div><div class="row"><strong class="grow">All twelve ropes</strong><small>Newtons</small></div>
+<div id="bars"></div><div class="hint">The vertical mark indicates the previous 30 N ceiling. Orange highlights values above it.</div>
+<canvas id="trend" aria-label="Maximum rope tension versus time"></canvas>
+<div class="hint">Peak across ropes over time. Shading marks each 10 s exposure. Click the plot to seek.</div></aside></div>
+<section class="card panel"><h2>What changes when the bend limit is removed?</h2>
+<div class="sub">Matched starting points, no upper tension limit. Each bar counts loaded camera poses. A complete simulated visit also requires a verified entry and return.</div>
+<div id="comparison"></div><div id="matched" class="sub"></div>
+<div class="row" id="downloads"></div></section>
+<section class="card panel"><h2>Evidence for all 168 fasteners</h2>
+<div class="sub" id="levels"></div><div class="key"><span><i style="background:#007461"></i>Verified round trip</span><span><i style="background:#c8e5f8"></i>Unverified motion</span><span><i style="background:#ffe8c9"></i>Loaded pose only</span><span><i style="background:#e7edef"></i>Open</span></div>
+<div id="why" aria-live="polite">Select a fastener to inspect its evidence. Playback is available for verified round trips only.</div>
+<div class="map" id="map"></div></section>
+<footer id="scope"></footer></main>
+<script id="payload" type="application/octet-stream">__PAYLOAD__</script>
+<script type="module">
+__LIBRARY__
+try{
+ const d=await new Response(new Response(bytes($("payload").textContent)).body.pipeThrough(new DecompressionStream("gzip"))).json();
+ restoreStages(d);
+ const paths=d.sections[0].paths,lookup=Object.fromEntries(d.targets.map(t=>[t.id,t])),ids=Object.keys(paths),byId=new Map();
+ for(const key of ids)for(const e of paths[key].events)byId.set(e.id,[key,e]);
+ const summary=d.summary;
+ $("total").innerHTML="<b>"+summary.unique_targets+" / 168</b> verified &nbsp; · &nbsp; "+ids.length+" entries<br>"+fixed(summary.combined_s,1)+" s combined &nbsp; · &nbsp; "+fixed(summary.saved_percent,1)+"% less time than separate trips";
+ $("scope").textContent=d.scope;
+ const levels=d.coverage.unique_by_deepest_level;
+ const scope=d.coverage;
+ for(const [label,count] of [["M6 at most 27°",scope.both+scope.lost_in_new_search],["M6 unrestricted",scope.both+scope.gain]]){
+   const card=elem("div");card.className="metric";
+   card.innerHTML=label+"<b>"+count+" / "+scope.paired_trials+"</b><div class='comparison-bar'><i style='width:"+100*count/scope.paired_trials+"%'></i></div>";
+   $("comparison").append(card);
+ }
+ $("matched").textContent=scope.gain+" newly found holds, "+scope.both+" found by both searches, "+scope.lost_in_new_search+" found only in the earlier fit. "+scope.free_loaded_above_27+" unrestricted holds exceed 27°. Counts refer to the paired first-choice attempts. Other starts can yield additional routes.";
+ for(const [file,label] of [["fasteners.csv","All fasteners"],["stops.csv","Capture times"],["continuous_tensions.csv","Motion + tensions"],["bend_comparison.csv","Angle comparison"]]){
+   const a=elem("a",label+" ↓ CSV");a.download=file;a.href=URL.createObjectURL(new Blob([d.files[file]],{type:"text/csv"}));$("downloads").append(a);
+ }
+ $("levels").textContent=Object.entries({verified:"verified",candidate:"motion only",hold:"pose only",open:"open"}).map(([k,name])=>(levels[k]||0)+" "+name).join("   ·   ")+". Each fastener appears once at its highest evidence level.";
+
+ let cur,pass,target,evt,t=0,run=false,last,lock=false,browser,orbit,loadMax;
+ const bars=d.ropes.map(label=>{
+  const r=elem("div");r.className="rope";r.innerHTML="<span>"+label+"</span><div class='track'><i></i></div><b></b>";
+  $("bars").append(r);return r;
+ });
+ for(const key of ids)$("targets").append(option(key+" · "+paths[key].events.length+" stops",key));
+ const mark=d.targets.map(rec=>{
+   const b=elem("button",rec.id);b.className=rec.status;b.title=rec.status+" · "+rec.id;
+   b.onclick=()=>{if(byId.has(rec.id)){const [key,stop]=byId.get(rec.id);choose(key);show(stop);}else{$("why").textContent=rec.note+"  ·  Playback stays on "+cur+".";}};$("map").append(b);return b;
+ });
+ const render=makeRenderer($("viewer"),d);
+ function reset(){lock=false;orbit={az:1.12,el:.12,center:[0,-205,-46],dist:Math.max(1825,1250*$("viewer").clientHeight/$("viewer").clientWidth)}}
+ function choose(key){
+   cur=key;pass=paths[key];target=lookup[pass.events[0].id];evt=pass.result;t=0;run=false;
+   $("targets").value=key;$("scrub").max=pass.duration_s;
+   $("description").textContent="Port "+evt.access.slice(-1)+", one entry and return. "+evt.ids.length+" stops in "+fixed(pass.duration_s,1)+" s vs "+fixed(evt.separate_s,1)+" s separately. "+evt.peak_rope+" peaks at "+fixed(evt.first_peak_s,1)+" s.";
+   $("stops").replaceChildren(...pass.events.map(stop=>{const a=elem("button",stop.id);a.title="Imaging "+fixed(stop.heat_start_s,1)+"–"+fixed(stop.capture_s,1)+" s";a.onclick=()=>show(stop);return a}));
+   $("angle").textContent=fixed(evt.tilt_from_vertical_deg)+"°";$("gap").textContent=fixed(evt.sweep_min_mm,3)+" mm";
+   $("high").textContent=fixed(evt.tension_max_N)+" N";$("which").textContent=key+" · Port "+evt.access.slice(-1);
+   $("why").textContent=target.note; loadMax=Math.max(40,Math.ceil(evt.tension_max_N/5)*5);
+   $("bars").style.setProperty("--prior",30/loadMax*100+"%");
+   reset();draw()
+ }
+ function trend(){
+   const c=$("trend"),p=c.getContext("2d"),w=c.width=Math.round(c.clientWidth*2),h=c.height=c.clientHeight*2;
+   const tx=s=>s/pass.duration_s*w,ty=x=>h-6-(h-14)*x/loadMax;
+   p.fillStyle="#f1f6f6";p.fillRect(0,0,w,h);
+   p.fillStyle="#cee9df";for(const stop of pass.events)p.fillRect(tx(stop.heat_start_s),0,tx(stop.capture_s-stop.heat_start_s),h);
+   p.strokeStyle="#7a8a92";p.setLineDash([6,5]);p.beginPath();p.moveTo(0,ty(30));p.lineTo(w,ty(30));p.stroke();p.setLineDash([]);
+   p.beginPath();p.strokeStyle="#008777";p.lineWidth=3;
+   for(const v of pass.stages){p.lineTo(tx(v.start_s),ty(Math.max(...v.a.tensions_N)));p.lineTo(tx(v.end_s),ty(Math.max(...v.b.tensions_N)))}p.stroke();
+   p.strokeStyle="#e07f2e";p.beginPath();p.moveTo(tx(t),0);p.lineTo(tx(t),h);p.stroke()
+ }
+ function draw(){
+   const focus=upcoming();
+   target=lookup[focus.id];
+   const seen=new Set(pass.events.filter(x=>x.capture_s<=t).map(x=>x.id));
+   $("which").textContent=cur+" · "+target.id;
+   $("counter").textContent=seen.size+" / "+pass.events.length+" captured";
+   Array.from($("stops").children).forEach((b,i)=>{const id=pass.events[i].id;b.className=seen.has(id)?"done":focus.id===id?"current":""});
+   const pose=activeAt(pass,t),e=pass.stages.find(v=>v.end_s>t)??pass.stages.at(-1);
+   const u=clamp((t-e.start_s)/(e.end_s-e.start_s),0,1);
+   $("m6").textContent=fixed(e.a.bend_deg.at(-1)*(1-u)+e.b.bend_deg.at(-1)*u)+"°";
+   const currentBend=e.a.bend_deg.at(-1)*(1-u)+e.b.bend_deg.at(-1)*u;
+   $("m6").classList.toggle("hot",currentBend>27);
+   $("moment").textContent="Peak M6 "+fixed(evt.max_M6_deg)+"° at "+fixed(evt.first_M6_peak_s,1)+" s · "+(evt.above_27_deg?"Exceeds 27° reference":"Within 27° reference");
+   $("phase").textContent=t>=pass.duration_s?"Returned outside":pose.phase;
+   if(lock)orbit.center=pose.head;
+   render.draw(orbit,d.targets,target,pose,[24,32],seen.has(target.id),e.phase==="Heating and imaging",headTrail(pass,t,pose),pass.entry,seen);
+   $("play").textContent=run?"Pause":"Play";$("clock").textContent=fixed(t,1)+" / "+fixed(pass.duration_s,1)+" s";
+   $("scrub").value=t;
+   bars.forEach((r,i)=>{let x=pose.ropes[i];r.querySelector("i").style.width=x/loadMax*100+"%";r.querySelector("b").textContent=fixed(x);r.classList.toggle("hot",x>30)});trend()
+ }
+ function upcoming(){return pass.events.find(x=>x.capture_s>t)??pass.events.at(-1)}
+ function show(stop){lock=true;orbit.dist=340;orbit.az=1.2;orbit.el=.35;seek(stop.capture_s-5);$("why").textContent=lookup[stop.id].note}
+ function seek(x){t=clamp(x,0,pass.duration_s);run=false;draw()}
+ $("start").onclick=()=>{reset();seek(0)};$("shot").onclick=()=>show(upcoming());
+ $("steep").onclick=()=>{reset();lock=true;orbit.dist=480;seek(evt.first_M6_peak_s)};
+ $("peak").onclick=()=>{reset();seek(evt.first_peak_s)};$("exit").onclick=()=>{reset();seek(pass.capture_s+.01)};
+ $("targets").onchange=e=>choose(e.target.value);$("scrub").oninput=e=>seek(+e.target.max-(+e.target.value)<0.0011?pass.duration_s:+e.target.value);
+ $("home").onclick=()=>{reset();draw()};$("near").onclick=()=>{lock=true;orbit.dist=480;draw()};
+ $("under").onclick=()=>{lock=false;orbit={az:1.12,el:-1.29,center:d.ports[pass.entry].center_mm,dist:660};draw()};
+ $("trend").onclick=e=>seek(pass.duration_s*e.offsetX/$("trend").clientWidth);
+ $("show-trail").onchange=draw;
+ function frame(now){if(!run)return;t=Math.min(pass.duration_s,t+Math.min(.16,(now-last)/1000)*Number($("rate").value));last=now;run=t<pass.duration_s;draw();if(run)browser=requestAnimationFrame(frame)}
+ $("play").onclick=()=>{cancelAnimationFrame(browser);if(t>=pass.duration_s)t=0;run=!run;last=performance.now();draw();if(run)browser=requestAnimationFrame(frame)};
+ const v=$("viewer");let drag;
+ v.onpointerdown=e=>{drag=[e.clientX,e.clientY];v.setPointerCapture(e.pointerId)};v.onpointerup=v.onpointercancel=()=>drag=null;
+ v.onpointermove=e=>{if(drag){orbit.az-=(e.clientX-drag[0])*.008;orbit.el=clamp(orbit.el+(e.clientY-drag[1])*.007,-1.52,1.52);drag=[e.clientX,e.clientY];draw()}};
+ v.onwheel=e=>{e.preventDefault();orbit.dist=clamp(orbit.dist*Math.exp(e.deltaY*.001),160,4800);draw()};
+ choose(ids[0]);window.addEventListener("resize",draw);
+}catch(e){$("err").textContent="Could not start the offline replay. "+e;console.error(e)}
+</script></html>

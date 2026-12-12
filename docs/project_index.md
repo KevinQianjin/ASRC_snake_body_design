@@ -6,6 +6,10 @@ Use this page to find the geometry, code and evidence for a component or test. F
 
 ## Wing fastener inspection
 
+**12 December · fixed mount.** [19 visits and 168 individual capture records](../simulations/u4m2/lanes_20261113/wing_stationary_20261212/README.md) · [12-channel forces](../simulations/u4m2/lanes_20261113/wing_stationary_20261212/results/axial/captures.csv) · [Study history](../README.md#inspection-history) · [Replay by ID](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html)
+
+### Earlier three-port study
+
 The 500 g robot is assessed against 168 marked rivets on three native CAD panels. Each simulated thermal acquisition checks the camera and heating paths on the same rivet. The per-opening register separates complete robot returns, loaded inspection poses and unresolved approaches.
 
 [Three-opening engineering report](../simulations/u4m2/lanes_20261113/wing_three_port_20261202/README.md) · [All fastener–opening results](../simulations/u4m2/lanes_20261113/wing_three_port_20261202/results/target_port_status.csv) · [Interactive 3D inspection](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/wing-fastener-inspection.html) · [Earlier large-turn study](../simulations/u4m2/lanes_20261113/wing_large_turn_20261202/README.md)

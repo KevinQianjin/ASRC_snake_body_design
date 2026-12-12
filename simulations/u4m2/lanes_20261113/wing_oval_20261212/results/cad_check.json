@@ -1,0 +1,66 @@
+{
+  "intersection_volumes_mm3": [
+    [
+      "Area 1",
+      "lower_trim_0",
+      0.0
+    ],
+    [
+      "Area 1",
+      "lower_trim_1",
+      0.0
+    ],
+    [
+      "Area 2",
+      "upper_frame",
+      0.0
+    ]
+  ],
+  "source_step": [
+    {
+      "area": 1,
+      "bounds_max_delta_to_mesh_mm": 1.0090315072375233e-07,
+      "solid_valid": true,
+      "volume_mm3": 2379288.8293741643
+    },
+    {
+      "area": 2,
+      "bounds_max_delta_to_mesh_mm": 5.684341886080802e-14,
+      "solid_valid": true,
+      "volume_mm3": 1765520.294101349
+    },
+    {
+      "area": 3,
+      "bounds_max_delta_to_mesh_mm": 0.0025158433089345067,
+      "solid_valid": true,
+      "volume_mm3": 229410.5531403088
+    }
+  ],
+  "named_components": [
+    "Area 1",
+    "Area 2",
+    "Area 3",
+    "left",
+    "right",
+    "near_backing",
+    "far",
+    "lower_trim_0",
+    "lower_trim_1",
+    "upper_frame"
+  ],
+  "exported_solids": 10,
+  "export_valid": true,
+  "union_valid": true,
+  "union_solids": 1,
+  "uncapped_shells": 1,
+  "absolute_volume_discrepancy_mm3": 0.5756110828369856,
+  "cad_fuzzy_tolerance_mm": 1e-05,
+  "temporary_cap_valid": true,
+  "temporarily_capped_shells": 2,
+  "temporarily_capped_shell_volumes_mm3": [
+    75838034.51863506,
+    84163940.74290161
+  ],
+  "cap_in_output_or_simulation": false,
+  "sha256": "6d695f956fb074bea9f44e9d9a1c1b445742c8af29e963f74bf4bea37e09e547"
+}

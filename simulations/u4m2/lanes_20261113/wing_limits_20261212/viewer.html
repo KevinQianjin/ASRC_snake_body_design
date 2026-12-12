@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASRC | Constrained inspection replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#102936;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1490px;margin:auto;padding:24px clamp(13px,3vw,50px)}header,.row,.rail,.toolbar,.tag{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.rail{justify-content:space-between}header{padding-bottom:16px;border-bottom:1px solid #cfdddb}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,39px);letter-spacing:-.05em;line-height:1.2}h2{font-size:19px;letter-spacing:-.035em}
+h3,.over,.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:750;color:#177468}
+.eyebrow{margin-bottom:6px}.tag{padding:8px 11px;border-radius:7px;background:#e1edea;color:#1d6056;font-weight:650;font-size:13px}
+.mark{height:9px;width:9px;border-radius:50%;background:#028976}
+p,small,footer{color:#48626b;font-size:13px}footer{padding:20px 0}section,aside{background:white;border:1px solid #d4dfdf;border-radius:16px;min-width:0}
+section.panel{padding:18px;margin-top:16px}.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}.metrics div{padding-left:14px;border-left:2px solid #b4ceca;min-width:0}
+.metrics b{display:block;font-size:clamp(20px,2.1vw,28px);letter-spacing:-.045em}.alert{padding:10px 14px;background:#fff2da;color:#804019;font-size:13px;border-radius:9px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(320px,1fr);gap:15px}
+button,select,a{border-radius:7px;border:1px solid #c5d2d2;padding:8px 12px;background:white;color:#173946;text-decoration:none;font:600 13px/1.4 system-ui;max-width:100%;cursor:pointer}
+button:hover,a:hover,select:hover{border-color:#198c7c}button:focus-visible,a:focus-visible{outline:3px solid #82d7c8}
+button.primary{background:#006b5f;color:white;border-color:#006b5f;min-width:85px}
+input{accent-color:#007568}.grow{flex:1;min-width:85px}.toolbar{padding:13px 14px;gap:7px}.stage{position:relative;background:#091722;overflow:hidden}
+#viewer{width:100%;height:clamp(395px,49vh,650px);display:block;touch-action:none;cursor:grab}#viewer:active{cursor:grabbing}
+.flag{position:absolute;left:14px;top:13px;color:#e4f4f3;background:rgba(7,22,32,.88);padding:9px 12px;font-size:12px;border-radius:7px;pointer-events:none}.flag b{font-size:15px;color:#f1fbff}.flag span{color:#9ac0c4}
+.right{left:auto;right:12px}.big{color:#66e4b2;font-size:22px;font-weight:650}.caption{position:absolute;bottom:10px;left:15px;color:#d2e0e5;background:#091722d9;padding:7px 9px;font-size:11px;pointer-events:none;border-radius:6px}.caption i{display:inline-block;vertical-align:1px;border-radius:50%;width:7px;height:7px;margin:0 2px 0 6px}
+.row label{font-size:12px;font-weight:600;color:#465e6b}#opacity{width:85px}#scrub{width:100%;margin:4px 0}#overall{height:4px;background:#cddede}#overall i{display:block;height:100%;background:#079b78}
+#clock{font-size:13px}#seekbox{padding:12px 16px 4px}#stops{gap:4px;padding:10px 0 8px}#stops button,.map button{padding:5px 7px;font-size:12px}
+button.done{background:#d9f2e9;border-color:#c9ece0;color:#16654d}button.now{background:#fff0cf;color:#884400;border-color:#df8b2e}button.selected{background:#072939;color:#f3fbfc}
+aside{padding:16px 19px}.details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0;line-height:1.35}.details div b{display:block;font-size:19px;letter-spacing:-.03em}
+.warn{color:#ad4a16}#bars{margin:8px 0}.rope{display:grid;grid-template-columns:61px 1fr 52px;gap:7px;align-items:center;font-size:12px;min-height:20px}.rope b{text-align:right}.rope:nth-child(4n+1){margin-top:7px}
+.track{background:#eaf0f1;border-radius:4px;position:relative;height:8px}.track i{display:block;height:100%;border-radius:4px;background:#0b907f}.track::after{content:"";position:absolute;top:-1px;bottom:-1px;width:1px;background:#7a7060;left:var(--at)}
+#plot{display:block;cursor:crosshair;margin-top:8px;width:100%;height:70px}#readout{font-weight:650;font-size:13px;color:#006858;margin-top:11px}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:4px;margin-top:7px}
+#ledger h3{margin-top:15px}.map button{border:1px solid transparent;background:#edf1f3}.map button.done{background:#d7f2e4}.map button.now{border-color:#c78a31;background:#ffedc9}.map button.legacy{box-shadow:inset 0 -3px #8175c0}
+#case{background:#f3f7f6;border-radius:9px;padding:10px 13px;margin:12px 0;font-size:13px;color:#294555}
+#error{color:#9f3918}.status{font-size:12px;font-weight:650;color:#4a6979}.matrix{margin-top:12px;overflow-x:auto}table{border-collapse:collapse;white-space:nowrap;font-size:13px;width:100%}th,td{padding:8px 11px;border-bottom:1px solid #e6ecec;text-align:right}th{color:#526773}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}td button{padding:4px 8px}
+@media(max-width:950px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(3,1fr)}main{padding-top:14px}.metrics small{font-size:12px}.toolbar{padding:10px}.rope{min-height:22px}}
+@media(max-width:570px){.metrics{grid-template-columns:repeat(2,1fr)}.metrics div:last-child{grid-column:1/-1}.flag{font-size:10px;padding:6px;left:7px}.flag b{font-size:12px}.right{right:7px;left:auto}.caption{bottom:6px;left:3px;right:3px;font-size:10px}.big{font-size:15px}.toolbar button{padding:7px 9px}#viewer{height:375px}.toolbar select{width:100%}.row{gap:6px}#seekbox{padding:10px}.grid{gap:12px}}
+#screen{background:#fff;padding:14px 16px;border-radius:12px;border:1px solid #d4dfdf;margin-bottom:12px}
+#screen .slots{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;gap:20px;align-items:center}
+#screen input{display:block;margin:5px 0;width:100%}#screen output{float:right;font-weight:750;color:#007064}
+#screen label{font-size:13px;color:#284353;font-weight:600}
+#qualified{font-size:20px;display:block}#screenText{font-size:12px}#screen p{margin-top:9px}
+#rows .fail{background:#fff1df}.map button.out{box-shadow:inset 0 -3px #cc772d}
+.budget{display:flex;gap:3px;height:10px;overflow:hidden;border-radius:5px;margin:12px 0}
+.budget span{flex:1;border-radius:3px}#compare{display:grid;gap:10px;margin:14px 0}
+#compare button{display:grid;grid-template-columns:170px 1fr 57px;align-items:center;gap:14px;text-align:left}
+#compare button[aria-pressed="true"]{background:#edfaf6;border-color:#379983}
+#compare .budget{margin:0}#compare span{text-align:right}
+@media(max-width:750px){#screen .slots{grid-template-columns:1fr 1fr;gap:14px}#compare button{grid-template-columns:1fr 55px;gap:7px}#compare .budget{grid-column:1/-1;grid-row:2}.details b{font-size:15px}.metrics b{font-size:19px}}
+</style>
+<main>
+<header><div><div class="eyebrow">ASRC &nbsp; / &nbsp; U4 + M2 &nbsp; / &nbsp; 500 g head</div><h1>Constrained inspection replay</h1></div><div class="tag"><i class="mark"></i> Simulation · Moving support required</div></header>
+<div id="error"></div><div class="rail" style="margin-top:15px"><div class="row"><h3>Schedule</h3><select id="mode" aria-label="Schedule"><option value="0">Earlier balanced · 17</option><option value="1">Initial constrained · 19</option><option value="2">Consolidated · 16</option><option value="3" selected>Selected · 14</option></select></div><div id="variants" class="status"></div></div><div class="metrics" id="metrics"></div>
+<div id="screen"><div class="slots">
+<label>Per rope <output id="fo"></output><input type="range" id="fc" min="20" max="40" step="0.1" value="30"></label>
+<label>M5 rotation <output id="mo"></output><input type="range" id="mc" min="75" max="110" step="0.1" value="105"></label>
+<label>M6 rotation <output id="bo"></output><input type="range" id="bc" min="15" max="65" step="0.1" value="27"></label>
+<div><b id="qualified"></b><span id="screenText"></span></div></div>
+<div class="rail"><p>Filter complete passes by saved peaks. Sliders do not rerun the solver. Playback shows the original motion.</p><button id="resetCaps">Reset limits</button></div></div>
+<div class="alert"><b>Simulation only.</b> A target counts after a 1.5 s settle and 10 s heating hold. The nominal clock excludes exterior repositioning. The M5 screen is provisional. The model does not establish hardware safety or defect detection.</div>
+<div class="grid"><section>
+<div class="toolbar"><select id="pass" class="grow" aria-label="Insertion"></select><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="stage"><canvas id="viewer" aria-label="Rotatable registered tank, snake, camera rays and inspection stations"></canvas>
+<div class="flag"><b id="phase"></b><br><span id="which"></span></div>
+<div class="flag right"><div class="big" id="seen"></div>simulated at cursor</div>
+<div class="caption"><i style="background:#ffd064"></i>Oval entry &amp; focus <i style="background:#63d6ed"></i> Arm <i style="background:#49d495"></i> Acquired <i style="background:#bccad2"></i> Pending <i style="background:#c7aff4"></i> Head trail</div>
+</div><div id="overall"><i></i></div>
+<div id="seekbox"><div class="rail"><div class="row"><button id="play" class="primary">Play</button><button id="start">Restart mission</button><select id="speed" aria-label="Replay speed"><option>1×</option><option>4×</option><option selected>12×</option><option>30×</option><option>60×</option></select></div><span id="clock"></span></div>
+<input type="range" id="scrub" min="0" step=".001" value="0" aria-label="Pass time">
+<div class="rail"><div class="row"><button id="home">Bay</button><button id="below">Below oval</button><button id="rib">Two-hole panel</button><button id="follow">Follow head</button></div>
+<div class="row"><label><input type="checkbox" id="show-trail" checked> Trail</label><label><input id="outline" type="checkbox" checked> Circles</label><label>Shell <input type="range" id="opacity" min="0" max="280" value="117"></label></div></div>
+<p style="margin-top:9px">Drag to orbit. Scroll or pinch to zoom. Select a stop to inspect its 10 s imaging window.</p><div class="row" id="stops"></div>
+<p id="routeInfo" style="padding:2px 0 12px"></p></div></section>
+<aside><div class="rail"><h2>Live loads</h2><small id="entry"></small></div>
+<div class="details"><div><small>Peak now</small><b id="peak"></b></div><div><small>M5 / M6 bends</small><b id="bend"></b></div><div><small>Head yaw</small><b id="yaw"></b></div><div><small>Head pitch</small><b id="pitch"></b></div></div>
+<div class="rail"><h3>Rope tension</h3><small>Newtons</small></div><div id="bars"></div>
+<p>The orange line marks the selected tension limit. The plot shows the highest of all 12 tensions. Shading marks exposures.</p><canvas id="plot" aria-label="Peak tension over pass time"></canvas>
+<div class="row"><button id="max">Peak tension</button><button id="m5">Peak M5</button><button id="maxbend">Peak M6</button></div><div id="readout"></div>
+<p id="motion"></p></aside></div>
+<section class="panel"><div class="rail"><h2>Where the time goes</h2><small>Choose a schedule to replay it</small></div>
+<div id="compare"></div><p>Teal covers 32:12 of fixed exposure and settling time. Blue covers entry, steering, transfer and withdrawal. The 14-pass option adds an estimated 4:28 for exterior repositioning under a simultaneous-axis scenario, giving 47:11 overall. External transitions are unverified.</p></section>
+<section class="panel"><div class="rail"><h2>Fastener register</h2><span class="status">Amber edge · outside selected limits</span></div>
+<p>Choose a fastener to open its simulated exposure. The count includes earlier passes and advances only after each exposure finishes.</p>
+<div id="case"></div><div id="ledger"></div></section>
+<section class="panel"><h2>Pass register</h2><p>Each pass starts below the oval, enters once and returns below the floor. Playback cuts between exterior positions. The time estimate excludes changes of setup, acceleration and cooling.</p><div class="matrix"><table><thead><tr><th>Pass</th><th>Panel</th><th>Views</th><th>Duration</th><th>Tilt from up</th><th>Peak load</th><th>Max M5</th><th>Max M6</th><th>Support X / Y / Z span (mm)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><h2>Evidence and assumptions</h2><p id="scope"></p><div id="downloads" class="row" style="margin-top:12px"></div></section>
+<footer>ASRC &nbsp; · &nbsp; 12 December 2026 &nbsp; · &nbsp; Single-bay simulation &nbsp; · &nbsp; Local playback, no external requests</footer></main>
+<script type="application/octet-stream" id="payload">__PAYLOAD__</script>
+<script type="module">
+__ENGINE__
+
+function samplePose(pass,t){
+  const e=pass.stages.find(k=>t<k.end_s)??pass.stages.at(-1);
+  const u=clamp((t-e.start_s)/(e.end_s-e.start_s),0,1);
+  const a=e.a,b=e.b;
+  const rot=(p,r,theta)=>add(add(mul(p,Math.cos(theta)),mul(cross(r,p),Math.sin(theta))),mul(r,dot(r,p)*(1-Math.cos(theta))));
+  const step=(p,q)=>{
+    if(!e.rigid)return move(p,q,u);
+    const [la,lb]=e.rigid;
+    return add(rot(sub(p,la),[0,1,0],(lb[3]-la[3])*u),move(la,lb,u).slice(0,3));
+  };
+  const nodes=a.nodes_mm.map((p,i)=>step(p,b.nodes_mm[i]));
+  const support=step(a.support_mm,b.support_mm);
+  const r=Math.hypot(...e.turn);
+  const basis=[0,1,2].map(k=>rot(ax(a.head_frame,k),norm(e.turn),r*u));
+  const frame=[0,1,2].map(k=>basis.map(v=>v[k]));
+  return {head:nodes.at(-1),nodes,support,frame,ropes:move(a.tensions_N,b.tensions_N,u),bend:move(a.bend_deg,b.bend_deg,u),phase:e.phase,gaps:e.gaps_mm};
+}
+try {
+const raw=bytes($("payload").textContent);
+const d=await new Response(new Response(raw).body.pipeThrough(new DecompressionStream("gzip"))).json();
+const renderer=makeRenderer($("viewer"),d);
+const targetById=Object.fromEntries(d.targets.map(q=>[q.id,q]));
+const panel={A1:"Lower skin",A2:"Upper skin",A3:"Two-hole panel"};
+const clock=s=>{s=Math.round(s);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const btn=(txt,f)=>{let n=elem("button",txt);n.onclick=f;return n};
+let peakm5,groups,now,cursor,time,pass,playing=false,last,seen,prior,offset=0,orbit,follow,style,stops,metric,by,keys,peakt,peakb;
+const dataLinks=[];
+for(const bundle of d.choices)for(const run of Object.values(bundle.runs)){
+  for(const s of run.stages){s.a=run.poses[s.a];s.b=run.poses[s.b]}
+}
+const bars=d.ropes.map(name=>{
+  const x=elem("div");x.className="rope";
+  x.innerHTML="<span>"+name.replace("_"," ")+"</span><div class='track'><i></i></div><b></b>";$("bars").append(x);
+  return [x.querySelector("i"),x.querySelector("b")];
+});
+const registry={};
+for(const [k,label] of Object.entries(panel)){
+  const list=d.targets.filter(e=>e.id.startsWith(k));
+  const title=elem("h3",k+"  /  "+label+" · "+list.length);const section=elem("div");section.className="map";
+  $("ledger").append(title,section);
+  for(const item of list){const b=btn(item.id,()=>focusOn(item.id));section.append(b);registry[item.id]=b}
+}
+let fCap=30, mCap=105, bCap=27, blocked=new Set();
+function screenPasses(){
+ fCap=+$("fc").value;mCap=+$("mc").value;bCap=+$("bc").value;
+ $("fo").textContent=fCap.toFixed(1)+" N";$("mo").textContent=mCap.toFixed(1)+"°";$("bo").textContent=bCap.toFixed(1)+"°";
+ blocked.clear();let count=0;
+ keys.forEach((k,i)=>{
+  const r=groups[k],s=r.result;
+  const bad=s.tension_max_N>fCap||s.max_M6_deg>bCap||r.poses.some(p=>p.bend_deg.at(-2)>mCap);
+  if(bad){blocked.add(k);count+=s.stops}
+  $("rows").children[i].classList.toggle("fail",bad);
+ });
+ $("qualified").textContent=(168-count)+" / 168 views";
+ $("qualified").style.color=count?"#9b4314":"#006a59";
+ $("screenText").textContent=(keys.length-blocked.size)+" / "+keys.length+" passes within limits";
+ $("bars").style.setProperty("--at",100*fCap/Math.max(fCap,Math.ceil(metric.maximums.tension_max_N/5)*5)+"%");
+ $("compare").replaceChildren();
+ d.choices.forEach((bundle,i)=>{
+   const z=bundle.metrics,T=z.duration_s;
+   const b=btn("",()=>{$("mode").value=String(i);setData()});
+   b.setAttribute("aria-pressed",String(i===style));
+   const bar=elem("div");bar.className="budget";bar.style.width=(100*T/d.choices[1].metrics.duration_s)+"%";
+   for(const [t,c] of [[1932,"#008776"],[T-1932,"#4281b4"]]){const v=elem("span");v.style.background=c;v.style.flex=t;bar.append(v)}
+   b.append(elem("strong",$("mode").options[i].text),bar,elem("span",clock(T)));$("compare").append(b);
+ })
+}
+["fc","mc","bc"].forEach(id=>$(id).oninput=()=>{screenPasses();draw()});
+$("resetCaps").onclick=()=>{$("fc").value=30;$("mc").value=105;$("bc").value=27;screenPasses();draw()};
+function setData(){
+  stop();style=Number($("mode").value);
+  const bundle=d.choices[style];groups=bundle.runs;metric=bundle.metrics;keys=Object.keys(groups);
+  const a=metric.maximums;by={};
+  $("metrics").replaceChildren();
+  for(const [v,s] of [["168 / 168","Simulated views"],[metric.entries,"Insertions"],[clock(metric.duration_s),"Nominal time · min:sec"],[fixed(a.tension_max_N,3)+" N","Highest tension"],[fixed(a.max_M6_deg,3)+"°","Largest M6 bend"]]){
+    const item=elem("div");item.append(elem("b",v),elem("small",s));$("metrics").append(item)
+  }
+  $("variants").textContent=metric.captures_by_entry_type.steer+" views on passes with active steering · "+metric.entries_multiple+" multi-view passes · "+metric.peak_stops+" views in the longest sequence";
+  $("rows").replaceChildren();$("pass").replaceChildren();
+  for(const [i,k] of keys.entries()){
+    const run=groups[k],s=run.result;
+    for(const e of run.events)by[e.id]=[i,e];
+    $("pass").append(option(k+" / "+panel[s.panel]+" · "+s.stops+" view"+(s.stops===1?"":"s"),String(i)));
+    const tr=elem("tr"),name=elem("td");name.append(btn(k,()=>{openRun(i,0);$("viewer").scrollIntoView({block:"center"})}));tr.append(name);
+    for(const cell of [panel[s.panel],s.stops,clock(run.duration_s),fixed(s.tilt_from_vertical_deg,1)+"°",fixed(s.tension_max_N,3)+" N",fixed(Math.max(...run.poses.map(p=>p.bend_deg.at(-2))),2)+"°",fixed(s.max_M6_deg,3)+"°",["x","y","z"].map(c=>Math.round(s["support_"+c+"_span_mm"])).join(" / ")])tr.append(elem("td",String(cell)));
+    $("rows").append(tr)
+  }
+  $("scope").textContent="The 30 N rope limit and the 27° M6 limit apply to three constrained schedules. The earlier schedule is included for comparison. The three inspection panels retain their source shapes. Added 5 mm simulation walls close the remaining gaps and back both circular openings. Only the bottom oval is used. The view shows a 63 mm body envelope and a 24 × 32 × 66 mm probe. Each hold checks five camera rays and five heating rays against its own fastener plus a nine-point front clearance grid. The motion combines a 500 g quasi-static winch model with an assumed external support that can translate and yaw. Between checkpoints, nodes follow chords and the probe rotates, or the held shape follows a rigid fixture movement. Playback interpolates between solved checkpoints. The selected schedule includes an extra half-step test in the data export. The clearance value is a conservative lower bound for the model. No continuous physical equilibrium, printed strength, heat response, real fixture clearances, or hardware safety is certified.";
+  $("downloads").replaceChildren();dataLinks.forEach(url=>URL.revokeObjectURL(url));dataLinks.length=0;
+  for(const [file,text] of Object.entries(bundle.files)){
+    const link=elem("a",({"passes.csv":"Passes","captures.csv":"All 168 views","commands.csv":"Motion and 12 ropes","limits.csv":"Limit steps","changeovers.csv":"Exterior estimate","midpoints.csv":"Half-step checks","headroom.csv":"Margins","comparison.csv":"Timing comparison"})[file]+" ↓ CSV");
+    link.download=(["earlier-","initial-","grouped-","selected-"][style])+file;link.href=URL.createObjectURL(new Blob([text],{type:"text/csv"}));dataLinks.push(link.href);$("downloads").append(link)
+  }
+  $("bars").style.setProperty("--at",30/Math.ceil(a.tension_max_N/5)*20+"%");
+  screenPasses();openRun(0,groups[keys[0]].events[8].capture_s-5);
+}
+function defaultView(){
+  follow=false;orbit={az:-1.03,el:.26,center:[0,90,-9],dist:Math.max(960,1210*$("viewer").clientHeight/$("viewer").clientWidth)};
+}
+function openRun(ix,t=0,chain=false){
+  if(!chain)stop();cursor=clamp(ix,0,keys.length-1);pass=groups[keys[cursor]];now=pass.result;time=t;
+  $("pass").value=String(cursor);$("scrub").max=pass.duration_s;
+  offset=keys.slice(0,cursor).reduce((a,k)=>a+groups[k].duration_s,0);
+  prior=new Set(keys.slice(0,cursor).flatMap(k=>groups[k].result.ids));
+  defaultView();
+  $("entry").textContent=now.entry==="steer"?"Steer + support":now.entry==="axial"?"Axial + support":"Moving support";
+  $("stops").replaceChildren();
+  stops=pass.events.map(e=>{const b=btn(e.id,()=>focusOn(e.id,false));$("stops").append(b);return b});
+  $("routeInfo").textContent=now.entry==="steer"?"The snake changes shape during entry and withdrawal. The fixture moves it between views at a fixed loaded shape.":"This pass uses a fixed loaded arm shape and a moving support.";
+  peakt=now.first_peak_s;
+  peakm5=pass.stages.reduce((a,b)=>a.a.bend_deg.at(-2)>b.a.bend_deg.at(-2)?a:b).start_s;
+  peakb=pass.stages.find(q=>Math.abs(q.a.bend_deg.at(-1)-now.max_M6_deg)<1e-7)?.start_s??0;
+  $("prev").disabled=!cursor;$("next").disabled=cursor===keys.length-1;
+  draw();
+}
+function trend(){
+  const cv=$("plot"),p=cv.getContext("2d"),w=cv.width=Math.round(cv.clientWidth*2),h=cv.height=140;
+  const tx=s=>s*w/pass.duration_s,ty=v=>h-5-(h-15)*v/Math.max(32,fCap+2,metric.maximums.tension_max_N);
+  p.fillStyle="#f3f6f6";p.fillRect(0,0,w,h);
+  for(const e of pass.events){p.fillStyle="#d1ebe3";p.fillRect(tx(e.heat_start_s),0,tx(10),h)}
+  p.fillStyle="#cc925b";p.fillRect(0,ty(fCap),w,2);
+  p.beginPath();p.lineWidth=3;p.strokeStyle="#036d68";
+  for(const e of pass.stages){p.lineTo(tx(e.start_s),ty(Math.max(...e.a.tensions_N)));p.lineTo(tx(e.end_s),ty(Math.max(...e.b.tensions_N)))}
+  p.stroke();p.fillStyle="#0f3041";p.fillRect(tx(time),0,3,h);
+}
+function draw(){
+  const pose=samplePose(pass,time);
+  const target=pass.events.find(e=>e.capture_s>time)??pass.events.at(-1);
+  const focus=targetById[target.id];const heating=pose.phase==="Heating and imaging";
+  seen=new Set(prior);pass.events.forEach((e,i)=>{if(time>=e.capture_s)seen.add(e.id);stops[i].className=seen.has(e.id)?"done":target===e?"now":""});
+  $("phase").textContent=pose.phase;
+  $("which").textContent=keys[cursor]+" · "+target.id+" · "+(seen.has(target.id)?"captured":heating?fixed(target.capture_s-time,1)+" s left":"next view");
+  $("seen").textContent=seen.size+" / 168";$("clock").textContent=clock(time)+" / "+clock(pass.duration_s);
+  $("scrub").value=time;$("overall").firstElementChild.style.width=100*(time+offset)/metric.duration_s+"%";
+  const peak=Math.max(...pose.ropes),bend=pose.bend.at(-1),axis=ax(pose.frame,0);
+  $("peak").textContent=fixed(peak)+" N";$("peak").className=peak>fCap?"warn":"";
+  $("bend").textContent=fixed(pose.bend.at(-2),1)+"° / "+fixed(bend,3)+"°";$("bend").className=(bend>bCap||pose.bend.at(-2)>mCap)?"warn":"";
+  $("yaw").textContent=fixed(Math.atan2(axis[2],axis[0])*180/Math.PI,1)+"°";
+  $("pitch").textContent=fixed(Math.asin(clamp(axis[1],-1,1))*180/Math.PI,1)+"°";
+  const lmax=Math.max(fCap,Math.ceil(metric.maximums.tension_max_N/5)*5);
+  bars.forEach(([bar,label],i)=>{const v=pose.ropes[i];bar.style.width=v/lmax*100+"%";bar.style.background=v>fCap?"#c5652b":"#098d80";label.textContent=fixed(v);label.className=v>fCap?"warn":""});
+  $("readout").textContent="Swept clearance ≥ "+fixed(Math.min(...pose.gaps),1)+" mm";
+  $("motion").textContent="Support (mm)  "+pose.support.map(x=>fixed(x,0)).join(" / ")+" · Tilt "+fixed(now.tilt_from_vertical_deg,1)+"° from up";
+  const text=target.id+" · "+keys[cursor]+" · view "+target.stop+" of "+now.stops+" · exposure "+fixed(target.heat_start_s,1)+"–"+fixed(target.capture_s,1)+" s · front gap "+fixed(target.standoff_min_mm)+"–"+fixed(target.standoff_max_mm)+" mm · 5 camera + 5 heating rays matched"+(metric.independent_fixed_base.includes(target.id)?" · also verified on a separate fixed-base route":"");
+  if($("case").textContent!==text)$("case").textContent=text;
+  for(const [id,b] of Object.entries(registry)){const c=(seen.has(id)?"done":id===target.id?"now":"")+(blocked.has(keys[by[id][0]])?" out":"");if(b.className!==c)b.className=c}
+  if(follow)orbit.center=add(pose.head,mul(axis,45));
+  renderer.draw(orbit,d.targets,focus,pose,[24,32],seen.has(target.id),heating,headTrail(pass,time,pose),"oval",seen);
+  trend();
+}
+
+function stop(){playing=false;$("play").textContent="Play"}
+function seek(t){stop();time=clamp(t,0,pass.duration_s);draw()}
+function focusOn(id,scroll=true){
+  const [i,e]=by[id];if(i!==cursor)openRun(i);
+  follow=true;orbit.dist=315;orbit.az=-1.12;orbit.el=.23;
+  seek(e.capture_s-5);
+  if(scroll)$("viewer").scrollIntoView({block:"center"})
+}
+function tick(t){
+  if(!playing)return;
+  time+=Math.min(.18,(t-last)/1000)*parseFloat($("speed").value);last=t;
+  if(time>=pass.duration_s){
+    time=pass.duration_s;draw();
+    if(cursor===keys.length-1){stop();return}
+    openRun(cursor+1,0,true);
+  }else draw();
+  requestAnimationFrame(tick);
+}
+$("play").onclick=()=>{
+  if(playing){stop();return}
+  if(time>=pass.duration_s&&cursor===keys.length-1)openRun(0);
+  playing=true;$("play").textContent="Pause";last=performance.now();requestAnimationFrame(tick)
+};
+$("start").onclick=()=>openRun(0);
+$("mode").onchange=setData;
+$("prev").onclick=()=>openRun(cursor-1);$("next").onclick=()=>openRun(cursor+1);
+$("pass").onchange=()=>openRun(Number($("pass").value));
+$("scrub").oninput=e=>seek(+e.target.value);$("plot").onclick=e=>seek(e.offsetX/e.currentTarget.clientWidth*pass.duration_s);
+$("m5").onclick=()=>seek(peakm5);$("max").onclick=()=>seek(peakt);$("maxbend").onclick=()=>seek(peakb);
+$("home").onclick=()=>{defaultView();draw()};
+$("below").onclick=()=>{follow=false;orbit={az:-1.55,el:-1.31,dist:Math.max(910,960*$("viewer").clientHeight/$("viewer").clientWidth),center:[0,25,-10]};draw()};
+$("rib").onclick=()=>{follow=false;orbit={az:-1.45,el:.09,dist:Math.max(750,850*$("viewer").clientHeight/$("viewer").clientWidth),center:[0,140,-215]};draw()};
+$("follow").onclick=()=>{follow=true;orbit.dist=325;draw()};
+for(const id of ["opacity","show-trail","outline"])$(id).oninput=draw;
+const v=$("viewer"),touch=new Map();
+v.onpointerdown=e=>{v.setPointerCapture(e.pointerId);touch.set(e.pointerId,[e.clientX,e.clientY])};
+v.onpointermove=e=>{
+  if(!touch.has(e.pointerId))return;
+  const prev=touch.get(e.pointerId),next=[e.clientX,e.clientY];
+  if(touch.size>=2){
+    const other=[...touch.keys()].find(k=>k!==e.pointerId);
+    const p=touch.get(other);
+    orbit.dist=clamp(orbit.dist*Math.hypot(...sub(p,prev))/Math.max(1,Math.hypot(...sub(p,next))),120,4000);
+  }else{orbit.az+=(next[0]-prev[0])*.007;orbit.el=clamp(orbit.el+(next[1]-prev[1])*.007,-1.55,1.55)}
+  touch.set(e.pointerId,next);draw()
+};
+v.onpointerup=v.onpointercancel=v.onlostpointercapture=e=>touch.delete(e.pointerId);
+v.addEventListener("wheel",e=>{e.preventDefault();orbit.dist=clamp(orbit.dist*Math.exp(e.deltaY*.001),120,4000);draw()},{passive:false});
+$("mode").value="3";setData();
+addEventListener("resize",draw);
+}catch(error){$("error").textContent="Cannot load this local replay. Open the downloaded HTML in a current browser with WebGL enabled. "+error.message;console.error(error)}
+</script></html>
