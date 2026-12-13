@@ -26,7 +26,7 @@ For the current M6 fit trial, use the 0.25 mm sockets at −12 and +12 mm. The n
 
 **Physical Test Suzhou · 13 December 2026 · Unloaded dry fit.** Pick this route for separate disks, folded PA12 blades and slotted rings. Begin with the [P01 and P02 starter kit](../Physical%20Test%20Suzhou/Downloads/ASRC_B_Start_P01_P02.zip?raw=true). The new feet change the flexible span, mass and load path. No loaded motion, bond strength or fatigue result has been established for this revision.
 
-[All print files](../Physical%20Test%20Suzhou/README.md) · [Plate and serial lookup](../Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv) · [24-page illustrated guide, Traditional Chinese](../Physical%20Test%20Suzhou/ASRC_B_Print_Guide_TC.pdf) · [Bag labels](../Physical%20Test%20Suzhou/ASRC_B_Bag_Labels_TC.pdf) · [Blank fit log](../Physical%20Test%20Suzhou/05_Records/First_fit_EN.csv)
+[All six modules and offline viewer](../Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) · [U1 comparison and sections](../Physical%20Test%20Suzhou/00_U1_Guide_TC.pdf) · [Workbook](../Physical%20Test%20Suzhou/ASRC_B_Print_List_TC.xlsx?raw=true) · [Plate and serial lookup](../Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv) · [19-page illustrated guide, Traditional Chinese](../Physical%20Test%20Suzhou/ASRC_B_Print_Guide_TC.pdf) · [Bag labels](../Physical%20Test%20Suzhou/ASRC_B_Bag_Labels_TC.pdf) · [Blank fit log](../Physical%20Test%20Suzhou/05_Records/First_fit_EN.csv)
 
 ### Choose the plates
 
@@ -36,17 +36,18 @@ Use the numbered 3MF once per plate, or select individual STL copies from the in
 |---|---|---|
 | [P01](../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) | Eight trial pieces | Measure first. Keep these separate from installed parts. |
 | [P02](../Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true) U2 | B01 proximal disk, B02 distal disk, four B04 blades, four B05 rings | Assemble one complete body by hand. |
-| [P03](../Physical%20Test%20Suzhou/01_Plates/P03_U3_10.3mf?raw=true) U3 and [P04](../Physical%20Test%20Suzhou/01_Plates/P04_U1_10.3mf?raw=true) U1 | Same ten parts per plate as U2 | Print after U2 fits. T03 can replace P04 for the single Leaf 02 trial only. |
+| [P03](../Physical%20Test%20Suzhou/01_Plates/P03_U3_10.3mf?raw=true) U3 and [P04](../Physical%20Test%20Suzhou/01_Plates/P04_U1_10.3mf?raw=true) U1 | Same ten parts per plate as U2 | Print P03 for both routes. P04 is only for option A. |
+| [T01](../Physical%20Test%20Suzhou/03_Trials/Plates/T01_U1_M2_Fit_4.3mf?raw=true) then [T08](../Physical%20Test%20Suzhou/03_Trials/Plates/T08_U1_M2_Four_18.3mf?raw=true) U1 B | T01 uses B21, B22 and two B20. T08 uses two B19, four B04, four B05 and eight B20. | Select B instead of P04. Fit the one-leaf coupon before attempting the four-leaf U1. |
 | [P05](../Physical%20Test%20Suzhou/01_Plates/P05_U4_10.3mf?raw=true) U4 | B01 and **B03** with A anchors, four B04 and four B05 | Keep the return slots open on the distal mating face. |
 | [P06](../Physical%20Test%20Suzhou/01_Plates/P06_M5_End_Ring_6.3mf?raw=true) and [P07](../Physical%20Test%20Suzhou/01_Plates/P07_M5_Ribs_8.3mf?raw=true) M5 | B06/B07 disks, four B12 rings, four B11 pin-seat blades and four B10 plain blades | Alternate the two blade types. B07 carries the B anchors. |
 | [P08](../Physical%20Test%20Suzhou/01_Plates/P08_M6_End_Ring_6.3mf?raw=true) and [P09](../Physical%20Test%20Suzhou/01_Plates/P09_M6_Ribs_8.3mf?raw=true) M6 | B08/B09 disks, four B12 rings and eight B10 plain blades | B09 carries the C anchors. Keep M5 disks separate. |
 
-P02–P09 give **12 disks + 32 folded blades + 24 rings = 68 pieces**. The nominal front totals **124** with two P10 adapters, 24 P11 small parts and 30 fixed-guide parts. **Do not print all 124 now.** P11 has loose extrusion and low bed adhesion warnings. H01–H06 are storage groups for six frames and 24 caps awaiting installation checks. No plate has been assigned to them. The T-series coupons and controls are separate.
+The [A queue](../Physical%20Test%20Suzhou/05_Records/Queue_A_EN.csv) uses P02–P09 for 12 disks, 32 folded blades and 24 rings. The [B queue](../Physical%20Test%20Suzhou/05_Records/Queue_B_EN.csv) substitutes T08 for P04 and adds eight retainers. Complete U2 once, then U1, U3, U4, M5 and M6 in that order. The bodies total **68 or 76 pieces**. With P10 and the applicable P01 and T01 test pieces, plan for **78 on ten plates or 90 on eleven**. Hold 24 P11 pieces for printability and 30 H01–H06 guide parts for installation access. Neither total includes those 54 pieces. Skip the old T02 and T03 trials.
 
 ### Print and measure P01
 
 1. In Bambu Studio select the actual A1 mini, nozzle and compatible filament. Use millimetres, 100% scale and independent objects. Keep the plate layout and object names. Each plate uses a nominal 180 × 180 mm bed. A geometry-only 3MF requires slicing with your own profile.
-2. Keep the broad faces of the folded blades on the bed. Place the rings with the closed land down, slots up. The disks have their sockets and any rod sleeves facing up. Preview every layer across the underside of anchor grooves, sharp turns, small bores and thin bridges.
+2. Keep the broad faces of the folded blades on the bed. Place the rings with the closed land down, slots up. The disks have their sockets and any rod sleeves facing up. Lay each B20 tab flat with the hex recess up. Preview every layer across the underside of anchor grooves, sharp turns, small bores and thin bridges.
 3. Bag each part by its object name before moving on. For example, `P07-01_B11_M5_pin_rib` means plate P07, position 01 and [B11_M5_pin_rib.stl](../Physical%20Test%20Suzhou/02_STL/B11_M5_pin_rib.stl). The serial is in the file and on the paper label. If the slicer moves objects, use the object names.
 4. Record material, lot, orientation, instrument resolution and actual dimensions in the [first-fit log](../Physical%20Test%20Suzhou/05_Records/First_fit_EN.csv). The values below are design targets. Do not use a nominal CAD clearance as an acceptance tolerance.
 
@@ -78,19 +79,29 @@ Set the origin at the module midpoint. The proximal outer face is at −48 mm to
 
 Looking from the head toward the base, measure counterclockwise from CAD +X. Mark the axes before closing the disks.
 
-- **U1–U4.** In the original plate layout the left blade tip is proximal. Mark that end before removal. The first ring bearing plane is about 27.53 mm from the proximal tip and 27.93 mm from the distal tip. Place 03–06 at 45°, 135°, 225° and 315°. Keep the four separate NiTi leaf strips out during the initial dry fit.
+- **U1–U4.** In the original plate layout the left blade tip is proximal. Mark that end before removal. The first ring bearing plane is about 27.53 mm from the proximal tip and 27.93 mm from the distal tip. Place 03–06 at 45°, 135°, 225° and 315°. Check the polymer skeleton dry first. On T08 reopen the distal disk and install the four springs before closing it again.
 - **M5.** P07-01 to P07-04 are the horizontal pin-seat blades, shown in purple. Seat them at −22.5°, 67.5°, 157.5° and 247.5°. P07-05 to P07-08 are plain blades at 22.5°, 112.5°, 202.5° and 292.5°. The eight pin seats should line up at Z = ±12 mm. [P07 plate map](../Physical%20Test%20Suzhou/Figures/P07_Map_TC.png)
 - **M6.** P09-01 to P09-08 are plain blades. Start at −22.5° and advance 45° per blade. Fit the C-anchor disk at the distal end.
 
 ### Close the module and decide whether to continue
 
 1. With both end disks off, move a complete blade inward so its four returns seat in the ring slots together. Fit the opposing blade, then fill the remaining positions. If a return lifts, check the ring face, station, blade type and tip orientation. Do not preload the folded sections to hide misalignment.
-2. Fit the proximal disk axially. Support the rings while removing the fixture, then close the distal disk axially. Point the raised sockets inward. Align the lane rays and joint holes. Use the through-pocket disk on the proximal U end and the blind-pocket disk on the distal end.
+2. Fit the proximal disk axially. Support the rings while removing the fixture, then close the distal disk axially. Point the raised sockets inward. Align the lane rays and joint holes. Use the through-pocket disk on the proximal U end and the blind-pocket disk on the distal end for standard U bodies. On U1 option B follow the [two blind disks procedure](#u1-with-stock-m2-hardware) before fitting the distal disk.
 3. Inspect both shoulders at every joint for lift. Each U has eight joints and each M has sixteen. Record the outer-face distance at four azimuths against the 96 mm target, check twist and springback, and hand-check the applicable rope routes. Trial-fit the two separate 96 mm M rods independently. Do not immobilise the rod or add a ferrule.
 4. Stop for a lifted shoulder, cracking, whitening, damaged bridges, trapped fixture, binding or persistent deformation. Correct and repeat on samples. The [straight fit check](../Physical%20Test%20Suzhou/05_Records/fit.json) sampled insertion at 17 offsets and checked installed guide positions. Access to install the guides, cap closure, tool clearance and bending still need verification.
 5. Keep the assembly removable. Before bonding, demonstrate guide access and test the intended PA12, preparation, gap and cure on representative joints under pull-out, peel and cyclic bending. Keep adhesive away from moving sections, pin seats, rope holes, leaf pockets and rod passages. Do not proceed from dry fit directly to powered motion or a 500 g load.
 
-For the separate mechanical Leaf 02 trial, use [T01 and T02 coupons](../Physical%20Test%20Suzhou/03_Trials/Plates/) first. [T03](../Physical%20Test%20Suzhou/03_Trials/Plates/T03_U1_Leaf02_B_10.3mf?raw=true) replaces P04 as a matched set for that trial only. Keep the [original metal parts and installation sequence](#2-install-the-u-module-leaf-springs). The T05 and T07 one-piece controls stay separate from split-body results.
+### U1 with stock M2 hardware
+
+Use the [decision chart](../Physical%20Test%20Suzhou/Figures/U1_Flow_TC.png), [orientation drawing](../Physical%20Test%20Suzhou/Figures/U1_Options_TC.png), [sections](../Physical%20Test%20Suzhou/Figures/U1_Sections_TC.png) and [installation views](../Physical%20Test%20Suzhou/Figures/U1_Assembly_TC.png). This change affects only the four U1 spring ends at each disk. U2–U4 keep their original spring pockets and M5/M6 keep their respective rod interfaces.
+
+1. **Gauge the stock hardware.** Each set uses an M2 × 8 mm 90° countersunk screw and an M2 hex nut, both 0.4 mm pitch. The 8 mm includes the head. Check the modeled head diameter of 3.8 mm, nut flats of 4 mm and nut height of 1.6 mm against actual stock. Reserve two sets for T01 and eight for T08. No spring keys, metal shoes or holes in the leaves are needed.
+2. **Test T01 first.** Hold B21 and B22 on a jig with the two outer faces 96 mm apart and blind openings inward. Fit [Leaf 02](../Physical%20Test%20Suzhou/06_CAD/NiTi/U_leaf_spring_02.step) and two B20 tabs as described below. Check both 2.4 mm clearance bores, the 4.4 mm across-flats recesses and 1.3 mm pocket depth. Check nut capture, thread engagement and removal. Keep a separate spring if retaining this coupon.
+3. **Fit T08.** Fixture the rings and four B04 blades as for U2. Fit the proximal B19, remove the spacing fixture and insert all four [springs](../Physical%20Test%20Suzhou/06_CAD/NiTi/README.md) before closing the second B19. Countersinks face outward. The blind floors are nominally 94 mm apart at a 96 mm span, matching the leaf length with zero reserve. Stop on binding or bowing. Never draw the disks together with screws.
+4. **Seat the tabs with both end faces accessible.** Load one nut into each tab. Keep the hex opening facing the module interior and the tongue pointing toward the rim. Introduce the tab between paired leaves, slide sideways above the selected pad and lower between the rails. Install the screw from the outside. Use T08-11–14 for proximal leaves 01–04 and T08-15–18 for the matching distal ends. Verify positive head recess, no spin, no cracks and repeatable release. Nominal head recess is 0.30 mm and axial shoulder play is 0.20 mm. No torque limit has been qualified. Do not clamp out the play.
+5. **Thread last and unthread first.** With all eight tabs seated, test the 12 straight line passages. [Rigid access checks](../Physical%20Test%20Suzhou/05_Records/M2/screen.json) found no conflicts above 0.0001 mm³ in 2,272 comparisons before threading. With the ropes already installed, 80 of 768 additional comparisons failed. Verify actual tool access and removal on the bench before joining U1 to U2 or the base.
+
+The older [single-leaf study](../Physical%20Test%20Suzhou/Archive/Previous_trials/README.md) has a different pair of seats and different hardware. Its earlier two-piece T01 is outside this build.
 
 
 ## First test parts
@@ -172,9 +183,9 @@ The sequence below describes the original reference hardware. For Revision B, co
 
 ### 2. Install the U-module leaf springs
 
-For the adhesive-free fit trial on U1 Leaf 02, use the recessed proximal coupon and its matching distal coupon. The animation shows how to seat the leaf and install the keys, backstop, nuts and screws. [Watch the assembly animation](../cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md#assembly-animation) · [Coupon files and hardware](../cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md#print-and-buy-for-one-fit-assembly) · [U4 anchor clearances](../cad/lanes_u4m2/u_leaf_mechanical_joint/README.md#geometry-and-u4-clearance)
+For the archived, one-piece U1 Leaf 02 experiment only, use the recessed proximal coupon and its matching distal coupon. The animation shows how to seat the leaf and install the keys, backstop, nuts and screws. [Watch the assembly animation](../cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md#assembly-animation) · [Coupon files and hardware](../cad/lanes_u4m2/u_leaf_mechanical_joint/recessed_backstop/README.md#print-and-buy-for-one-fit-assembly) · [U4 anchor clearances](../cad/lanes_u4m2/u_leaf_mechanical_joint/README.md#geometry-and-u4-clearance)
 
-The bonded assembly below is the existing full-module baseline.
+The bonded assembly below describes the one-piece baseline. For the split U1 four-leaf trial follow [the stock M2 procedure](#u1-with-stock-m2-hardware).
 
 The dark-purple, nearly straight members in the CRAFT U-module illustration are the **leaf springs**. Each illustrated spring is a pair of blades that draw closer together near the middle. In the 96 mm ASRC module one pair runs along +Y and the other along −Y. The four zigzag Octo-Flex ribs are integral to the PA12 body. The dark-purple blades are separate inserts. [Original labelled CRAFT figure](https://github.com/ContinuumRoboticsLab/CRAFT/blob/d90b56b1eef5c3dbd116e9e19423d34a606f3b29/media/craft_overview.png)
 

@@ -16,7 +16,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 **[Watch Reach the Unreachable · 60 s](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
 
-**[Physical Test Suzhou](#physical-test-suzhou)** · [Start with the P01 and P02 kit](Physical%20Test%20Suzhou/Downloads/ASRC_B_Start_P01_P02.zip?raw=true) · [Split-body build instructions](docs/installation_guide.md#revision-b-split-body-build)
+**[Physical Test Suzhou](#physical-test-suzhou)** · [All six modules and offline viewer](Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) · [Start with the P01 and P02 kit](Physical%20Test%20Suzhou/Downloads/ASRC_B_Start_P01_P02.zip?raw=true) · [Split-body build instructions](docs/installation_guide.md#revision-b-split-body-build)
 
 ## Contents
 
@@ -58,7 +58,8 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 6. **[Physical Test Suzhou](#physical-test-suzhou)**
    - [6.1 Plate sequence and downloads](Physical%20Test%20Suzhou/README.md#plate-sequence)
-   - [6.2 Dry fit and measurements](docs/installation_guide.md#revision-b-split-body-build)
+   - [6.2 U1 stock M2 retainers](docs/installation_guide.md#u1-with-stock-m2-hardware)
+   - [6.3 Dry fit and measurements](docs/installation_guide.md#revision-b-split-body-build)
 
 7. **[Project directory and archives](#project-directory-and-archives)**
    - [7.1 Design files and simulations](#design-files-and-simulations)
@@ -283,14 +284,21 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 
 **13 December 2026 · Revision B · Unloaded fit trials.** Each U and M body now separates into two end disks, complete flat flexures and four independent rings. The wider, keyed feet give each end connection **13.2 mm² of nominal bearing area**, up from 3.3 mm² in the first split concept. Joint strength and fatigue life still need measurements.
 
-| U1–U4 · 10 printed pieces per body | M5–M6 · 14 printed pieces per body |
+| U1–U4 · 10 standard pieces, plus 8 retainers on U1 option B | M5–M6 · 14 printed pieces per body |
 |:---:|:---:|
 | <img src="Physical%20Test%20Suzhou/Figures/U2_exploded.png" width="164" alt="U2 split into two blue disks, four green blades and four gold rings"> | <img src="Physical%20Test%20Suzhou/Figures/M5_exploded.png" width="164" alt="M5 with eight blades, including four purple blades with pin seats"> |
 | Four blades and four-slot rings | Eight blades and eight-slot rings. Only M5 uses the purple pin-seat blades. |
 
-**Print [P01](Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) first.** Check its eight samples, then dry-fit [one U2 on P02](Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true). P02–P09 contain all **68 body pieces**. The revised front lists 124 printed pieces including 30 held guide parts. Test copies are separate.
+**Start with [P01](Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) and [P02](Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true).** Gauge the eight samples and dry-fit U2. Keep that U2. Extract the [full kit](Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) and open `00_START_HERE.html` for an offline plate selector with rotatable assemblies, exploded views, position maps and individual replacement files.
 
-The straight CAD checks passed the numerical overlap screen. PrusaSlicer reported no print-stability warnings for P01–P09. Its line-width estimates suggest the rod passage and pin waist could print tight. Measure both before assembly. P11 has adhesion and unsupported-extrusion warnings. **Physical fit and loaded operation remain unverified.** The 500 g mission results above apply to the earlier model.
+| Choose one U1 option | After P02 | Six bodies | Including P10 and samples |
+|---|---|---:|---:|
+| [A · Standard pockets](Physical%20Test%20Suzhou/Downloads/ASRC_Queue_A.zip?raw=true) | Dry-fit P04. Qualify adhesive on samples before bonding. | 68 pieces | 10 plates · 78 pieces |
+| [B · Stock M2 hardware](Physical%20Test%20Suzhou/Downloads/ASRC_Queue_B.zip?raw=true) | T01 four-piece coupon, then T08 instead of P04. Retain all four NiTi leaves with eight printed tabs. | 76 pieces | 11 plates · 90 pieces |
+
+Both routes continue with **P03 U3 → P05 U4 → P06/P07 M5 → P08/P09 M6 → P10 interfaces**. Only the U1 spring retention changes. The [19-page print guide](Physical%20Test%20Suzhou/ASRC_B_Print_Guide_TC.pdf), [U1 comparison and sections](Physical%20Test%20Suzhou/00_U1_Guide_TC.pdf), [workbook](Physical%20Test%20Suzhou/ASRC_B_Print_List_TC.xlsx?raw=true) and [bag labels](Physical%20Test%20Suzhou/ASRC_B_Bag_Labels_TC.pdf) use the same IDs. All four [spring STEP references](Physical%20Test%20Suzhou/06_CAD/NiTi/README.md) have been re-exported and checked against the original assembly.
+
+**Fit T08 tabs before the ropes.** The [access check](Physical%20Test%20Suzhou/05_Records/M2/screen.json) found no above-threshold overlaps in 2,272 hardware comparisons before threading and 80 conflicts in 768 comparisons with the lines present. All 124 indexed positions across 13 plates had first-layer extrusion in a generic screen. Hold P11 and H01–H06, 54 pieces in total, pending print and installation checks. The two queues exclude them. The 500 g mission results above apply to the earlier model. Physical fit, retention strength and fatigue remain open.
 
 [Open the Suzhou folder](Physical%20Test%20Suzhou/README.md) · [Full print package](Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) · [STEP, STL and 3D views](Physical%20Test%20Suzhou/Downloads/ASRC_B_CAD_Models.zip?raw=true) · [Installation guide](docs/installation_guide.md#revision-b-split-body-build) · [Plate index](Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv)
 

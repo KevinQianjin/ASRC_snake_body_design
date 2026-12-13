@@ -1,0 +1,83 @@
+{
+  "source": "e2958920cf932c1bb19d943811151b6300e4ca56",
+  "threshold_mm3": 0.0001,
+  "units": "mm",
+  "leaf_xy_signs": {
+    "01": [
+      1,
+      -1
+    ],
+    "02": [
+      1,
+      1
+    ],
+    "03": [
+      -1,
+      -1
+    ],
+    "04": [
+      -1,
+      1
+    ]
+  },
+  "static": {
+    "count": 703,
+    "worst_overlapping_pair": [
+      "T08-01",
+      "T08-12"
+    ],
+    "max_overlap_mm3": 1.3213433179817242e-06,
+    "above_threshold": 0
+  },
+  "ropes": {
+    "count": 456,
+    "worst_overlapping_pair": [
+      "screwN04",
+      "28mm-90deg"
+    ],
+    "max_overlap_mm3": 0.0,
+    "above_threshold": 0
+  },
+  "leaf_feed": {
+    "count": 42,
+    "worst_overlapping_pair": [
+      "leaf04",
+      "T08-01"
+    ],
+    "max_overlap_mm3": 3.552713678800501e-15,
+    "above_threshold": 0
+  },
+  "disk_approach": {
+    "count": 340,
+    "worst_overlapping_pair": [
+      "T08-029.0",
+      "leaf04"
+    ],
+    "max_overlap_mm3": 0.0,
+    "above_threshold": 0
+  },
+  "hardware_access_before_ropes": {
+    "count": 2272,
+    "worst_overlapping_pair": [
+      "T08-11/2",
+      "T08-01"
+    ],
+    "max_overlap_mm3": 1.1108775871111406e-06,
+    "above_threshold": 0
+  },
+  "blocked_route_after_threading": {
+    "count": 768,
+    "worst_overlapping_pair": [
+      "T08-18/0",
+      "28mm-90deg"
+    ],
+    "max_overlap_mm3": 10.049059702255224,
+    "above_threshold": 80
+  },
+  "additional_checks": "Rigid envelope sweep with the other seven retainers occupied. Preload a nut before sliding a tab. No jig, fingers, torque, bending, fit tolerance or support removal.",
+  "mass_inputs_g_per_cm3": {
+    "PA12": 1.01,
+    "metal_envelopes": 7.85
+  },
+  "added_g_vs_P04": 4.493542455073039
+}

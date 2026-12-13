@@ -182,7 +182,7 @@ def render_model(label, specs):
     return data, placed
 
 
-def make(label, specs):
+def make(label, specs, min_gap_mm=6.0):
     root = OUT / "Plates"
     root.mkdir(exist_ok=True, parents=True)
     data, placed = render_model(label, specs)
@@ -227,7 +227,7 @@ def make(label, specs):
         gap = min(
             gap, float(np.maximum(x[0, :2] - y[1, :2], y[0, :2] - x[1, :2]).max())
         )
-    assert gap >= 6.0, (label, gap)
+    assert gap >= min_gap_mm, (label, gap)
     print(label, n, "min box gap", round(gap, 3), flush=True)
     return {
         "filename": path.name,
