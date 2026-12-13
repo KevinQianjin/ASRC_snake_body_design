@@ -16,6 +16,8 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 **[Watch Reach the Unreachable · 60 s](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
 
+**[Physical Test Suzhou](#physical-test-suzhou)** · [Start with the P01 and P02 kit](Physical%20Test%20Suzhou/Downloads/ASRC_B_Start_P01_P02.zip?raw=true) · [Split-body build instructions](docs/installation_guide.md#revision-b-split-body-build)
+
 ## Contents
 
 1. **[Design overview](#design-overview)**
@@ -54,9 +56,13 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
      - [5.2.3 Inspection and complete arm](#inspection-and-complete-arm)
    - [5.3 Test plan and scorecard](#test-plan-and-scorecard)
 
-6. **[Project directory and archives](#project-directory-and-archives)**
-   - [6.1 Design files and simulations](#design-files-and-simulations)
-   - [6.2 Reports and test records](#reports-and-test-records)
+6. **[Physical Test Suzhou](#physical-test-suzhou)**
+   - [6.1 Plate sequence and downloads](Physical%20Test%20Suzhou/README.md#plate-sequence)
+   - [6.2 Dry fit and measurements](docs/installation_guide.md#revision-b-split-body-build)
+
+7. **[Project directory and archives](#project-directory-and-archives)**
+   - [7.1 Design files and simulations](#design-files-and-simulations)
+   - [7.2 Reports and test records](#reports-and-test-records)
 
 ## Design overview
 
@@ -249,7 +255,7 @@ Guide position also affects steering. In a separate compliant-support model at t
 
 ### Fabrication and assembly readiness
 
-The handover inventories **62 prototype PA12 pieces across 23 part entries**. All 32 audited geometry entries were watertight. Nominal checks passed on seven face joints, twelve straight rope routes and two backbone passages. **None of the six one-piece fixed guide frames has a verified rigid installation path** among the tested translations. Split sectors have geometric paths at the four ±24 mm stations. The two inner M6 stations, sector joining, tool access and tolerance still need verification. These results support coupon manufacture and fit trials. Full-arm assembly and loaded operation remain open. [Print list and assembly guide](docs/installation_guide.md) · [Part-by-part CAD audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/build-verification.json) · [Split-guide trials](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/guide-split-screen.json)
+The one-piece reference has **62 prototype PA12 pieces across 23 part entries**. For the new split bodies, use [Physical Test Suzhou](#physical-test-suzhou) and its separate parts list. All 32 audited geometry entries were watertight. Nominal checks passed on seven face joints, twelve straight rope routes and two backbone passages. **None of the six one-piece fixed guide frames has a verified rigid installation path** among the tested translations. Split sectors have geometric paths at the four ±24 mm stations. The two inner M6 stations, sector joining, tool access and tolerance still need verification. These results support coupon manufacture and fit trials. Full-arm assembly and loaded operation remain open. [Print list and assembly guide](docs/installation_guide.md) · [Part-by-part CAD audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/build-verification.json) · [Split-guide trials](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/guide-split-screen.json)
 
 ### Physical test sequence
 
@@ -273,6 +279,23 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 
 [Back to contents](#contents)
 
+## Physical Test Suzhou
+
+**13 December 2026 · Revision B · Unloaded fit trials.** Each U and M body now separates into two end disks, complete flat flexures and four independent rings. The wider, keyed feet give each end connection **13.2 mm² of nominal bearing area**, up from 3.3 mm² in the first split concept. Joint strength and fatigue life still need measurements.
+
+| U1–U4 · 10 printed pieces per body | M5–M6 · 14 printed pieces per body |
+|:---:|:---:|
+| <img src="Physical%20Test%20Suzhou/Figures/U2_exploded.png" width="164" alt="U2 split into two blue disks, four green blades and four gold rings"> | <img src="Physical%20Test%20Suzhou/Figures/M5_exploded.png" width="164" alt="M5 with eight blades, including four purple blades with pin seats"> |
+| Four blades and four-slot rings | Eight blades and eight-slot rings. Only M5 uses the purple pin-seat blades. |
+
+**Print [P01](Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) first.** Check its eight samples, then dry-fit [one U2 on P02](Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true). P02–P09 contain all **68 body pieces**. The revised front lists 124 printed pieces including 30 held guide parts. Test copies are separate.
+
+The straight CAD checks passed the numerical overlap screen. PrusaSlicer reported no print-stability warnings for P01–P09. Its line-width estimates suggest the rod passage and pin waist could print tight. Measure both before assembly. P11 has adhesion and unsupported-extrusion warnings. **Physical fit and loaded operation remain unverified.** The 500 g mission results above apply to the earlier model.
+
+[Open the Suzhou folder](Physical%20Test%20Suzhou/README.md) · [Full print package](Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) · [STEP, STL and 3D views](Physical%20Test%20Suzhou/Downloads/ASRC_B_CAD_Models.zip?raw=true) · [Installation guide](docs/installation_guide.md#revision-b-split-body-build) · [Plate index](Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv)
+
+[Back to contents](#contents)
+
 <a id="daily-updates"></a>
 <a id="earlier-results"></a>
 <a id="earlier-studies"></a>
@@ -293,6 +316,7 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 | Looking for | Start here |
 | --- | --- |
 | A report or an earlier result | [Daily editions by date](reports/README.md#daily-editions) · [Weekly presentations and replays](reports/README.md#weekly-presentations-and-motion-replays) · [Original dated timeline and source links](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/e68cad93d62559ca4e3002bbd1e5fc598b481b6b/README.md#daily-updates) |
+| Suzhou split-body trial | [Print package and plate maps](Physical%20Test%20Suzhou/README.md) · [Fit procedure](docs/installation_guide.md#revision-b-split-body-build) · [CAD checks](cad/lanes_u4m2/split_B/README.md) |
 | A prototype decision or test | [Physical bench programme](nextstep/README.md#physical-bench-tests) · [Design limitations](docs/limitations.md) |
 
 [Back to contents](#contents)

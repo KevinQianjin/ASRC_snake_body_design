@@ -2,6 +2,21 @@
 
 <a id="build-guide--u4m2-front-with-separate-rope-lanes"></a>
 
+> **13 December 2026 · Physical Test Suzhou.** For separately printed end disks, folded blades and rings, use the [Revision B assembly procedure](../../docs/installation_guide.md#revision-b-split-body-build) and [numbered print plates](../../Physical%20Test%20Suzhou/README.md#plate-sequence). The 27 mm lane layout and eight-part purchase list below belong to the historical build.
+
+### Revision B build path
+
+| Step | Plates | What changes |
+|---|---|---|
+| Verify the joints | [P01](../../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) | Trial both keyed feet, four- and eight-slot rings, two pin seats, the rod passage and three rope lanes. Measure tight holes before printing the bodies. |
+| Dry-fit U2 | [P02](../../Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true) | Assemble four blades into four independent rings, then seat the two disks. Confirm the 96 mm span at four points. |
+| Build the remaining U bodies | P03–P05 | Use B03 for the distal U4 A anchor. The Leaf 02 trial on T03 replaces P04 only. |
+| Dry-fit M5 and M6 | P06–P09 | Alternate plain and pin-seat blades on M5. M6 uses eight plain blades. Use separate Ø1.8 × 96 mm NiTi rods and the 28 mm C lane. |
+
+Follow the [ring positions and opening directions](../../docs/installation_guide.md#locate-the-rings-and-blades) before closing the second disk. Keep the joints removable while guide access and adhesive strength are unresolved. The 68 split-body parts replace the six solid-body prints. Stop at unloaded bench checks.
+
+---
+
 For the **19 November 500 g prototype**, use the [current installation guide](../../docs/installation_guide.md). The historical instructions below describe a 27 mm C lane and a continuous-rod option. The full-cycle configuration uses a 28 mm C lane, separate 96 mm M5 and M6 rods, and station-specific guides.
 
 This guide takes you from the files in this folder to an assembled, tensioned U4+M2 front: six 96 mm modules, a 20 mm base interface and a head adapter. It covers printing, purchased parts, finishing, the NiTi leaf springs and backbone, joining the modules, threading and anchoring the 12 ropes, and the checks before first use.
