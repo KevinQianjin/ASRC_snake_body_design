@@ -1,8 +1,8 @@
 # Inspection in Motion · 19 visits
 
-[Watch the two-minute film](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html) · [Explore the 3D replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html) · [Open the engineering report](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html)
+[Latest film](../reach-the-unreachable/README.md) · [Download the two-minute film](ASRC_Cinematic_Promo_1080p.mp4?raw=true) · [Explore the 3D replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html) · [Open the engineering report](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html)
 
-[![The ASRC 500 g inspection robot and its single-oval mission](ASRC_Poster.jpg)](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)
+[![The ASRC 500 g inspection robot and its single-oval mission](ASRC_Poster.jpg)](ASRC_Cinematic_Promo_1080p.mp4?raw=true)
 
 The robot enters from below through the only available oval opening. The rear fixture stays fixed during a visit. The arm can telescope between imaging positions. The [12 December simulation](../../../../simulations/u4m2/lanes_20261113/wing_stationary_20261212/README.md) contains 168 distinct holds and 18 external transfers in 45 minutes 19.95 seconds. No thermograms were acquired. The film illustrates modeled sightlines, load limits and timing.
 
