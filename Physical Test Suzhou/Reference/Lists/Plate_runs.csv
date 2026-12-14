@@ -1,15 +1,26 @@
-﻿run,module,plate,project,pieces,grams_est,seconds_est,spool,result,notes
-1,M5,C01,C01_Inner_trial.3mf,14,6.2,6893,,,
-2,M5,C04,C04_Outer_trial.3mf,11,6.02,6707,,,
-3,Trial,T01,T01_U_leaf_trial.3mf,4,2.72,3326,,,
-4,U1,T08,T08_U1_U2_U3.3mf,18,27.14,25393,,,
-5,U2,T08,T08_U1_U2_U3.3mf,18,27.14,25393,,,
-6,U3,T08,T08_U1_U2_U3.3mf,18,27.14,25393,,,
-7,U4,T09,T09_U4_anchor_A.3mf,18,28.4,26991,,,
-8,M5,P06,P06_M5_disks_rings.3mf,6,23.07,21093,,,
-9,M5,K02,K02_M_blades_118.3mf,8,10.97,12010,,,
-10,M5,C05,C05_Inner_outer_pair.3mf,4,5.43,6578,,,
-11,M6,P08,P08_M6_disks_rings.3mf,6,23.29,21027,,,
-12,M6,K02,K02_M_blades_118.3mf,8,10.97,12010,,,
-13,M6,C05,C05_Inner_outer_pair.3mf,4,5.43,6578,,,
-14,M6,C05,C05_Inner_outer_pair.3mf,4,5.43,6578,,,
+﻿plate,scope,module,count,grams,hh_mm_ss,project,sha256
+C7-T01,Trial only,Test,9,7.73,02:33:29,Projects/01_Test/C7-T01_Pin_Guide.3mf,1c48df9f356efeec519650afd85faf126be01bb9e0d14416bb344eaa89ed55f7
+C7-T02,Trial only,Test,14,1.78,00:38:57,Projects/01_Test/C7-T02_Sections.3mf,36c95b10c4fc109d88b49afbfc087ecd7f38fd9e460f4cf528184ecd292ee8b7
+PL03,Trial only,Test,4,2.72,00:55:23,Projects/01_Test/PL03_U_Leaf_Fit.3mf,aa1f113b65456c765bbc5b6c85556c619af7e80a3e0f6bd6291ff2aa9fcc3d68
+JT01,Trial only,Test,8,15.24,04:03:10,Projects/01_Test/JT01_U_Joints.3mf,0689d9363a8eb187152774c49e6d8bea8a1ba5d9422e6192e4dc93c391ad73ca
+JT02,Trial only,Test,12,25.37,06:51:28,Projects/01_Test/JT02_M_Joints_C7.3mf,d5c9d1eb8d3aa8b65d30cc02d15f2406a7eef1fe35b4f656a0502b69f67b6b38
+JT03,Trial only,Test,2,34.45,07:48:15,Projects/01_Test/JT03_End_Faces.3mf,b9d5b98cf903e846ac00ed88b52de420c1810b78729996211b60e13c6fce9762
+C7-T03,Trial only,Test,6,3.04,00:59:56,Projects/01_Test/C7-T03_Stack.3mf,5028b4f70c793b6b9d61da57d4b487332871a50e01707f4df8ad58a06f2d3b6e
+PL04,Common,U1,18,27.14,07:03:13,Projects/02_Build/01_U/PL04_U1_Body.3mf,e46476e2db0c4e9bc7604a15af90274fae2b16ca58655731adf70af0290e304a
+PL05,Common,U2,18,27.14,07:03:12,Projects/02_Build/01_U/PL05_U2_Body.3mf,1ef24b3361f1133bcd697df7f4a522748a1f2b3a4d85cd778e9d324684813a53
+PL06,Common,U3,18,27.14,07:03:14,Projects/02_Build/01_U/PL06_U3_Body.3mf,63f9b6a59c83f9eedba6126fa7ca369a476559eff2e2d8d06e723913efccd5a6
+PL07,Common,U4,18,28.4,07:29:51,Projects/02_Build/01_U/PL07_U4_Anchor_A.3mf,63a5834196b82166795fcd5ed11c763aa5e9cac1abc1ff1708be27761b8199f9
+PL16,Reusable,Tools,18,6.26,01:46:32,Projects/02_Build/04_Tools/PL16_SVW_Assembly_Tools.3mf,f03ea6a6beb0212e9ba74510ef4dc967098ecd6822983fdd76c0a929acbb264b
+PL08,Common,M5,6,23.07,05:51:24,Projects/02_Build/02_M_common/PL08_M5_C7_Disks_Rings.3mf,ca0fcb95becdcd2ab48c5698a08e836e173f63595b7c3f3e15f18d98c08156d3
+PL09K2,SELECT K2 1.28 mm,M5,8,11.31,03:27:57,Projects/02_Build/03_Select_one_pair/K2_1.28mm/PL09K2_M5_Bores_1.28mm.3mf,174a2518e07a3bc3670f0463bb3d7c5ef48b2d2974782ef9b75717fbe6855020
+PL09K1,SELECT K1 1.24 mm,M5,8,11.32,03:27:22,Projects/02_Build/03_Select_one_pair/K1_1.24mm/PL09K1_M5_Bores_1.24mm.3mf,557f6d42f255ce6e6ced003523e8c8034b6d183db0bae01d6693a37ebdd97d06
+PL09K3,SELECT K3 1.32 mm,M5,8,11.31,03:27:52,Projects/02_Build/03_Select_one_pair/K3_1.32mm/PL09K3_M5_Bores_1.32mm.3mf,64656b63dc11301fcc667b15416eb8493dda1ddfad749694bc0604126e706086
+PL15,Common,M5,4,5.52,01:52:15,Projects/02_Build/02_M_common/PL15_M5_C7_G2_G1.3mf,bd577ba6f6a0d13c11f46ef3a14296286ae3c1f6c732638753bba3d79342b9e7
+PL10,Common,M5,4,5.52,01:52:14,Projects/02_Build/02_M_common/PL10_M5_C7_G3_G4.3mf,4b25cb54ffeebed35cd42ed31c9f9dd5ce6961ffa410d06400c0f17e2a66fdbb
+PL11,Common,M6,6,23.29,05:50:23,Projects/02_Build/02_M_common/PL11_M6_C7_Disks_Rings.3mf,a9fdc26db7ec70d62e84b95e5c5226381da4570f12698215fa008e78c226dc2c
+PL12K2,SELECT K2 1.28 mm,M6,8,11.31,03:27:57,Projects/02_Build/03_Select_one_pair/K2_1.28mm/PL12K2_M6_Bores_1.28mm.3mf,f4d12ac5885feb4c77e7cb09cb09f352da161db41102f4bd570f0dd21e00b2cc
+PL12K1,SELECT K1 1.24 mm,M6,8,11.32,03:27:22,Projects/02_Build/03_Select_one_pair/K1_1.24mm/PL12K1_M6_Bores_1.24mm.3mf,4aab95da4ac0e31cd9d786bf52dcf7d064b7d0536e2941019eb05006494cb0a7
+PL12K3,SELECT K3 1.32 mm,M6,8,11.31,03:27:52,Projects/02_Build/03_Select_one_pair/K3_1.32mm/PL12K3_M6_Bores_1.32mm.3mf,a5b2899e5e1e50c7b40a0b4933dc68f0b4e7096fd07eda874e88d17520f21a8f
+PL13,Common,M6,4,5.52,01:52:15,Projects/02_Build/02_M_common/PL13_M6_C7_G2_G1.3mf,10ea41b321e5e2807ff91fbfe2fe98fa7a9226bac779dffc42aea95654b782f9
+PL14,Common,M6,4,5.52,01:52:14,Projects/02_Build/02_M_common/PL14_M6_C7_G3_G4.3mf,482cc09e5e154e5980b1218b152a91f3d5dad701710a97d0854dc2821c588315
+PL17,Fit only,Ends,2,81.88,17:59:28,Projects/02_Build/05_Ends_fit_only/PL17_Ends_Fit_Only.3mf,eb67eca9c10974a236ce2cac1a71adf99e34a9376d3bfe91a3f45a50b9c92f2b

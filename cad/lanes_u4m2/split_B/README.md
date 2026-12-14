@@ -1,6 +1,6 @@
 # Revision B split U and M bodies
 
-**Current print files for unloaded trials** · [B on all U bodies and C6 at all eight M stations](../../../Physical%20Test%20Suzhou/README.md) · [Rebuild the current kit](../../../Physical%20Test%20Suzhou/Reference/Source/README.md)
+**Current print files for unloaded trials** · [B on all U bodies and C7 at all eight M stations](../../../Physical%20Test%20Suzhou/README.md) · [Rebuild the current kit](../../../Physical%20Test%20Suzhou/Reference/Source/README.md)
 
 ## Historical geometry and plate references
 

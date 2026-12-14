@@ -1,6 +1,6 @@
 # NiTi spring geometry
 
-These four STEP files describe the shaped metal leaves in one U module in the original assembly frame. Each U module uses one set, giving 16 installed strips. Keep one extra Leaf 02 for a separate T01 coupon. The M rods are separate straight stock, one Ø1.80 × 96 mm rod per M module.
+These four STEP files describe the shaped metal leaves in one U module in the original assembly frame. Each U module uses one set, giving 16 installed strips. Keep one extra Leaf 02 for the separate PL03 coupon. The M rods are separate straight stock, one Ø1.80 × 96 mm rod per M module.
 
 For module coordinates rotate the source about X by +90°, then about Z by −45° at the origin. The STEP files retain their source coordinates.
 

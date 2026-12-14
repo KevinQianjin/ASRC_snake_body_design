@@ -6,10 +6,10 @@
 
 ### Revision B build path
 
-1. Check the two guide types and one retained leaf on C01, C04 and T01. Use the [current stock hardware list](../../Physical%20Test%20Suzhou/README.md#stock-hardware).
-2. Build U1, U2 and U3 from three T08 runs. Fit U4 from T09 with the separate B23 disk. Follow the [tab approach](../../docs/installation_guide.md#u1-with-stock-m2-hardware).
-3. Fit M5 and M6 using [four stations per module](../../docs/installation_guide.md#four-stations-on-each-m-body). Retain only undamaged trial halves. Keep the end disks off until the screws and nuts are accessible and seated.
-4. Verify [ring positions and opening directions](../../docs/installation_guide.md#locate-the-rings-and-blades). Stop at separate, unloaded specimens. Stack seating is unresolved.
+1. Check the two guide types and one retained leaf on C7-T01, C7-T02 and PL03, then run JT01–JT03 and C7-T03. Use the [current stock hardware list](../../Physical%20Test%20Suzhou/README.md#stock-hardware).
+2. Build U1, U2 and U3 from PL04, PL05 and PL06. Fit U4 from PL07 with the separate B23 disk. Follow the [tab approach](../../docs/installation_guide.md#u1-with-stock-m2-hardware).
+3. Fit M5 and M6 using [four stations per module](../../docs/installation_guide.md#four-stations-on-each-m-body). Select the same passing K suffix on PL09 and PL12. Use full C7 pairs from PL15/10 and PL13/14. Keep the end disks off until the screws and nuts are accessible and seated.
+4. Verify [ring positions and opening directions](../../docs/installation_guide.md#locate-the-rings-and-blades). Stop at separate, unloaded specimens. Check all seven joints without final locking.
 
 ---
 

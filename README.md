@@ -16,7 +16,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 **[Watch Reach the Unreachable · 60 s](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
 
-**[Physical Test Suzhou](#physical-test-suzhou)** · [Download the six-module kit](Physical%20Test%20Suzhou/ASRC_B_C6_Print.zip?raw=true) · [Print guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
+**[Physical Test Suzhou](#physical-test-suzhou)** · [Download the C7 print kit](Physical%20Test%20Suzhou/ASRC_B_C7_Print.zip?raw=true) · [Select sizes in Excel](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Print guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
 
 ## Contents
 
@@ -62,8 +62,9 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
    - [6.3 M5 and M6 station assignments](Physical%20Test%20Suzhou/README.md#station-allocation)
    - [6.4 PA12 settings and checks](Physical%20Test%20Suzhou/README.md#bambu-studio)
    - [6.5 Screws, nuts and pins](Physical%20Test%20Suzhou/README.md#stock-hardware)
-   - [6.6 Assembly and measurements](docs/installation_guide.md#revision-b-split-body-build)
-   - [6.7 Superseded Suzhou builds](Physical%20Test%20Suzhou/Archive/README.md)
+   - [6.6 Choose the bore for both M modules](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build)
+   - [6.7 Assembly and measurements](docs/installation_guide.md#revision-b-split-body-build)
+   - [6.8 Superseded Suzhou builds](Physical%20Test%20Suzhou/Archive/README.md)
 
 7. **[Project directory and archives](#project-directory-and-archives)**
    - [7.1 Design files and simulations](#design-files-and-simulations)
@@ -286,19 +287,21 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 
 ## Physical Test Suzhou
 
-**14 December 2026 · One print queue for six unloaded modules**
+**14 December 2026 · U1–U4 option B · M5 and M6 C7 · Unloaded bench trials**
 
-[**Complete kit**](Physical%20Test%20Suzhou/ASRC_B_C6_Print.zip?raw=true) · [Nine-page illustrated guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Run list and 3MF files](Physical%20Test%20Suzhou/README.md#plate-sequence) · [Installation](docs/installation_guide.md#revision-b-split-body-build)
+[**Complete kit**](Physical%20Test%20Suzhou/ASRC_B_C7_Print.zip?raw=true) · [33-page illustrated guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Size selector and build register](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Cut-out labels](Physical%20Test%20Suzhou/Part_labels.pdf) · [Individual projects](Physical%20Test%20Suzhou/README.md#plate-sequence)
 
-Start with **C01, C04 and T01**. Trial one Ø1 × 6 mm pin in both guide types and one formed NiTi leaf in the retained socket. If both trials pass, the full queue takes 14 print runs including the samples. The estimated 209 g of PA12 and 57 h 13 min of printer time cover 116 installed polymer parts plus 25 tools and samples.
+Start with **C7-T01**. Keep the smooth Ø1 × 6 mm pin. Test Q2 first on both guide pairs, then verify the matching four-hole blade. In the workbook leave **Select!B4 on HOLD** until the fit checks pass. Select **one** K size for PL09 and PL12 together. The other four blade projects are alternatives.
 
-| Assembly | Current parts | Check first |
+| Stage | What to print | Decision |
 |---|---|---|
-| U1–U4 | T08 three times, T09 once. All 16 leaves use stock M2 retention. | U4 has a separate B23 A-anchor disk. Fit the head tabs with a 4.10 mm approach offset before threading. |
-| M5 and M6 | Four detachable stations on each body. Inner A/B at ±12 mm, outer D/E at ±24 mm. | Retain the C01 and C04 halves for M5. Verify all four holes per reinforced blade. [Eight-station allocation](Physical%20Test%20Suzhou/README.md#station-allocation) |
-| Bench limits | Ten candidate layouts sliced in Bambu Studio 2.8.2.61. The alternate bore replaces two runs only if needed. | Experimental PA12 settings. No physical fit, loaded bend or fatigue qualification. Separate stack fasteners still have negative nominal clearance at the M pads. |
+| 1 · Trial | Seven separate plates, 55 parts, 90.33 g estimated | Check pins, both seats, roots, tabs, ribs, rings and all seven interfaces. Keep trial parts separate. |
+| 2 · Full plan | Fourteen plates after selection, 116 module parts, 18 reusable tools and two end samples | [K1 Ø1.24, K2 Ø1.28 or K3 Ø1.32 mm](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build). K2 example including all tools and ends uses 289.02 g and 74 h 32 min, before trials. |
+| 3 · Assembly | [U retainers and ring positions](docs/installation_guide.md#revision-b-split-body-build) · [All eight guide stations](Physical%20Test%20Suzhou/README.md#station-allocation) | Check every countersunk head and each of the 32 pin positions. Measure the actual gaps. Keep the stack unlocked. |
 
-[Hardware order](Physical%20Test%20Suzhou/README.md#stock-hardware) · [Evidence and limits](Physical%20Test%20Suzhou/Reference/README.md) · [Archived print queues](Physical%20Test%20Suzhou/Archive/README.md)
+All 25 projects have individually named objects, including the alternatives. Bambu Studio 2.8.2.61 re-sliced all 223 objects with no supports. The reinforced guides and local M-disk relief cleared the sampled nominal geometry checks. Physical fit, torque limits, fatigue, loading and powered operation remain open.
+
+[Hardware and held sizes](Physical%20Test%20Suzhou/README.md#stock-hardware) · [Evidence and limits](Physical%20Test%20Suzhou/Reference/README.md) · [Archived print queues](Physical%20Test%20Suzhou/Archive/README.md)
 
 [Back to contents](#contents)
 

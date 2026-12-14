@@ -1,30 +1,42 @@
-# Rebuild and check the all-module Suzhou trial
+# Reproduce the C7 printed assembly checks
 
-Use an independent full source checkout at [183506aa32fb3117a19a5eb0e6602a9d739db0f6](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/183506aa32fb3117a19a5eb0e6602a9d739db0f6). That revision contains the original split_B helpers, previous C6 tools, exact trial meshes and the PA12 project settings at their original paths. The new layout archives those inputs. Do not point G at the reorganized tree.
+For an integrity check, run **python Reference/Source/verify_kit.py** from the active kit. It uses Python 3.12 and the standard library. It checks the local manifest when present, 3MF identifiers, choices, file references, quantities, joint logs and saved results. It does not re-slice or test a physical assembly.
 
-Copy this Source directory into a clean scratch directory. Use Python 3.12 and a clean virtual environment. Install PrusaSlicer 2.9.2 and Bambu Studio 2.8.2.61 with their resources. Set the executable paths to working command-line launchers. Each build needs empty output, slices and studio directories because the Studio stage caches completed conversions. Run from the scratch copy of Source.
+## Clean rebuild
 
-```bash
-set -eu
-export G=/absolute/path/to/pinned-checkout
-export F="$PWD/rebuilt"
-export PYTHONDONTWRITEBYTECODE=1
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-export C6_SLICER=/absolute/path/to/prusa-slicer
-export BAMBU_STUDIO=/absolute/path/to/bambu-studio
-export PYTHONPATH="$G/Physical Test Suzhou/07_M5_C6/Source:$G/cad/lanes_u4m2/split_B"
-python -m pip install -r versions.txt
-python modm.py
-python wrench.py
-python mk_u.py
-python motion.py
-python plates_new.py
-python tracks.py
-python studio_check.py
-python studio_paths.py
-python register.py
-```
+Use an empty scratch directory. Set RELEASE to the absolute path of this release's Physical Test Suzhou folder. Use separate read-only ASRC checkouts. Set G to [611b5bb](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/611b5bbf99ad6e473d40215ebf3887fc5991fbd6) for the option B, previous C6 projects and machine settings. Set R0 to [183506a](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/183506aa32fb3117a19a5eb0e6602a9d739db0f6) for the original utilities. Set BAMBU_STUDIO to a working Bambu Studio 2.8.2.61 CLI launcher with matching resource profiles.
 
-The intermediate Plates directory contains only geometry. Projects contains the numbered layouts after importing the saved PA12 configuration and re-slicing. Compare counts, transforms, settings, solid volumes and diagnostic values. ZIP timestamps and STEP headers may differ. Never send intermediate machine code to a printer. Lists and placement cover the default queue. Use [the release guide](../../Print_Guide.pdf) for the physical order and trial conditions.
+Use a clean Python 3.12 environment. The following commands assume a POSIX shell and preserve the original release. The reference copy supplies the unchanged meshes and hand-authored hardware, size and inspection tables. Run the numbered projects in a clean directory. Old records cause the slicer driver to skip completed jobs.
 
-The scripts build the engineering geometry, evidence and lists. The PDF, packaging and editorial material are separate. The [T01](../Checks/T01_screen.json), [NiTi](../Checks/step_check.json) and [disk seating](../Checks/face_clearance.json) records are carried over unchanged from the pinned checkout. The negative controls in U_checks intentionally retain collisions. Inspect hits and above_threshold in the other cases before accepting any new run.
+    set -eu
+    export B="$G/Physical Test Suzhou" F="$PWD/dev" PRE="$PWD/inputs"
+    export P="$PWD/local-kit" Z="$PWD/output"
+    export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+    export PYTHONPATH="$R0/Physical Test Suzhou/07_M5_C6/Source:$R0/cad/lanes_u4m2/split_B:$B/Reference/Source"
+    mkdir -p "$P" dev/Checks dev/Plates studio
+    cp -R "$RELEASE/Reference" "$P/"
+    cp "$RELEASE"/Reference/Source/*.py .
+    unzip "$RELEASE/Reference/Source/C7_geometry.zip"
+    python -m pip install -r "$B/Reference/Source/versions.txt" triangle==20250106 xlsxwriter==3.2.9 openpyxl==3.1.5
+    python c7.py leaves guides
+    python roots.py
+    python ends.py
+    python validate_step.py
+    python sections.py
+    cp STL/C7_*.stl Trial/*.stl "$P/Reference/STL/"
+    python projects.py
+    python roster.py
+    python bench.py
+    python fit_check.py
+    python check_u.py
+    python check_slice.py
+    python inspect_toolpaths.py
+    cp cad.json "$P/Reference/Checks/U_pair_cad.json"
+    cp slice.json "$P/Reference/Checks/U_pair_slice.json"
+    cp measures/*.json "$P/Reference/Checks/Toolpaths/"
+    python workbook.py
+    python verify_kit.py "$P"
+
+The [geometry source](C7_geometry.zip) also contains an independent study and its README. For the earlier comparison of seat shapes, 0° and 22° layouts, motion samples, and 2D material assumptions, follow that README in a different clean directory. Its study plates are separate engineering controls. Use projects.py and the released IDs here for the build. The frozen U scene in inputs provides transformed reference hardware and metal leaves.
+
+Compare dimensions, project objects, transforms and toolpath measurements. STEP, project and workbook timestamps can change across exports. The PDFs, purchasing policies and empty measurement templates are supplied as workshop documents. No printer instructions or physical measurements are generated by these checks. Never stream scratch G-code to a machine.

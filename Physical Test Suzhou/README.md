@@ -1,68 +1,124 @@
 # Physical Test Suzhou
 
-**14 December 2026 · U1–U4 option B and all eight M5/M6 C6 stations**
+**14 December 2026 · U1–U4 option B · Eight removable C7 stations on M5 and M6 · Unloaded physical trials**
 
-[**Download the complete print kit**](ASRC_B_C6_Print.zip?raw=true) · [**Open the nine-page print guide**](Print_Guide.pdf) · [Assembly sequence](../docs/installation_guide.md#revision-b-split-body-build) · [Hardware](#stock-hardware)
+[**Download the complete C7 kit**](ASRC_B_C7_Print.zip?raw=true) · [**Illustrated print guide**](Print_Guide.pdf) · [**Select sizes and record checks in Excel**](Build_register.xlsx?raw=true) · [Cut-out labels](Part_labels.pdf) · [Hardware](#stock-hardware) · [Evidence](Reference/README.md)
 
-Print **C01, C04 and T01** first. Stop for a physical fit check. These three projects use an estimated 14.94 g and 4 h 42 min. Keep the sound C01 and C04 halves for M5. Each project contains one complete layout. Use the run numbers below to distinguish repeated copies.
+Start with **C7-T01** and a measured Ø1 × 6 mm smooth pin. **Keep Select!B4 on HOLD** until the pin, real guides and full four-hole witness all pass. Enter one choice to select the M5 and M6 blade projects together. The sheet controls the list only. Open the selected files yourself in Studio.
 
-This queue builds **six independent, unloaded test modules**. It uses 14 runs of nine layouts, 116 installed polymer parts and 25 trial or tool pieces. Bambu Studio estimates 209.35 g and 57 h 12 min 50 s for K02, before retries, drying or handling. No stack adapters, glue, power or 500 g loading in this trial.
+| Stage | Read | Plates and objects |
+|---|---|---|
+| 01 · [Trial parts](#trial-parts) | Guide pp. 2–10 | 7 plates, 55 separate test pieces |
+| 02 · [Full queue](#full-queue) | Guide pp. 11–29 | 10 common plates + 2 selected + 1 tool + 1 end fit = 14 plates, 136 pieces |
+| 03 · [Assembly](#assembly-and-release-limits) | Guide pp. 30–33 | 116 module prints, 18 reusable tools and 2 end checks. Verify each of the seven interfaces. |
+
+**Do not print all 25 projects.** Four are alternative blade plates. A complete first run with trials uses 21 projects and 191 pieces. The 14-plate estimates below include all tools and both end checks. Add 90.33 g and 23:50:38 for all trials. K2 would total 379.35 g and 98:22:47 with trials, before drying, retries, hardware and work time.
 
 ## Plate sequence
 
-| Run | Project | Pieces per run | Destination |
-|---|---|---:|---|
-| 01 | [C01_Inner_trial.3mf](Projects/01_Test/C01_Inner_trial.3mf?raw=true) | 14 | A/B, three gauges, W and eight S. Save A/B for M5 −12. |
-| 02 | [C04_Outer_trial.3mf](Projects/01_Test/C04_Outer_trial.3mf?raw=true) | 11 | D/E, V and eight S. Save D/E for M5 −24. |
-| 03 | [T01_U_leaf_trial.3mf](Projects/01_Test/T01_U_leaf_trial.3mf?raw=true) | 4 | Trial one formed Leaf 02 with two stock M2 retainers. |
-| 04, 05, 06 | [T08_U1_U2_U3.3mf](Projects/02_Build/T08_U1_U2_U3.3mf?raw=true) | 18 | U1 first. After a successful fit, repeat once for U2 and once for U3. |
-| 07 | [T09_U4_anchor_A.3mf](Projects/02_Build/T09_U4_anchor_A.3mf?raw=true) | 18 | U4 keeps B19 at the base and uses B23 at the head for the A returns. |
-| 08 | [P06_M5_disks_rings.3mf](Projects/02_Build/P06_M5_disks_rings.3mf?raw=true) | 6 | M5 disks B06 / B07 and four B12 rings. |
-| 09 | [K02_M_blades_118.3mf](Projects/02_Build/K02_M_blades_118.3mf?raw=true) | 8 | Four K2 blades plus four plain B10s for M5. |
-| 10 | [C05_Inner_outer_pair.3mf](Projects/02_Build/C05_Inner_outer_pair.3mf?raw=true) | 4 | Two remaining M5 stations. Complete M5 before M6. |
-| 11 | [P08_M6_disks_rings.3mf](Projects/02_Build/P08_M6_disks_rings.3mf?raw=true) | 6 | M6 disks B08 / B09 and four B12 rings. |
-| 12 | [K02_M_blades_118.3mf](Projects/02_Build/K02_M_blades_118.3mf?raw=true) | 8 | Four K2 blades plus four plain B10s for M6. |
-| 13, 14 | [C05_Inner_outer_pair.3mf](Projects/02_Build/C05_Inner_outer_pair.3mf?raw=true) | 4 | Two copies for the four M6 stations. |
+Read a tag as **plate ID – object on that plate**. For example PL09K2-03 is the third object of the K2 plate for M5. Its full name in Studio begins with that ID. Numbers are printed on the bag labels and the bed maps. The loaded geometry has no extra embossed marks. Identify the fronts and bases before lifting any items. Keep test pieces in separate bags.
 
-**One bore size per build.** First fit a measured smooth Ø1 × 6 mm pin through Q2 (C01-04, nominal Ø1.18 mm). Verify both A/B and D/E with ten gentle reversals each. If Q2 binds and Q3 (C01-05, Ø1.24 mm) passes both, substitute [K03_M_blades_124.3mf](Projects/03_Only_if_Q3/K03_M_blades_124.3mf?raw=true) for runs 09 and 12. Each K03 includes its four B10s. If Q2 is loose, enlargement will make the problem worse. Q1 is a tight control. Stop on splitting, whitening, delamination, binding, play or pin escape. Recheck all 32 installed bores.
+[All 223 IDs and matching filenames](Reference/Lists/Part_index.csv) · [25 projects with hashes](Reference/Lists/Plate_runs.csv) · [All 116 installed locations by option](Reference/Lists/Installed_116.csv) · [Size and hardware decisions](Reference/Lists/Size_decisions.csv)
 
-[14-run checklist](Reference/Lists/Plate_runs.csv) · [141 object IDs, filenames and locations](Reference/Lists/Part_index.csv) · [32-pin inspection sheet](Reference/Lists/Pin_fit.csv) · [Individual spare STLs](Reference/STL/)
+### Trial parts
+
+| ID | Use | Objects | g | h:mm:ss | Open project |
+|---|---|---:|---:|---:|---|
+| C7-T01 | Test · Trial only | 9 | 7.73 | 02:33:29 | [C7-T01_Pin_Guide.3mf](Projects/01_Test/C7-T01_Pin_Guide.3mf?raw=true) |
+| C7-T02 | Test · Trial only | 14 | 1.78 | 00:38:57 | [C7-T02_Sections.3mf](Projects/01_Test/C7-T02_Sections.3mf?raw=true) |
+| PL03 | Test · Trial only | 4 | 2.72 | 00:55:23 | [PL03_U_Leaf_Fit.3mf](Projects/01_Test/PL03_U_Leaf_Fit.3mf?raw=true) |
+| JT01 | Test · Trial only | 8 | 15.24 | 04:03:10 | [JT01_U_Joints.3mf](Projects/01_Test/JT01_U_Joints.3mf?raw=true) |
+| JT02 | Test · Trial only | 12 | 25.37 | 06:51:28 | [JT02_M_Joints_C7.3mf](Projects/01_Test/JT02_M_Joints_C7.3mf?raw=true) |
+| JT03 | Test · Trial only | 2 | 34.45 | 07:48:15 | [JT03_End_Faces.3mf](Projects/01_Test/JT03_End_Faces.3mf?raw=true) |
+| C7-T03 | Test · Trial only | 6 | 3.04 | 00:59:56 | [C7-T03_Stack.3mf](Projects/01_Test/C7-T03_Stack.3mf?raw=true) |
+
+1. Measure the pin diameter, length and end chamfers. Start with **Q2, C7-T01-02**. Seat the centred pin in **04/05** (inner A/B) and **06/07** (outer D/E). Close by hand and use two neighbouring H02/H03 sets. Inspect all four positions in each pair. Keep the large outer tool windows clear.
+2. Check the bare pin on C7-T02. The SEL-GA round Ø1.32 controls are 01/02 and 05/06. The SEL-GB retained-floor seats are 03/04 and 07/08. **Only SEL-GB** is in the full guides. The closed seat is 1.32 wide × 1.24 high, 0.62 deep per half, with 0.98 floor. If only round controls work, stop for a guide change. Compare the root controls 09–11 with reinforced 12–14 and C7-T01-08. Reject disconnected tracks and split necks.
+3. Use PL03 for the retained NiTi leaf 02. Test all mating sections, rib ends, ring slots and external faces on JT01–JT03. Inspect the stack seats on C7-T03. Turn 01, 03 and 05 about X to bring original bed faces together. Pair 01/02, 03/04 and 05/06. Screw heads sit on 01, 03 and 06.
+4. Use the register's Bench sheet for [100 trial checks](Reference/Lists/Trial_checks.csv). Verify all four holes of the matching full witness. Run 20 removals and 100 gentle unloaded swings at one inner and one outer pivot each. Record the actual IDs, pin, measured fit and any damage. Stop on play, drag, pin escape, peeling tracks, cracks or whitening. Repeat the relevant tests after changing material or process. Recheck missing coupon features on actual mating parts.
+
+### Full queue
+
+Print PL04 first. Check U1 before PL05 through PL07. Prepare PL16 before assembling the M bodies. Proceed in this order even where plate numbers differ from assembly order.
+
+| Body | In order | Contents |
+|---|---|---|
+| U1 → U4 | PL04 → PL05 → PL06 → PL07 | One 18-piece plate per U. PL07-02 is the dedicated B23 anchor disk. |
+| Tools | PL16 | 16 S paddles and two nut holders. Skip if a complete C7 tool set is already available. |
+| M5 | PL08 → **PL09K1 / K2 / K3** → PL15 → PL10 | Select one PL09 plate below. Finish M5 before M6. |
+| M6 | PL11 → **PL12K1 / K2 / K3** → PL13 → PL14 | Select one PL12 with the same K suffix as M5. |
+| Ends | PL17 | Fit N01 and N06 without final locking. These two pieces are outside the 116. |
+
+#### Select one size for the full build
+
+Start with K2. If Q2 is loose test K1. If Q2 binds test K3. If a shared fit cannot be verified, leave both plates on HOLD. All sizes are **nominal CAD diameters in mm** for the same Ø1 pin. On each chosen plate, **01–04 are the four pinned blades and 05–08 are the four plain B10 ribs**. Use each plate once, including those B10 ribs. The three K options have separate IDs for all eight objects. Do not use a trial blade for the build.
+
+| Option | Gauge | Full witness | M5 project | M6 project | Full 14-plate estimate |
+|---|---|---|---|---|---|
+| **SEL-K1** · Ø1.24 | C7-T01-01 | JT02-12 | [PL09K1_M5_Bores_1.24mm.3mf](Projects/02_Build/03_Select_one_pair/K1_1.24mm/PL09K1_M5_Bores_1.24mm.3mf?raw=true) | [PL12K1_M6_Bores_1.24mm.3mf](Projects/02_Build/03_Select_one_pair/K1_1.24mm/PL12K1_M6_Bores_1.24mm.3mf?raw=true) | 289.04 g / 74:30:59 |
+| **SEL-K2** · Ø1.28 | C7-T01-02 | JT02-05 or C7-T01-09 | [PL09K2_M5_Bores_1.28mm.3mf](Projects/02_Build/03_Select_one_pair/K2_1.28mm/PL09K2_M5_Bores_1.28mm.3mf?raw=true) | [PL12K2_M6_Bores_1.28mm.3mf](Projects/02_Build/03_Select_one_pair/K2_1.28mm/PL12K2_M6_Bores_1.28mm.3mf?raw=true) | 289.02 g / 74:32:09 |
+| **SEL-K3** · Ø1.32 | C7-T01-03 | JT02-06 | [PL09K3_M5_Bores_1.32mm.3mf](Projects/02_Build/03_Select_one_pair/K3_1.32mm/PL09K3_M5_Bores_1.32mm.3mf?raw=true) | [PL12K3_M6_Bores_1.32mm.3mf](Projects/02_Build/03_Select_one_pair/K3_1.32mm/PL12K3_M6_Bores_1.32mm.3mf?raw=true) | 289.02 g / 74:31:59 |
+
+For example, selecting K2 in Select!B4 marks PL09K2 and PL12K2 as USE on Queue and resolves 16 entries on Installed. Filter Queue for COMMON and USE, then review PL16 and PL17 separately. The register keeps both file names and IDs. Preserve the untouched copy and record the actual test data in a working copy.
+
+#### Common plates, tools and fit-only ends
+
+| ID | Use | Objects | g | h:mm:ss | Open project |
+|---|---|---:|---:|---:|---|
+| PL04 | U1 · Common | 18 | 27.14 | 07:03:13 | [PL04_U1_Body.3mf](Projects/02_Build/01_U/PL04_U1_Body.3mf?raw=true) |
+| PL05 | U2 · Common | 18 | 27.14 | 07:03:12 | [PL05_U2_Body.3mf](Projects/02_Build/01_U/PL05_U2_Body.3mf?raw=true) |
+| PL06 | U3 · Common | 18 | 27.14 | 07:03:14 | [PL06_U3_Body.3mf](Projects/02_Build/01_U/PL06_U3_Body.3mf?raw=true) |
+| PL07 | U4 · Common | 18 | 28.4 | 07:29:51 | [PL07_U4_Anchor_A.3mf](Projects/02_Build/01_U/PL07_U4_Anchor_A.3mf?raw=true) |
+| PL16 | Tools · Reusable | 18 | 6.26 | 01:46:32 | [PL16_SVW_Assembly_Tools.3mf](Projects/02_Build/04_Tools/PL16_SVW_Assembly_Tools.3mf?raw=true) |
+| PL08 | M5 · Common | 6 | 23.07 | 05:51:24 | [PL08_M5_C7_Disks_Rings.3mf](Projects/02_Build/02_M_common/PL08_M5_C7_Disks_Rings.3mf?raw=true) |
+| PL15 | M5 · Common | 4 | 5.52 | 01:52:15 | [PL15_M5_C7_G2_G1.3mf](Projects/02_Build/02_M_common/PL15_M5_C7_G2_G1.3mf?raw=true) |
+| PL10 | M5 · Common | 4 | 5.52 | 01:52:14 | [PL10_M5_C7_G3_G4.3mf](Projects/02_Build/02_M_common/PL10_M5_C7_G3_G4.3mf?raw=true) |
+| PL11 | M6 · Common | 6 | 23.29 | 05:50:23 | [PL11_M6_C7_Disks_Rings.3mf](Projects/02_Build/02_M_common/PL11_M6_C7_Disks_Rings.3mf?raw=true) |
+| PL13 | M6 · Common | 4 | 5.52 | 01:52:15 | [PL13_M6_C7_G2_G1.3mf](Projects/02_Build/02_M_common/PL13_M6_C7_G2_G1.3mf?raw=true) |
+| PL14 | M6 · Common | 4 | 5.52 | 01:52:14 | [PL14_M6_C7_G3_G4.3mf](Projects/02_Build/02_M_common/PL14_M6_C7_G3_G4.3mf?raw=true) |
+| PL17 | Ends · Fit only | 2 | 81.88 | 17:59:28 | [PL17_Ends_Fit_Only.3mf](Projects/02_Build/05_Ends_fit_only/PL17_Ends_Fit_Only.3mf?raw=true) |
 
 ## Station allocation
 
-Z is local to each M module in mm, positive toward the head. One A/B pair occupies an inner station. One D/E pair occupies an outer station. A and D go on the base side of the seam. The eight large D/E windows give access to the inner screws. Place the outer screws in the smaller fastener bores.
+Positive Z points toward the head. A/D are on the base side and B/E on the head side. Rotate B/E about X for assembly. The 22° bed rotation of D/E improves the sampled neck paths. It does not change their working angle.
 
-| Module | −24 mm · D/E | −12 mm · A/B | +12 mm · A/B | +24 mm · D/E | Rope rows |
-|---|---|---|---|---|---|
-| M5 | 02/C04-01–02 | 01/C01-01–02 | 10/C05-01–02 | 10/C05-03–04 | B at 24, C at 28 |
-| M6 | 13/C05-03–04 | 13/C05-01–02 | 14/C05-01–02 | 14/C05-03–04 | C at 28 only |
-
-Keep each cage removable. Use all 16 temporary S paddles for one M body, remove and count them, then reuse them on the second. Fit the four pins per blade before inserting the blade. The V tool reaches both stations. Install the disks after accessing the fasteners. See [ring coordinates](../docs/installation_guide.md#locate-the-rings-and-blades) and [assembly and removal](../docs/installation_guide.md#four-stations-on-each-m-body).
+| Station | Local Z | Halves | M5 IDs | M6 IDs | Temporary S paddles |
+|---|---:|---|---|---|---|
+| G1 | −24 | D/E | PL15-03/04 | PL13-03/04 | PL16-01 to -04 |
+| G2 | −12 | A/B | PL15-01/02 | PL13-01/02 | PL16-05 to -08 |
+| G3 | +12 | A/B | PL10-01/02 | PL14-01/02 | PL16-09 to -12 |
+| G4 | +24 | D/E | PL10-03/04 | PL14-03/04 | PL16-13 to -16 |
 
 ## Stock hardware
 
-Counts cover six independent modules. Reuse undamaged trial hardware. Buy quantities include spares. All M2 threads have 0.4 mm pitch. Gauge real stock before assembly.
+Stock targets include spares. Enter the quantity already owned in **Stock, column H**. The small trial quantity and the full target are separate totals. The parts list includes [300 numbered hardware positions](Reference/Lists/Hardware_positions.csv), with 242 in independent modules and 58 held at interfaces. [Trial bags](Reference/Lists/Trial_bags.csv) identify loans from stock. [Order sheet](Reference/Lists/Hardware_order.csv) · [All 32 pin positions](Reference/Lists/Pin_fit.csv)
 
-| Component | Per U | Per M | Total | Buy | Verify |
-|---|---:|---:|---:|---:|---|
-| M2 × 8 flat countersunk screw | 8 | 0 | 32 | 40 | 90°, head Ø3.8 mm. Length includes head. |
-| M2 × 6 socket head cap screw | 0 | 32 | 64 | 80 | Head Ø3.8 × 2 mm, 1.5 mm hex. Length below head. |
-| Plain M2 hex nut | 8 | 32 | 96 | 120 | 4 mm across flats, 1.6 mm thick. |
-| Ø1 × 6 mm headless solid smooth pin | 0 | 16 | 32 | 40 | 304 stainless, check end chamfers and both diameters. |
-
-T01 uses two countersunk sets. Trial each guide with two cap screw sets and one pin. No custom turned pins, shoes or small screws are required. The [formed 94 mm NiTi leaves](Reference/NiTi/README.md) remain separate metal parts, one set 01–04 per U, 16 total. Add one spare 02 if keeping T01 assembled. Use a separate straight Ø1.80 × 96 mm NiTi rod per M without an end ferrule. Gauge 12 straight Ø2 mm passages in U, eight in M5 and four in M6. No assembly torque or locking method has been qualified.
+| ID | Specification | Net | Target | Decision |
+|---|---|---:|---:|---|
+| H01 | M2 × 8 flat countersunk, 90°, Ø3.80 nominal, length includes head | 32 | 40 | SEL-H38. Gauge real heads. SEL-H40 Ø4.00 on hold, SEL-H42 Ø4.20 rejected for this seat. |
+| H02 | M2 × 6 socket cap, Ø3.8 × 2, 1.5 hex, length under head | 64 | 80 | Eight per station. |
+| H03 | Plain M2 hex nut, 4 across flats × 1.6 | 96 | 120 | M2 pitch 0.4 throughout. Includes allowance for 14 potential stack nuts. |
+| H04 | Solid 304 stainless, Ø1 × 6 smooth headless pin | 32 | 40 | Four per pinned blade. Never substitute Ø2 alignment pins. |
+| NT01–04 | [Formed NiTi springs 01–04](Reference/NiTi/README.md), length 94 | 16 | 17 | Four sets plus one extra 02 for PL03. Preserve the inward curve and both ends. |
+| NT05 | Straight NiTi rod Ø1.80 × 96 | 2 | 2 | One per M. No end fittings. |
+| H05 · SEL-J10 | M2 × 10 socket cap with H02 head geometry | Held | 2 trial | Within a possible 14, pending engagement and seating. |
+| D01 · SEL-D2 | Alignment dowel Ø2 × 8 | Held | Gauge | 14 positions. Never press into a Ø1.90 pilot. |
+| D02 · SEL-I3 | M3 × 4 insert | Held | Measure | Eight positions. Test the boss and process separately. |
+| D03 · SEL-F3 | M3 external screw, length open | Held | Measure | Eight positions. Measure board, stack and thread engagement first. |
 
 ## Bambu Studio
 
-Open the 3MF **as a project** in Bambu Studio 2.8.2.61. Keep its orientation, positions and 100% scale. Slice locally, inspect the first layer, perimeters, pin holes, overhead bridges and troughs. Label every bag with run and ID before lifting parts. The [two preset backups](Reference/Presets/) are already embedded in the projects. No machine code is included.
+Open each 3MF **as a project**, keep the 180 × 180 layout and top view with Y = 0 at the front. Do not auto-arrange. Check the first layer and each bore in preview. Do not send the file to a machine until actual device and filament compatibility are confirmed.
 
-**Bambu Lab does not recommend PA on the A1 mini.** The trial settings assume white unfilled eSUN PA12, 1.75 mm, stock 0.4 mm stainless nozzle, 280 °C nozzle and 80 °C textured PEI. The first layer is 0.20 mm, then 0.10 mm. Three Arachne walls, 0.40 mm nominal width, 100% rectilinear infill, 15% overlap, 3 mm³/s volume limit, 15 / 25 / 35 mm/s first / outer / inner speeds, 0–15% cooling and no support or brim. Flow ratio 1.00 is uncalibrated. Follow drying and ventilation guidance and respect compatibility warnings. Use compatible equipment if a chamber or hotter bed is required.
+The experimental [profiles](Reference/Presets/) use Studio 2.8.2.61, A1 mini 0.4 nozzle, plain eSUN PA12, textured PEI, 280 °C nozzle and 80 °C bed. PA is outside the A1 mini recommended range of materials. Use compatible equipment and respect the printer warnings. Follow the material drying instructions and check flow from dry storage. A machine change requires a fresh fit trial.
 
-## Evidence and limits
+The process uses 0.20 mm on the first layer then 0.10 mm, Arachne, three 0.40 mm nominal walls, 100% infill, 15% overlap, 3 mm³/s maximum, 0–15% normal fan, no brim and no support. The inherited process name contains C6. The S/W/V tools, option B bodies and plain ribs also retain their original geometry. Use the actual C7 layouts.
 
-- **U4 needs a different motion.** Keep the A channels on B23. Approach 4.10 mm inward from the pad. The ordinary approach had eight conflicts. With the larger offset, none exceeded 0.0001 mm³ in 1,852 comparisons. Installing these tabs after the lines produced 24 conflicts. [U checks](Reference/Checks/U_checks.json)
-- **M5 and M6 straight dry fit.** Each size had 6,105 M5 and 5,671 M6 static pair checks without a detected overlap above 0.0001 mm³. The common K2 insertion and tooling sequence is sampled. [Assembly data](Reference/Checks/sequence.json)
-- **Printability.** All 10 layouts, including the conditional size, sliced without supports and had first-layer paths for every object. Bambu road-width estimates reached Ø1.049 mm for K02 and Ø1.103 mm for K03. The 1 mm pin still needs a real fit test. [Slice record](Reference/Checks/studio.json) · [Estimated holes](Reference/Checks/studio_bores.json)
-- **Stop at individual modules.** The proposed stack head and nut still overlap M-disk pads by 0.01646 and 0.11646 mm in the [centred section](Reference/Checks/face_clearance.json). Separate stack hardware and adapters remain on hold. No bending, strength, fatigue, loaded inspection or 500 g qualification is claimed for this revision.
+## Assembly and release limits
 
-[Current engineering files and limitations](Reference/README.md) · [Rebuild instructions](Reference/Source/README.md) · [Active checksums](SHA256SUMS.txt) · [Archive of superseded designs](Archive/README.md)
+1. Follow the [assembly guide](../docs/installation_guide.md#revision-b-split-body-build) and pages 30–33 of the PDF. Use a removable jig. Check the four ring centres and alternating slot faces. The outside span is 96 mm. Do not draw the disks together with screws.
+2. Fit each U using B20 retainers before threading. Use 1.90 mm approach at B19 and 4.10 mm at B23. Check actual head recess on every tab. Use [the 12 opposing head pairs](Reference/Lists/U_Joint_Checks.csv) for U1/U2, U2/U3 and U3/U4. Stop if heads touch, protrude or prevent flat contact.
+3. Fit M5 and M6 in turn. Centre all four pins on each K blade before insertion. Retrieve all 16 paddles before closing. Use PL16-17 W for inner nuts only and PL16-18 V at both station types. Keep the large outer access windows free. Add end disks last. Check [the line gauges](Reference/Lists/Line_gauges.csv) at A 21, B 24 and C 28 mm. A ends at U4, B at M5, C at M6.
+4. Complete the [988 connection checks](Reference/Lists/Connection_checks.csv) as applicable. Verify attachment, contact and removal on actual parts. Mark unresolved connections HOLD. Stop at separate unloaded trials and reversible face checks. No final stack torque, glue, powered bending, 500 g payload, fatigue rating or tank entry is qualified.
+
+[Reference CAD, source and physical limits](Reference/README.md) · [Previous releases](Archive/README.md) · [File checksums](SHA256SUMS.txt)
