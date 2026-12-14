@@ -1,84 +1,68 @@
 # Physical Test Suzhou
 
-**14 December 2026 · Latest bench trials**
+**14 December 2026 · U1–U4 option B and all eight M5/M6 C6 stations**
 
-[Download M5 C6 and PA12](Downloads/ASRC_C6_PA12.zip?raw=true) · [Five-page guide](C6_PA12_Guide.pdf) · [Hardware order](05_Records/Face_hardware/README.md) · [Bambu presets only](Downloads/PA12_Presets.zip?raw=true) · [Screenshots and projects](08_PA12/README.md)
+[**Download the complete print kit**](ASRC_B_C6_Print.zip?raw=true) · [**Open the nine-page print guide**](Print_Guide.pdf) · [Assembly sequence](../docs/installation_guide.md#revision-b-split-body-build) · [Hardware](#stock-hardware)
 
-For the [new two-piece M5 guides](07_M5_C6/README.md), keep P06 and four plain B10 blades. Skip the old B11, P07 and P11. Use **C01 → one of C02 or C03** after a hand-fit check. If all four B10s are missing, add C10. C01-07 through C01-14 are [temporary spacers](07_M5_C6/Views/S_paddle.png). Remove all eight before closing. For C6 do not use the old 0.60 mm pin test as an acceptance criterion. The standard pins are Ø1 × 6 mm. [Assembly and checks](../docs/installation_guide.md#m5-c6-inner-guides)
+Print **C01, C04 and T01** first. Stop for a physical fit check. These three projects use an estimated 14.94 g and 4 h 42 min. Keep the sound C01 and C04 halves for M5. Each project contains one complete layout. Use the run numbers below to distinguish repeated copies.
 
-For U1, P04 and T01/T08 remain separate choices. The stack screws have an independent [M-disk seating warning](05_Records/Face_hardware/README.md#defer-the-seven-stack-joints). Do not extrapolate bench results to a loaded robot.
-
-## Revision B baseline
-
-**13 December 2026 · Original U1–U4 and M5–M6 queues.** The downloads, offline selector, counts and P07 instructions below preserve the earlier M5. Apply the C6 substitution above when building the newer guides.
-
-Extract the complete folder. Open [00_START_HERE.html](00_START_HERE.html) in a browser and choose **A** or **B** for U1. Select a plate for its exact file, part numbers and installation notes. The offline viewer rotates and separates the six bodies. It uses simplified display meshes. Use the numbered 3MF or matching STL for printing.
-
-[Quick start](00_READ_FIRST_TC.txt) · [19-page plate guide](ASRC_B_Print_Guide_TC.pdf) · [U1 decision chart and sections](00_U1_Guide_TC.pdf) · [Excel parts list](ASRC_B_Print_List_TC.xlsx) · [Bag labels](ASRC_B_Bag_Labels_TC.pdf) · [First-fit measurements](05_Records/First_fit_EN.csv)
-
-## Downloads
-
-**[Download the six-module baseline, both options and the original offline viewer](Downloads/ASRC_B_All_Print.zip?raw=true)** · [Start with P01 and P02](Downloads/ASRC_B_Start_P01_P02.zip?raw=true) · [CAD and source snapshot](Downloads/ASRC_B_CAD_Models.zip?raw=true)
-
-For a smaller transfer choose [A plates only](Downloads/ASRC_Queue_A.zip?raw=true) or [B plates only](Downloads/ASRC_Queue_B.zip?raw=true). Each of these includes the three workshop PDFs, workbook and applicable queue. Open the full archive for replacement STLs, interactive views and engineering records.
-
-[Installation guide](../docs/installation_guide.md#revision-b-split-body-build) · [Source and verification](../cad/lanes_u4m2/split_B/README.md) · [Earlier studies kept separate](Archive/Previous_trials/README.md)
-
-## Choose one U1 build
-
-| U1 choice | Six bodies | Add P10 | Extra fit samples | Total including samples and P10 |
-|---|---:|---:|---:|---:|
-| [A · Standard spring pockets](05_Records/Queue_A_EN.csv) | 68 | 2 | 8 on P01 | 78 pieces on 10 plates |
-| [B · Printed retainers and stock M2 hardware](05_Records/Queue_B_EN.csv) | 76 | 2 | 8 on P01 and 4 on T01 | 90 pieces on 11 plates |
-
-Start with **P01 → P02**. Retain the first successful U2. For **A**, dry-fit P04 and qualify the adhesive separately. For **B**, fit one spring on T01 and then build all four on T08. **T08 replaces P04.** Keep the two B19 disks together. T01 uses the four-piece file with M2 in its name. The old two-piece T01, T02 and single-leaf T03 are outside both queues. U2, U3, U4, M5 and M6 keep their existing geometry.
-
-Both routes continue with **P03 → P05 → P06 + P07 → P08 + P09 → P10**. The base-to-head order is U1, U2, U3, U4, M5, M6. The fittings on P10 can wait until all six bodies fit.
+This queue builds **six independent, unloaded test modules**. It uses 14 runs of nine layouts, 116 installed polymer parts and 25 trial or tool pieces. Bambu Studio estimates 209.35 g and 57 h 12 min 50 s for K02, before retries, drying or handling. No stack adapters, glue, power or 500 g loading in this trial.
 
 ## Plate sequence
 
-Each 3MF already contains all copies for that plate. Its object IDs match the [124-position index](05_Records/Plate_index_EN.csv), [replacement STL list](05_Records/catalog.csv), bag labels and plate maps. For example, P07-01 is the [B11 pin-seat blade](02_STL/B11_M5_pin_rib.stl) at −22.5° on M5. Use a single STL only for a replacement or a fresh layout.
+| Run | Project | Pieces per run | Destination |
+|---|---|---:|---|
+| 01 | [C01_Inner_trial.3mf](Projects/01_Test/C01_Inner_trial.3mf?raw=true) | 14 | A/B, three gauges, W and eight S. Save A/B for M5 −12. |
+| 02 | [C04_Outer_trial.3mf](Projects/01_Test/C04_Outer_trial.3mf?raw=true) | 11 | D/E, V and eight S. Save D/E for M5 −24. |
+| 03 | [T01_U_leaf_trial.3mf](Projects/01_Test/T01_U_leaf_trial.3mf?raw=true) | 4 | Trial one formed Leaf 02 with two stock M2 retainers. |
+| 04, 05, 06 | [T08_U1_U2_U3.3mf](Projects/02_Build/T08_U1_U2_U3.3mf?raw=true) | 18 | U1 first. After a successful fit, repeat once for U2 and once for U3. |
+| 07 | [T09_U4_anchor_A.3mf](Projects/02_Build/T09_U4_anchor_A.3mf?raw=true) | 18 | U4 keeps B19 at the base and uses B23 at the head for the A returns. |
+| 08 | [P06_M5_disks_rings.3mf](Projects/02_Build/P06_M5_disks_rings.3mf?raw=true) | 6 | M5 disks B06 / B07 and four B12 rings. |
+| 09 | [K02_M_blades_118.3mf](Projects/02_Build/K02_M_blades_118.3mf?raw=true) | 8 | Four K2 blades plus four plain B10s for M5. |
+| 10 | [C05_Inner_outer_pair.3mf](Projects/02_Build/C05_Inner_outer_pair.3mf?raw=true) | 4 | Two remaining M5 stations. Complete M5 before M6. |
+| 11 | [P08_M6_disks_rings.3mf](Projects/02_Build/P08_M6_disks_rings.3mf?raw=true) | 6 | M6 disks B08 / B09 and four B12 rings. |
+| 12 | [K02_M_blades_118.3mf](Projects/02_Build/K02_M_blades_118.3mf?raw=true) | 8 | Four K2 blades plus four plain B10s for M6. |
+| 13, 14 | [C05_Inner_outer_pair.3mf](Projects/02_Build/C05_Inner_outer_pair.3mf?raw=true) | 4 | Two copies for the four M6 stations. |
 
-| Plate · one copy | Printed pieces | Identification and check | Map |
-|---|---:|---|---|
-| [P01 · samples](01_Plates/P01_Fit_U_M_8.3mf?raw=true) | 8 | 01–03 U, 04–06 M, 07 rod, 08 rope. Inspect both pin waists on 05. | [03](Figures/P01_Map_TC.png) |
-| [P02 · U2](01_Plates/P02_U2_10.3mf?raw=true) | 10 | Trial B01 and B02 with four B04 blades and four B05 rings. Check the 96 mm span. | [04](Figures/P02_Map_TC.png) |
-| [P04 · U1 A](01_Plates/P04_U1_10.3mf?raw=true) | 10 | Through pockets at the base, blind at the head. Use only for A. | [06](Figures/P04_Map_TC.png) |
-| [T01 · U1 B sample](03_Trials/Plates/T01_U1_M2_Fit_4.3mf?raw=true) | 4 | B21, B22 and two B20 tabs. Trial Leaf 02 before committing to T08. | [14](Figures/T01_Map_TC.png) |
-| [T08 · U1 B](03_Trials/Plates/T08_U1_M2_Four_18.3mf?raw=true) | 18 | Two B19, four B04, four B05 and eight B20. Fit four leaves before closing. | [15](Figures/T08_Map_TC.png) |
-| [P03 · U3](01_Plates/P03_U3_10.3mf?raw=true) | 10 | Separate copy of U2. Mark the left blade tips as proximal before lifting them. | [05](Figures/P03_Map_TC.png) |
-| [P05 · U4](01_Plates/P05_U4_10.3mf?raw=true) | 10 | B03 at the head end carries the A anchors. Check all returns. | [07](Figures/P05_Map_TC.png) |
-| [P06 · M5](01_Plates/P06_M5_End_Ring_6.3mf?raw=true) | 6 | B06, B07 with B anchors and four B12 rings. | [08](Figures/P06_Map_TC.png) |
-| [P07 · M5](01_Plates/P07_M5_Ribs_8.3mf?raw=true) | 8 | Alternate B11 positions 01–04 with plain B10 positions 05–08. | [09](Figures/P07_Map_TC.png) |
-| [P08 · M6](01_Plates/P08_M6_End_Ring_6.3mf?raw=true) | 6 | B08, B09 with C anchors and four B12 rings. | [10](Figures/P08_Map_TC.png) |
-| [P09 · M6](01_Plates/P09_M6_Ribs_8.3mf?raw=true) | 8 | Eight plain B10 blades. Place them 45° apart. | [11](Figures/P09_Map_TC.png) |
-| [P10 · interfaces](01_Plates/P10_Base_Head_2.3mf?raw=true) | 2 | Base and head interfaces. Check mating faces after dry assembly. | [12](Figures/P10_Map_TC.png) |
+**One bore size per build.** First fit a measured smooth Ø1 × 6 mm pin through Q2 (C01-04, nominal Ø1.18 mm). Verify both A/B and D/E with ten gentle reversals each. If Q2 binds and Q3 (C01-05, Ø1.24 mm) passes both, substitute [K03_M_blades_124.3mf](Projects/03_Only_if_Q3/K03_M_blades_124.3mf?raw=true) for runs 09 and 12. Each K03 includes its four B10s. If Q2 is loose, enlargement will make the problem worse. Q1 is a tight control. Stop on splitting, whitening, delamination, binding, play or pin escape. Recheck all 32 installed bores.
 
-**Hold 54 pieces.** [P11](Figures/P11_Map_TC.png) has 24 M5 parts with adhesion and loose-extrusion warnings. [H01–H06](04_HOLD/) contain six guide frames and 24 caps with unresolved installation paths. Each cap file includes four caps. Neither queue includes these pieces. The nominal front including those holds but excluding samples totals 124 for A and 132 for B. The 124 indexed plate positions count both U1 alternatives, samples and P11 together, excluding the unplated H groups.
+[14-run checklist](Reference/Lists/Plate_runs.csv) · [141 object IDs, filenames and locations](Reference/Lists/Part_index.csv) · [32-pin inspection sheet](Reference/Lists/Pin_fit.csv) · [Individual spare STLs](Reference/STL/)
 
-## Before printing
+## Station allocation
 
-1. In Bambu Studio select the actual A1 mini, installed nozzle, plate and compatible filament. Select millimetres, 100% scale and independent objects. Retain positions and names on the nominal 180 × 180 mm bed. No printer profile or G-code is supplied.
-2. Keep blades flat, ring slots and disk sockets up, and B20 hex pockets up. Inspect first-layer contact, openings, anchor grooves, countersinks and bridges layer by layer. Re-slice after any change. Use PLA or PETG for fit rehearsal and qualify the intended PA12 process separately.
-3. On P01, check both shoulders and ring slots by hand. Gauge the Ø1.85 mm rod passage against Ø1.80 stock and both Ø0.64 mm waists against Ø0.60 pins. Inspect all three Ø2.5 mm throats with Ø2 mm line. Stop on binding, bowing, sharp edges, whitening or cracks.
-4. With both disks off, fixture the four rings in order. Slots face base, head, base, head. Fit opposing blades radially, fit the proximal disk and remove the spacing fixture before final closure. Follow pages 16–17 for angles and exact ring locations. Measure the outside span at four azimuths against 96 mm and check every shoulder for lift.
+Z is local to each M module in mm, positive toward the head. One A/B pair occupies an inner station. One D/E pair occupies an outer station. A and D go on the base side of the seam. The eight large D/E windows give access to the inner screws. Place the outer screws in the smaller fastener bores.
 
-## U1 stock hardware and installation
+| Module | −24 mm · D/E | −12 mm · A/B | +12 mm · A/B | +24 mm · D/E | Rope rows |
+|---|---|---|---|---|---|
+| M5 | 02/C04-01–02 | 01/C01-01–02 | 10/C05-01–02 | 10/C05-03–04 | B at 24, C at 28 |
+| M6 | 13/C05-03–04 | 13/C05-01–02 | 14/C05-01–02 | 14/C05-03–04 | C at 28 only |
 
-[Decision chart](Figures/U1_Flow_TC.png) · [A and B compared](Figures/U1_Options_TC.png) · [Tab sections](Figures/U1_Sections_TC.png) · [Assembly sequence](Figures/U1_Assembly_TC.png)
+Keep each cage removable. Use all 16 temporary S paddles for one M body, remove and count them, then reuse them on the second. Fit the four pins per blade before inserting the blade. The V tool reaches both stations. Install the disks after accessing the fasteners. See [ring coordinates](../docs/installation_guide.md#locate-the-rings-and-blades) and [assembly and removal](../docs/installation_guide.md#four-stations-on-each-m-body).
 
-- Each U body uses four [94 mm shaped NiTi springs](06_CAD/NiTi/README.md), giving 16 installed leaves. Reserve one more Leaf 02 if keeping T01 assembled. The two M bodies each use a separate Ø1.80 × 96 mm NiTi rod. Keep the original 21, 24 and 28 mm lanes with four Ø2 mm ropes per set. No backbone end ferrule is added.
-- **A** uses the existing spring pockets. Keep them dry until material preparation, bond and pull-out tests qualify the intended process.
-- **B** uses two sets for T01 and eight for T08. Each set consists of one M2 × 8 mm 90° countersunk screw, length including the head, and one M2 hex nut. Both use 0.4 mm pitch. Check the 3.8 mm model head diameter, 4 mm nut flats and 1.6 mm nut height on actual stock. No custom spring keys, shoes or drilled leaves are required. The other joints and M guide hardware remain separate.
-- Check T01 in a 96 mm jig. On T08 put the four leaves into the first B19 before bringing the second B19 onto them. Blind seats face inward. The two floors are nominally 94 mm apart with zero length reserve. Stop on spring bow, lifted ribs or any need to pull the faces together with screws.
-- Put a nut in each hex recess. With the tongue pointing outward, present each tab through the gap between paired leaves, move sideways above its pad and seat it between the rails. Insert the screw from the outside of the disk. Positions 11–14 serve proximal leaves 01–04 and 15–18 the corresponding distal ends. Check positive head recess, thread engagement, release, no nut spin and no damage. The modeled head recess is 0.30 mm and shoulder play 0.20 mm. Both are nominal. Do not tighten away the play. No torque has been qualified.
-- **Install all eight tabs before threading any line.** Trial the 12 lines after assembly, then remove them before removing tabs. Keep both end faces clear of the base and adjacent body during installation.
+## Stock hardware
+
+Counts cover six independent modules. Reuse undamaged trial hardware. Buy quantities include spares. All M2 threads have 0.4 mm pitch. Gauge real stock before assembly.
+
+| Component | Per U | Per M | Total | Buy | Verify |
+|---|---:|---:|---:|---:|---|
+| M2 × 8 flat countersunk screw | 8 | 0 | 32 | 40 | 90°, head Ø3.8 mm. Length includes head. |
+| M2 × 6 socket head cap screw | 0 | 32 | 64 | 80 | Head Ø3.8 × 2 mm, 1.5 mm hex. Length below head. |
+| Plain M2 hex nut | 8 | 32 | 96 | 120 | 4 mm across flats, 1.6 mm thick. |
+| Ø1 × 6 mm headless solid smooth pin | 0 | 16 | 32 | 40 | 304 stainless, check end chamfers and both diameters. |
+
+T01 uses two countersunk sets. Trial each guide with two cap screw sets and one pin. No custom turned pins, shoes or small screws are required. The [formed 94 mm NiTi leaves](Reference/NiTi/README.md) remain separate metal parts, one set 01–04 per U, 16 total. Add one spare 02 if keeping T01 assembled. Use a separate straight Ø1.80 × 96 mm NiTi rod per M without an end ferrule. Gauge 12 straight Ø2 mm passages in U, eight in M5 and four in M6. No assembly torque or locking method has been qualified.
+
+## Bambu Studio
+
+Open the 3MF **as a project** in Bambu Studio 2.8.2.61. Keep its orientation, positions and 100% scale. Slice locally, inspect the first layer, perimeters, pin holes, overhead bridges and troughs. Label every bag with run and ID before lifting parts. The [two preset backups](Reference/Presets/) are already embedded in the projects. No machine code is included.
+
+**Bambu Lab does not recommend PA on the A1 mini.** The trial settings assume white unfilled eSUN PA12, 1.75 mm, stock 0.4 mm stainless nozzle, 280 °C nozzle and 80 °C textured PEI. The first layer is 0.20 mm, then 0.10 mm. Three Arachne walls, 0.40 mm nominal width, 100% rectilinear infill, 15% overlap, 3 mm³/s volume limit, 15 / 25 / 35 mm/s first / outer / inner speeds, 0–15% cooling and no support or brim. Flow ratio 1.00 is uncalibrated. Follow drying and ventilation guidance and respect compatibility warnings. Use compatible equipment if a chamber or hotter bed is required.
 
 ## Evidence and limits
 
-- [Base fit](05_Records/fit.json) retains the original U, U4, M5, M6 and historical J screens. [T01](05_Records/M2/T01_screen.json) and [T08](05_Records/M2/screen.json) use a 0.0001 mm³ overlap threshold. On T08, 703 static pairs, 456 line pairs, 42 leaf-feed checks, 340 disk-approach checks and 2,272 pre-thread hardware checks stayed below it. **80 of 768** comparisons conflicted when trying to fit retainers after threading. The added mass estimate is 4.49 g per U1 versus P04, using idealized fastener envelopes. Threads, tolerances, fingers, fixture access and tightening remain untested.
-- [Generic preflight](05_Records/slice.json) and [M2 settings and results](05_Records/M2/slicing.json) cover PrusaSlicer 2.9.2, 0.4 mm nozzle, 0.20 mm first layer, 0.10 mm subsequent layers, three perimeters and 100% fill. All 124 positions showed first-layer extrusion. P11 alone flagged instability in the no-support check. Estimated deposition for the six bodies is 166.04 cm³ for A and 167.70 cm³ for B. The actual printer can give different results.
-- [Assembly coordinates](05_Records/assembly.json) · [Plate coordinates](05_Records/beds.json) · [STL manifest](05_Records/parts.json) · [STEP comparison](05_Records/step_check.json) · [M2 and NiTi comparisons](05_Records/M2/step_check.json) · [Reference solids](06_CAD/STEP_reference/) · [Assembled and exploded models](06_CAD/Models/). U1 A, U2 and U3 share the standard U STEP geometry. Each has its own GLB with the correct plate IDs. T08 includes metal references in the GLB. STEP and viewer data are for reference. Print from the STL or matching 3MF.
-- The base split geometry comes from [6e7d149](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/6e7d14946eca6aa9f3e50d229d098fb4f2687d2e). The U1 update starts from [e295892](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/e2958920cf932c1bb19d943811151b6300e4ca56). [File checksums](SHA256SUMS.txt) exclude the manifest itself.
+- **U4 needs a different motion.** Keep the A channels on B23. Approach 4.10 mm inward from the pad. The ordinary approach had eight conflicts. With the larger offset, none exceeded 0.0001 mm³ in 1,852 comparisons. Installing these tabs after the lines produced 24 conflicts. [U checks](Reference/Checks/U_checks.json)
+- **M5 and M6 straight dry fit.** Each size had 6,105 M5 and 5,671 M6 static pair checks without a detected overlap above 0.0001 mm³. The common K2 insertion and tooling sequence is sampled. [Assembly data](Reference/Checks/sequence.json)
+- **Printability.** All 10 layouts, including the conditional size, sliced without supports and had first-layer paths for every object. Bambu road-width estimates reached Ø1.049 mm for K02 and Ø1.103 mm for K03. The 1 mm pin still needs a real fit test. [Slice record](Reference/Checks/studio.json) · [Estimated holes](Reference/Checks/studio_bores.json)
+- **Stop at individual modules.** The proposed stack head and nut still overlap M-disk pads by 0.01646 and 0.11646 mm in the [centred section](Reference/Checks/face_clearance.json). Separate stack hardware and adapters remain on hold. No bending, strength, fatigue, loaded inspection or 500 g qualification is claimed for this revision.
 
-**Unloaded bench trials only.** The P01 print issue motivated the C6 trial. Guide installation, permanent bonding, strength, fatigue, 500 g payload and powered motion remain unqualified.
+[Current engineering files and limitations](Reference/README.md) · [Rebuild instructions](Reference/Source/README.md) · [Active checksums](SHA256SUMS.txt) · [Archive of superseded designs](Archive/README.md)

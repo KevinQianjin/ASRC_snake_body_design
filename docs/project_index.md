@@ -81,7 +81,7 @@ The 500 g reference mission covers loaded straightening, insertion, right and le
 
 | Look for | Files |
 |---|---|
-| Physical Test Suzhou · Revision B | [All six modules and viewer](../Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) · [U1 options](../Physical%20Test%20Suzhou/README.md#choose-one-u1-build) · [Plates and downloads](../Physical%20Test%20Suzhou/README.md) · [Split-body build](installation_guide.md#revision-b-split-body-build) · [Position index](../Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv) |
+| Physical Test Suzhou · U1–U4 B and M5–M6 C6 | [Six-module print kit](../Physical%20Test%20Suzhou/ASRC_B_C6_Print.zip?raw=true) · [Plates and hardware](../Physical%20Test%20Suzhou/README.md) · [Assembly](installation_guide.md#revision-b-split-body-build) · [Object IDs](../Physical%20Test%20Suzhou/Reference/Lists/Part_index.csv) · [Archive](../Physical%20Test%20Suzhou/Archive/README.md) |
 | First bench build | [Test parts and quantities](installation_guide.md#first-test-parts) · [M5 fixture geometry](../cad/lanes_u4m2/p3_pin_fixture_20261119/README.md) · [M6 fit-test parts](../cad/lanes_u4m2/m6_bond_gap_20261119/README.md) |
 | Full six-module prototype | [Print list](installation_guide.md#full-front-print-list) · [Purchased materials and hardware](installation_guide.md#materials-and-hardware) · [Assembly sequence](installation_guide.md#assembly) · [Commissioning](installation_guide.md#commissioning) |
 | Source and reference geometry | [CAD catalogue](../cad/README.md) · [500 g solver reference](../cad/simulation_reference/u4m2_500g/README.md) · [Shared material data](../data/materials/README.md) |

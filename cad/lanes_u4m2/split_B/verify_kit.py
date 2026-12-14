@@ -1,4 +1,4 @@
-"""Audit the current Suzhou workshop kit, independent of historical release/ trials."""
+"""Audit the archived Suzhou workshop kit, independent of historical release/ trials."""
 
 import argparse
 import csv
@@ -14,7 +14,7 @@ import numpy as np
 import trimesh as tm
 
 HERE = Path(__file__).resolve().parent
-KIT = HERE.parents[2] / "Physical Test Suzhou"
+KIT = HERE.parents[2] / "Physical Test Suzhou" / "Archive" / "2026-12-14_prior"
 
 
 def audit(root):

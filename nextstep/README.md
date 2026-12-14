@@ -6,7 +6,7 @@ The extreme-test programme asks four separate questions. What motion can the ins
 
 ## Physical bench tests
 
-**Physical Test Suzhou · Revision B.** For split U and M bodies, begin with the [P01 fit set](../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) and [record the dry fit](../docs/installation_guide.md#revision-b-split-body-build). Only then proceed to one U2 on P02. The original Leaf 02 and one-piece control tests below remain separate.
+**Physical Test Suzhou.** Start the [six-module trial](../Physical%20Test%20Suzhou/README.md) with C01, C04 and T01. Check both pin seats and one retained spring. Record the first complete U1 before repeating T08. Follow the [unloaded checks](../docs/installation_guide.md#revision-b-split-body-build) through U4 and all eight M stations. The original Leaf 02 and one-piece control tests below remain separate.
 
 Start with the U1 NiTi leaf and its two printed PA12 seats. The first-article procedure covers contact order, both clearances, and load reversal. Page 15 lists the measurements and acceptance criteria for the follow-on tests through the 500 g dry-system trial. The workbook opens on HOLD until bench readings are entered.
 

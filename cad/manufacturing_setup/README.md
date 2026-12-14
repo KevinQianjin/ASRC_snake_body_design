@@ -2,7 +2,7 @@
 
 This folder contains exact neutral geometry and a candidate profile-cut contour. It is **not a released manufacturing package** and contains no CAM project or CNC/EDM machine code.
 
-The four standalone STEP exports were restored from the original U assembly for the Suzhou trial. Their earlier files contained truncated data. Each replacement was reimported and compared against its source by Boolean difference in both directions. [Source, coordinate convention and trial use](../../Physical%20Test%20Suzhou/06_CAD/NiTi/README.md) · [Validation and hashes](../../Physical%20Test%20Suzhou/05_Records/M2/step_check.json)
+The four standalone STEP exports were restored from the original U assembly for the Suzhou trial. Their earlier files contained truncated data. Each replacement was reimported and compared against its source by Boolean difference in both directions. [Source, coordinate convention and trial use](../../Physical%20Test%20Suzhou/Reference/NiTi/README.md) · [Validation and hashes](../../Physical%20Test%20Suzhou/Reference/Checks/step_check.json)
 
 ## Files
 
@@ -10,7 +10,7 @@ The four standalone STEP exports were restored from the original U assembly for 
 - `U_leaf_spring_01_profile.dxf`: 1:1 millimetre section contour for leaf 01, candidate input to a compatible profile-cut process.
 - `profile_dxf_audit.json`: section comparison, DXF closure/dimensions, and sampled contour area error.
 - `profile_dxf_notes.md`: coordinate mapping, stock width, approximation, and process boundary.
-- [STEP checks](../../Physical%20Test%20Suzhou/05_Records/M2/step_check.json) record source and export geometry checks.
+- [STEP checks](../../Physical%20Test%20Suzhou/Reference/Checks/step_check.json) record source and export geometry checks.
 - `manufacturing_checklist.md`: self-guided file-to-machine-input workflow and release checks.
 - `robofil_profile_cam_job_sheet.md`: geometry-specific wire-EDM CAM setup sheet with the values already derived from CAD and unresolved machine-control fields.
 - `cam_post_feasibility_review.md`: installed-post review and reason no target-machine code was emitted.

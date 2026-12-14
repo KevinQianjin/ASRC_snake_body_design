@@ -4,7 +4,7 @@ For a bench build, start with the [installation guide](../docs/installation_guid
 
 | Project | Geometry and use |
 |---|---|
-| Physical Test Suzhou · Split U and M bodies | [Revision B source and fit checks](lanes_u4m2/split_B/README.md) · [Numbered print plates](../Physical%20Test%20Suzhou/README.md#plate-sequence) · [Reference STEP solids](../Physical%20Test%20Suzhou/06_CAD/STEP_reference/) · [Assembly](../docs/installation_guide.md#revision-b-split-body-build) |
+| Physical Test Suzhou · U1–U4 B and M5–M6 C6 | [Plate sequence](../Physical%20Test%20Suzhou/README.md#plate-sequence) · [STEP references](../Physical%20Test%20Suzhou/Reference/STEP/) · [Assembly](../docs/installation_guide.md#revision-b-split-body-build) · [Engineering evidence](../Physical%20Test%20Suzhou/Reference/README.md) |
 | U bodies and four NiTi blades per module | [28 mm C-lane bodies and spring assembly](lanes_u4m2/guides_v2/README.md) · [Rotatable assembled U module](lanes_u4m2/guides_v2/U_spring_assembly.scad) · [Illustrated installation](../docs/installation_guide.md#2-install-the-u-module-leaf-springs) |
 | M5 rotating guide at ±12 mm | [Machined body, forks and retained seats](lanes_u4m2/retained_seat_20261118/README.md) · [Relieved hub sectors](lanes_u4m2/m5_hub_relief_20261119/README.md) |
 | M5 test fixtures | [Web coupon and carriage](lanes_u4m2/m5_seat_bench_20261119/README.md) · [P3 pin fixture](lanes_u4m2/p3_pin_fixture_20261119/README.md) |

@@ -1,6 +1,6 @@
 # Lane-routed U4+M2 front
 
-> **13 December 2026 · Split-body dry fit** — Use [Physical Test Suzhou](../../Physical%20Test%20Suzhou/README.md) for numbered files, the [split-body installation guide](../../docs/installation_guide.md#revision-b-split-body-build) for the build and [Revision B CAD](split_B/README.md) for datums and checks. Start with P01 and P02. The original 62-piece list covers the one-piece reference. The split front has 124 nominal parts including 30 held guide parts.
+> **14 December 2026 · Suzhou bench build.** Use the [current print kit](../../Physical%20Test%20Suzhou/README.md), [assembly sequence](../../docs/installation_guide.md#revision-b-split-body-build) and [all-module geometry](../../Physical%20Test%20Suzhou/Reference/README.md). Start with C01, C04 and T01. All four U modules use M2 retainers and both M modules use four split guides each. The original 62-piece list covers the one-piece reference.
 
 For the **19 November 500 g prototype**, use the [current installation guide and parts list](../../docs/installation_guide.md). It identifies the 28 mm C-lane bodies, M5 retained seats, M6 bellmouth body and six fixed guides by file and station.
 

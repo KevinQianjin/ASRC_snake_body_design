@@ -19,7 +19,7 @@ import plates as pl
 import preflight as pf
 
 HERE = Path(__file__).resolve().parent
-KIT = HERE.parents[2] / "Physical Test Suzhou"
+KIT = HERE.parents[2] / "Physical Test Suzhou" / "Archive" / "2026-12-14_prior"
 OUT = HERE / "release/m2"
 STORE = OUT / "STL"
 STORE.mkdir(exist_ok=True, parents=True)

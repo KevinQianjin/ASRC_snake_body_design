@@ -2,18 +2,14 @@
 
 <a id="build-guide--u4m2-front-with-separate-rope-lanes"></a>
 
-> **13 December 2026 · Physical Test Suzhou.** For separately printed end disks, folded blades and rings, use the [Revision B assembly procedure](../../docs/installation_guide.md#revision-b-split-body-build) and [numbered print plates](../../Physical%20Test%20Suzhou/README.md#plate-sequence). The 27 mm lane layout and eight-part purchase list below belong to the historical build.
+> **14 December 2026 · Physical Test Suzhou.** For split modules, use the [current procedure](../../docs/installation_guide.md#revision-b-split-body-build) and [numbered plate files](../../Physical%20Test%20Suzhou/README.md#plate-sequence). The 27 mm lane layout and eight-part purchase list below belong to the historical build.
 
 ### Revision B build path
 
-| Step | Plates | What changes |
-|---|---|---|
-| Verify the joints | [P01](../../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) | Trial both keyed feet, four- and eight-slot rings, two pin seats, the rod passage and three rope lanes. Measure tight holes before printing the bodies. |
-| Dry-fit U2 | [P02](../../Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true) | Assemble four blades into four independent rings, then seat the two disks. Confirm the 96 mm span at four points. |
-| Build the remaining U bodies | P03–P05 | Use B03 for the distal U4 A anchor. For U1 choose P04 or [T01 followed by T08](../../docs/installation_guide.md#u1-with-stock-m2-hardware). The stock M2 option replaces P04. |
-| Dry-fit M5 and M6 | P06–P09 | Alternate plain and pin-seat blades on M5. M6 uses eight plain blades. Use separate Ø1.8 × 96 mm NiTi rods and the 28 mm C lane. |
-
-Follow the [ring positions and opening directions](../../docs/installation_guide.md#locate-the-rings-and-blades) before closing the second disk. Keep the joints removable while guide access and adhesive strength are unresolved. The six split bodies use 68 pieces for A or 76 for B. Hold P11 and H01–H06. Stop at unloaded bench checks.
+1. Check the two guide types and one retained leaf on C01, C04 and T01. Use the [current stock hardware list](../../Physical%20Test%20Suzhou/README.md#stock-hardware).
+2. Build U1, U2 and U3 from three T08 runs. Fit U4 from T09 with the separate B23 disk. Follow the [tab approach](../../docs/installation_guide.md#u1-with-stock-m2-hardware).
+3. Fit M5 and M6 using [four stations per module](../../docs/installation_guide.md#four-stations-on-each-m-body). Retain only undamaged trial halves. Keep the end disks off until the screws and nuts are accessible and seated.
+4. Verify [ring positions and opening directions](../../docs/installation_guide.md#locate-the-rings-and-blades). Stop at separate, unloaded specimens. Stack seating is unresolved.
 
 ---
 
