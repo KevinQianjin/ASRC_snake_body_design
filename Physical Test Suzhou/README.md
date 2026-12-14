@@ -1,41 +1,63 @@
 # Physical Test Suzhou
 
-**14 December 2026 · U1–U4 option B · Eight removable C7 stations on M5 and M6 · Unloaded physical trials**
+**C8 · 14 December 2026 · U1–U4 option B · Four removable C7 stations per M body · Unloaded fit trials**
 
-[**Download the complete C7 kit**](ASRC_B_C7_Print.zip?raw=true) · [**Illustrated print guide**](Print_Guide.pdf) · [**Select sizes and record checks in Excel**](Build_register.xlsx?raw=true) · [Cut-out labels](Part_labels.pdf) · [Hardware](#stock-hardware) · [Evidence](Reference/README.md)
+[**Download the complete C8 kit**](ASRC_B_C8_Print.zip?raw=true) · [**Open the first 3MF**](Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true) · [Rod fit card](NiTi_Fit_Card.pdf) · [41-page guide](Print_Guide.pdf) · [Excel register](Build_register.xlsx?raw=true) · [Cut-out labels](Part_labels.pdf)
 
-Start with **C7-T01** and a measured Ø1 × 6 mm smooth pin. **Keep Select!B4 on HOLD** until the pin, real guides and full four-hole witness all pass. Enter one choice to select the M5 and M6 blade projects together. The sheet controls the list only. Open the selected files yourself in Studio.
+**Start with the two actual NT05 rods and [C8-T01](Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true).** Leave both choices on HOLD. The new plate uses an estimated 6.31 g and 1 h 53 min 31 s. No M rod measurement or physical fit has been confirmed. [Check PA12 and printer compatibility](#bambu-studio) before printing.
 
-| Stage | Read | Plates and objects |
+**Already printed C7?** The only changed installed parts are the two end disks of each M module. After the fit checks, keep objects 01 and 02 on the two selected disk projects. If the original B12 rings pass inspection, disable 03–06, keep disk positions unchanged and reslice. Reuse sound U modules, ribs, guides and tools. The hardware order stays the same.
+
+| Stage | Guide pages | What to use |
 |---|---|---|
-| 01 · [Trial parts](#trial-parts) | Guide pp. 2–10 | 7 plates, 55 separate test pieces |
-| 02 · [Full queue](#full-queue) | Guide pp. 11–29 | 10 common plates + 2 selected + 1 tool + 1 end fit = 14 plates, 136 pieces |
-| 03 · [Assembly](#assembly-and-release-limits) | Guide pp. 30–33 | 116 module prints, 18 reusable tools and 2 end checks. Verify each of the seven interfaces. |
+| [Trials](#trial-parts) | 2–14 | Seven common plates and one selected JT02 plate. Keep all 63 trial pieces separate. |
+| [Build queue](#full-queue) | 15–37 | Eight common plates, two matching disk plates, two matching blade plates, PL16 tools and PL17 end checks. |
+| [Assembly](#assembly-and-release-limits) | 38–41 | 116 installed parts, 18 tools and 2 end checks. Verify all seven interfaces without locking them. |
 
-**Do not print all 25 projects.** Four are alternative blade plates. A complete first run with trials uses 21 projects and 191 pieces. The 14-plate estimates below include all tools and both end checks. Add 90.33 g and 23:50:38 for all trials. K2 would total 379.35 g and 98:22:47 with trials, before drying, retries, hardware and work time.
+A full selection takes **22 of the 32 projects** and 199 prints. Across the [nine possible combinations](Reference/Lists/Run_options.csv), estimates range from 385.58 to 385.64 g and 100:15:34 to 100:17:29. These estimates are for whole plates, excluding drying, cooling, retries, hardware and assembly.
+
+## Rod fit
+
+The old Ø1.85 centre hole gave a minimum estimated free diameter of 1.7857 mm across four disks, below the nominal Ø1.80 rod. C8 keeps the sleeve OD at 6 mm. The 3 mm disk and 12 mm extension give a 15 mm bore with a 0.25 × 45° entrance and 0.15 × 45° exit. The table shows [toolpath estimates](Reference/Checks/bore_estimates.csv). Test the printed parts before choosing.
+
+| ID | C8-T01 objects | Edge notches | CAD Ø mm | Smallest whole-disk estimate, mm | Section plate | Bench ID | M5 | M6 |
+|---|---|---:|---:|---:|---|---|---|---|
+| N0 | 01, 02 | 0 | 1.85 | 1.7857 | Control only | NIT001–002 | — | — |
+| N1 | 03, 04 | 1 | 1.95 | 1.8848 | [JT02N1](Projects/01_Test/02_Select_N/JT02N1_M_Joints_C8.3mf?raw=true) | NIT009 | [PL08N1](Projects/02_Build/03_Select_N/N1_1.95mm/PL08N1_M5_Disks_Rings_C8.3mf?raw=true) | [PL11N1](Projects/02_Build/03_Select_N/N1_1.95mm/PL11N1_M6_Disks_Rings_C8.3mf?raw=true) |
+| **N2 first** | **05, 06** | 2 | 2.00 | 1.9346 | [JT02N2](Projects/01_Test/02_Select_N/JT02N2_M_Joints_C8.3mf?raw=true) | NIT010 | [PL08N2](Projects/02_Build/03_Select_N/N2_2.00mm/PL08N2_M5_Disks_Rings_C8.3mf?raw=true) | [PL11N2](Projects/02_Build/03_Select_N/N2_2.00mm/PL11N2_M6_Disks_Rings_C8.3mf?raw=true) |
+| N3 | 07, 08 | 3 | 2.05 | 1.9837 | [JT02N3](Projects/01_Test/02_Select_N/JT02N3_M_Joints_C8.3mf?raw=true) | NIT011 | [PL08N3](Projects/02_Build/03_Select_N/N3_2.05mm/PL08N3_M5_Disks_Rings_C8.3mf?raw=true) | [PL11N3](Projects/02_Build/03_Select_N/N3_2.05mm/PL11N3_M6_Disks_Rings_C8.3mf?raw=true) |
+
+1. Measure each rod at two ends and midspan in two perpendicular directions, clear of the chamfers. Record the six readings and length per rod in **Rods B4:H5**. Check both rods against the supply specification and record each result in column M. Stop on unknown stock, burrs or bow.
+2. Try the two N2 coupons first. Try N1 if smooth and N3 if tight. Use both rods in both directions. Select the smallest common fit that slides without force, scraping or obvious play. Remove and refit each selected sample 20 times. Reject cracks or whitening.
+3. In **Bench H**, enter the actual results for NIT003/004, NIT005/006 or NIT007/008. Set **Select B5** to the passing N. Open only the JT02 project shown in D6. In references, **N\*** stands for that suffix.
+4. Fit 01/02 to M5-R and 03/04 to M6-R with sleeves facing inward. Fixture the outside faces 96 mm apart. The free span is 66 mm. Check each seat alone, then both pairs for flush ends and no forced bend. Record the corresponding NIT009, NIT010 or NIT011 result. If only paired fits bind, check coaxiality, warp and the fixture first.
+5. Wait for **Print disks** in E6 before printing the C5 and D5 plates. Recheck J0421, J0422, J0680 and J0681 on full parts. Reset B5 on failure. Keep the raw stock unmodified. No end fittings. **J0985 rod retention remains open.**
 
 ## Plate sequence
 
-Read a tag as **plate ID – object on that plate**. For example PL09K2-03 is the third object of the K2 plate for M5. Its full name in Studio begins with that ID. Numbers are printed on the bag labels and the bed maps. The loaded geometry has no extra embossed marks. Identify the fronts and bases before lifting any items. Keep test pieces in separate bags.
-
-[All 223 IDs and matching filenames](Reference/Lists/Part_index.csv) · [25 projects with hashes](Reference/Lists/Plate_runs.csv) · [All 116 installed locations by option](Reference/Lists/Installed_116.csv) · [Size and hardware decisions](Reference/Lists/Size_decisions.csv)
+The first part of each object ID is the exact plate tag. For example, PL08N2-01 is the M5 base disk for N2. Check the label before lifting each part. [All 279 IDs](Reference/Lists/Part_index.csv) · [Project files and hashes](Reference/Lists/Plate_runs.csv) · [Guide and label pages](Reference/Lists/Guide_crosswalk.csv) · [116 installed positions](Reference/Lists/Installed_116.csv) · [Size decisions](Reference/Lists/Size_decisions.csv)
 
 ### Trial parts
 
-| ID | Use | Objects | g | h:mm:ss | Open project |
-|---|---|---:|---:|---:|---|
-| C7-T01 | Test · Trial only | 9 | 7.73 | 02:33:29 | [C7-T01_Pin_Guide.3mf](Projects/01_Test/C7-T01_Pin_Guide.3mf?raw=true) |
-| C7-T02 | Test · Trial only | 14 | 1.78 | 00:38:57 | [C7-T02_Sections.3mf](Projects/01_Test/C7-T02_Sections.3mf?raw=true) |
-| PL03 | Test · Trial only | 4 | 2.72 | 00:55:23 | [PL03_U_Leaf_Fit.3mf](Projects/01_Test/PL03_U_Leaf_Fit.3mf?raw=true) |
-| JT01 | Test · Trial only | 8 | 15.24 | 04:03:10 | [JT01_U_Joints.3mf](Projects/01_Test/JT01_U_Joints.3mf?raw=true) |
-| JT02 | Test · Trial only | 12 | 25.37 | 06:51:28 | [JT02_M_Joints_C7.3mf](Projects/01_Test/JT02_M_Joints_C7.3mf?raw=true) |
-| JT03 | Test · Trial only | 2 | 34.45 | 07:48:15 | [JT03_End_Faces.3mf](Projects/01_Test/JT03_End_Faces.3mf?raw=true) |
-| C7-T03 | Test · Trial only | 6 | 3.04 | 00:59:56 | [C7-T03_Stack.3mf](Projects/01_Test/C7-T03_Stack.3mf?raw=true) |
+Print one JT02 suffix only. C7-T03 checks off-axis fastener seats. It does not cover the rod bore.
+
+| Plate | Guide | Objects | g | h:mm:ss | Project |
+|---|---:|---:|---:|---:|---|
+| **C8-T01** | 5 | 8 | 6.31 | 01:53:31 | [C8-T01_NiTi_Sleeve_Fit.3mf](Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true) |
+| **C7-T01** | 6 | 9 | 7.73 | 02:33:29 | [C7-T01_Pin_Guide.3mf](Projects/01_Test/01_Common/C7-T01_Pin_Guide.3mf?raw=true) |
+| **C7-T02** | 7 | 14 | 1.78 | 00:38:57 | [C7-T02_Sections.3mf](Projects/01_Test/01_Common/C7-T02_Sections.3mf?raw=true) |
+| **PL03** | 8 | 4 | 2.72 | 00:55:23 | [PL03_U_Leaf_Fit.3mf](Projects/01_Test/01_Common/PL03_U_Leaf_Fit.3mf?raw=true) |
+| **JT01** | 9 | 8 | 15.24 | 04:03:10 | [JT01_U_Joints.3mf](Projects/01_Test/01_Common/JT01_U_Joints.3mf?raw=true) |
+| **JT02N1** | 10 | 12 | 25.35 | 06:51:46 | [JT02N1_M_Joints_C8.3mf](Projects/01_Test/02_Select_N/JT02N1_M_Joints_C8.3mf?raw=true) |
+| **JT02N2** | 11 | 12 | 25.34 | 06:52:06 | [JT02N2_M_Joints_C8.3mf](Projects/01_Test/02_Select_N/JT02N2_M_Joints_C8.3mf?raw=true) |
+| **JT02N3** | 12 | 12 | 25.33 | 06:51:28 | [JT02N3_M_Joints_C8.3mf](Projects/01_Test/02_Select_N/JT02N3_M_Joints_C8.3mf?raw=true) |
+| **JT03** | 13 | 2 | 34.45 | 07:48:15 | [JT03_End_Faces.3mf](Projects/01_Test/01_Common/JT03_End_Faces.3mf?raw=true) |
+| **C7-T03** | 14 | 6 | 3.04 | 00:59:56 | [C7-T03_Stack.3mf](Projects/01_Test/01_Common/C7-T03_Stack.3mf?raw=true) |
 
 1. Measure the pin diameter, length and end chamfers. Start with **Q2, C7-T01-02**. Seat the centred pin in **04/05** (inner A/B) and **06/07** (outer D/E). Close by hand and use two neighbouring H02/H03 sets. Inspect all four positions in each pair. Keep the large outer tool windows clear.
 2. Check the bare pin on C7-T02. The SEL-GA round Ø1.32 controls are 01/02 and 05/06. The SEL-GB retained-floor seats are 03/04 and 07/08. **Only SEL-GB** is in the full guides. The closed seat is 1.32 wide × 1.24 high, 0.62 deep per half, with 0.98 floor. If only round controls work, stop for a guide change. Compare the root controls 09–11 with reinforced 12–14 and C7-T01-08. Reject disconnected tracks and split necks.
-3. Use PL03 for the retained NiTi leaf 02. Test all mating sections, rib ends, ring slots and external faces on JT01–JT03. Inspect the stack seats on C7-T03. Turn 01, 03 and 05 about X to bring original bed faces together. Pair 01/02, 03/04 and 05/06. Screw heads sit on 01, 03 and 06.
-4. Use the register's Bench sheet for [100 trial checks](Reference/Lists/Trial_checks.csv). Verify all four holes of the matching full witness. Run 20 removals and 100 gentle unloaded swings at one inner and one outer pivot each. Record the actual IDs, pin, measured fit and any damage. Stop on play, drag, pin escape, peeling tracks, cracks or whitening. Repeat the relevant tests after changing material or process. Recheck missing coupon features on actual mating parts.
+3. Use PL03 for the retained NiTi leaf 02. Test all mating sections, rib ends, ring slots and external faces on JT01, the selected JT02 plate and JT03. Inspect the stack seats on C7-T03. Turn 01, 03 and 05 about X to bring original bed faces together. Pair 01/02, 03/04 and 05/06. Screw heads sit on 01, 03 and 06.
+4. Use the register's Bench sheet for [111 trial checks](Reference/Lists/Trial_checks.csv). Verify all four holes of the matching full witness. Run 20 removals and 100 gentle unloaded swings at one inner and one outer pivot each. Record the actual IDs, pin, measured fit and any damage. Stop on play, drag, pin escape, peeling tracks, cracks or whitening. Repeat the relevant tests after changing material or process. Recheck missing coupon features on actual mating parts.
 
 ### Full queue
 
@@ -45,38 +67,48 @@ Print PL04 first. Check U1 before PL05 through PL07. Prepare PL16 before assembl
 |---|---|---|
 | U1 → U4 | PL04 → PL05 → PL06 → PL07 | One 18-piece plate per U. PL07-02 is the dedicated B23 anchor disk. |
 | Tools | PL16 | 16 S paddles and two nut holders. Skip if a complete C7 tool set is already available. |
-| M5 | PL08 → **PL09K1 / K2 / K3** → PL15 → PL10 | Select one PL09 plate below. Finish M5 before M6. |
-| M6 | PL11 → **PL12K1 / K2 / K3** → PL13 → PL14 | Select one PL12 with the same K suffix as M5. |
+| M5 | PL08N* → **PL09K1 / K2 / K3** → PL15 → PL10 | Select one PL09 plate below. Finish M5 before M6. |
+| M6 | PL11N* → **PL12K1 / K2 / K3** → PL13 → PL14 | Select one PL12 with the same K suffix as M5. |
 | Ends | PL17 | Fit N01 and N06 without final locking. These two pieces are outside the 116. |
 
 #### Select one size for the full build
 
-Start with K2. If Q2 is loose test K1. If Q2 binds test K3. If a shared fit cannot be verified, leave both plates on HOLD. All sizes are **nominal CAD diameters in mm** for the same Ø1 pin. On each chosen plate, **01–04 are the four pinned blades and 05–08 are the four plain B10 ribs**. Use each plate once, including those B10 ribs. The three K options have separate IDs for all eight objects. Do not use a trial blade for the build.
+The K choice for a Ø1 × 6 mm pin is independent of the N choice above. Try K2 first on both actual guide types and the matching full witness. If loose try K1. If tight try K3. Select one common passing K in **Select B4**. Each selected rib plate already includes four plain B10 ribs in 05–08.
 
-| Option | Gauge | Full witness | M5 project | M6 project | Full 14-plate estimate |
-|---|---|---|---|---|---|
-| **SEL-K1** · Ø1.24 | C7-T01-01 | JT02-12 | [PL09K1_M5_Bores_1.24mm.3mf](Projects/02_Build/03_Select_one_pair/K1_1.24mm/PL09K1_M5_Bores_1.24mm.3mf?raw=true) | [PL12K1_M6_Bores_1.24mm.3mf](Projects/02_Build/03_Select_one_pair/K1_1.24mm/PL12K1_M6_Bores_1.24mm.3mf?raw=true) | 289.04 g / 74:30:59 |
-| **SEL-K2** · Ø1.28 | C7-T01-02 | JT02-05 or C7-T01-09 | [PL09K2_M5_Bores_1.28mm.3mf](Projects/02_Build/03_Select_one_pair/K2_1.28mm/PL09K2_M5_Bores_1.28mm.3mf?raw=true) | [PL12K2_M6_Bores_1.28mm.3mf](Projects/02_Build/03_Select_one_pair/K2_1.28mm/PL12K2_M6_Bores_1.28mm.3mf?raw=true) | 289.02 g / 74:32:09 |
-| **SEL-K3** · Ø1.32 | C7-T01-03 | JT02-06 | [PL09K3_M5_Bores_1.32mm.3mf](Projects/02_Build/03_Select_one_pair/K3_1.32mm/PL09K3_M5_Bores_1.32mm.3mf?raw=true) | [PL12K3_M6_Bores_1.32mm.3mf](Projects/02_Build/03_Select_one_pair/K3_1.32mm/PL12K3_M6_Bores_1.32mm.3mf?raw=true) | 289.02 g / 74:31:59 |
+| Pin bore | Single witness | Full witness on the chosen N plate | M5 | M6 |
+|---|---|---|---|---|
+| K1 Ø1.24 | C7-T01-01 | JT02N*-12 | [PL09K1](Projects/02_Build/04_Select_K/K1_1.24mm/PL09K1_M5_Bores_1.24mm.3mf?raw=true) | [PL12K1](Projects/02_Build/04_Select_K/K1_1.24mm/PL12K1_M6_Bores_1.24mm.3mf?raw=true) |
+| K2 Ø1.28 | C7-T01-02 | JT02N*-05 or C7-T01-09 | [PL09K2](Projects/02_Build/04_Select_K/K2_1.28mm/PL09K2_M5_Bores_1.28mm.3mf?raw=true) | [PL12K2](Projects/02_Build/04_Select_K/K2_1.28mm/PL12K2_M6_Bores_1.28mm.3mf?raw=true) |
+| K3 Ø1.32 | C7-T01-03 | JT02N*-06 | [PL09K3](Projects/02_Build/04_Select_K/K3_1.32mm/PL09K3_M5_Bores_1.32mm.3mf?raw=true) | [PL12K3](Projects/02_Build/04_Select_K/K3_1.32mm/PL12K3_M6_Bores_1.32mm.3mf?raw=true) |
 
-For example, selecting K2 in Select!B4 marks PL09K2 and PL12K2 as USE on Queue and resolves 16 entries on Installed. Filter Queue for COMMON and USE, then review PL16 and PL17 separately. The register keeps both file names and IDs. Preserve the untouched copy and record the actual test data in a working copy.
+#### Build projects
 
-#### Common plates, tools and fit-only ends
+Use the eight COMMON projects, four USE projects and review the two REVIEW projects on Queue. When an option changes, keep a record of the actual IDs fitted. Start a fresh register with a new batch.
 
-| ID | Use | Objects | g | h:mm:ss | Open project |
-|---|---|---:|---:|---:|---|
-| PL04 | U1 · Common | 18 | 27.14 | 07:03:13 | [PL04_U1_Body.3mf](Projects/02_Build/01_U/PL04_U1_Body.3mf?raw=true) |
-| PL05 | U2 · Common | 18 | 27.14 | 07:03:12 | [PL05_U2_Body.3mf](Projects/02_Build/01_U/PL05_U2_Body.3mf?raw=true) |
-| PL06 | U3 · Common | 18 | 27.14 | 07:03:14 | [PL06_U3_Body.3mf](Projects/02_Build/01_U/PL06_U3_Body.3mf?raw=true) |
-| PL07 | U4 · Common | 18 | 28.4 | 07:29:51 | [PL07_U4_Anchor_A.3mf](Projects/02_Build/01_U/PL07_U4_Anchor_A.3mf?raw=true) |
-| PL16 | Tools · Reusable | 18 | 6.26 | 01:46:32 | [PL16_SVW_Assembly_Tools.3mf](Projects/02_Build/04_Tools/PL16_SVW_Assembly_Tools.3mf?raw=true) |
-| PL08 | M5 · Common | 6 | 23.07 | 05:51:24 | [PL08_M5_C7_Disks_Rings.3mf](Projects/02_Build/02_M_common/PL08_M5_C7_Disks_Rings.3mf?raw=true) |
-| PL15 | M5 · Common | 4 | 5.52 | 01:52:15 | [PL15_M5_C7_G2_G1.3mf](Projects/02_Build/02_M_common/PL15_M5_C7_G2_G1.3mf?raw=true) |
-| PL10 | M5 · Common | 4 | 5.52 | 01:52:14 | [PL10_M5_C7_G3_G4.3mf](Projects/02_Build/02_M_common/PL10_M5_C7_G3_G4.3mf?raw=true) |
-| PL11 | M6 · Common | 6 | 23.29 | 05:50:23 | [PL11_M6_C7_Disks_Rings.3mf](Projects/02_Build/02_M_common/PL11_M6_C7_Disks_Rings.3mf?raw=true) |
-| PL13 | M6 · Common | 4 | 5.52 | 01:52:15 | [PL13_M6_C7_G2_G1.3mf](Projects/02_Build/02_M_common/PL13_M6_C7_G2_G1.3mf?raw=true) |
-| PL14 | M6 · Common | 4 | 5.52 | 01:52:14 | [PL14_M6_C7_G3_G4.3mf](Projects/02_Build/02_M_common/PL14_M6_C7_G3_G4.3mf?raw=true) |
-| PL17 | Ends · Fit only | 2 | 81.88 | 17:59:28 | [PL17_Ends_Fit_Only.3mf](Projects/02_Build/05_Ends_fit_only/PL17_Ends_Fit_Only.3mf?raw=true) |
+| Plate | Guide | Objects | g | h:mm:ss | Project |
+|---|---:|---:|---:|---:|---|
+| **PL04** | 16 | 18 | 27.14 | 07:03:13 | [PL04_U1_Body.3mf](Projects/02_Build/01_U/PL04_U1_Body.3mf?raw=true) |
+| **PL05** | 17 | 18 | 27.14 | 07:03:12 | [PL05_U2_Body.3mf](Projects/02_Build/01_U/PL05_U2_Body.3mf?raw=true) |
+| **PL06** | 18 | 18 | 27.14 | 07:03:14 | [PL06_U3_Body.3mf](Projects/02_Build/01_U/PL06_U3_Body.3mf?raw=true) |
+| **PL07** | 19 | 18 | 28.40 | 07:29:51 | [PL07_U4_Anchor_A.3mf](Projects/02_Build/01_U/PL07_U4_Anchor_A.3mf?raw=true) |
+| **PL16** | 20 | 18 | 6.26 | 01:46:32 | [PL16_SVW_Assembly_Tools.3mf](Projects/02_Build/05_Tools/PL16_SVW_Assembly_Tools.3mf?raw=true) |
+| **PL08N1** | 21 | 6 | 23.06 | 05:51:36 | [PL08N1_M5_Disks_Rings_C8.3mf](Projects/02_Build/03_Select_N/N1_1.95mm/PL08N1_M5_Disks_Rings_C8.3mf?raw=true) |
+| **PL08N2** | 22 | 6 | 23.05 | 05:51:39 | [PL08N2_M5_Disks_Rings_C8.3mf](Projects/02_Build/03_Select_N/N2_2.00mm/PL08N2_M5_Disks_Rings_C8.3mf?raw=true) |
+| **PL08N3** | 23 | 6 | 23.05 | 05:51:39 | [PL08N3_M5_Disks_Rings_C8.3mf](Projects/02_Build/03_Select_N/N3_2.05mm/PL08N3_M5_Disks_Rings_C8.3mf?raw=true) |
+| **PL09K1** | 24 | 8 | 11.32 | 03:27:22 | [PL09K1_M5_Bores_1.24mm.3mf](Projects/02_Build/04_Select_K/K1_1.24mm/PL09K1_M5_Bores_1.24mm.3mf?raw=true) |
+| **PL09K2** | 25 | 8 | 11.31 | 03:27:57 | [PL09K2_M5_Bores_1.28mm.3mf](Projects/02_Build/04_Select_K/K2_1.28mm/PL09K2_M5_Bores_1.28mm.3mf?raw=true) |
+| **PL09K3** | 26 | 8 | 11.31 | 03:27:52 | [PL09K3_M5_Bores_1.32mm.3mf](Projects/02_Build/04_Select_K/K3_1.32mm/PL09K3_M5_Bores_1.32mm.3mf?raw=true) |
+| **PL15** | 27 | 4 | 5.52 | 01:52:15 | [PL15_M5_C7_G2_G1.3mf](Projects/02_Build/02_Guides/PL15_M5_C7_G2_G1.3mf?raw=true) |
+| **PL10** | 28 | 4 | 5.52 | 01:52:14 | [PL10_M5_C7_G3_G4.3mf](Projects/02_Build/02_Guides/PL10_M5_C7_G3_G4.3mf?raw=true) |
+| **PL11N1** | 29 | 6 | 23.28 | 05:50:24 | [PL11N1_M6_Disks_Rings_C8.3mf](Projects/02_Build/03_Select_N/N1_1.95mm/PL11N1_M6_Disks_Rings_C8.3mf?raw=true) |
+| **PL11N2** | 30 | 6 | 23.27 | 05:50:41 | [PL11N2_M6_Disks_Rings_C8.3mf](Projects/02_Build/03_Select_N/N2_2.00mm/PL11N2_M6_Disks_Rings_C8.3mf?raw=true) |
+| **PL11N3** | 31 | 6 | 23.27 | 05:50:34 | [PL11N3_M6_Disks_Rings_C8.3mf](Projects/02_Build/03_Select_N/N3_2.05mm/PL11N3_M6_Disks_Rings_C8.3mf?raw=true) |
+| **PL12K1** | 32 | 8 | 11.32 | 03:27:22 | [PL12K1_M6_Bores_1.24mm.3mf](Projects/02_Build/04_Select_K/K1_1.24mm/PL12K1_M6_Bores_1.24mm.3mf?raw=true) |
+| **PL12K2** | 33 | 8 | 11.31 | 03:27:57 | [PL12K2_M6_Bores_1.28mm.3mf](Projects/02_Build/04_Select_K/K2_1.28mm/PL12K2_M6_Bores_1.28mm.3mf?raw=true) |
+| **PL12K3** | 34 | 8 | 11.31 | 03:27:52 | [PL12K3_M6_Bores_1.32mm.3mf](Projects/02_Build/04_Select_K/K3_1.32mm/PL12K3_M6_Bores_1.32mm.3mf?raw=true) |
+| **PL13** | 35 | 4 | 5.52 | 01:52:15 | [PL13_M6_C7_G2_G1.3mf](Projects/02_Build/02_Guides/PL13_M6_C7_G2_G1.3mf?raw=true) |
+| **PL14** | 36 | 4 | 5.52 | 01:52:14 | [PL14_M6_C7_G3_G4.3mf](Projects/02_Build/02_Guides/PL14_M6_C7_G3_G4.3mf?raw=true) |
+| **PL17** | 37 | 2 | 81.88 | 17:59:28 | [PL17_Ends_Fit_Only.3mf](Projects/02_Build/06_Ends_fit_only/PL17_Ends_Fit_Only.3mf?raw=true) |
 
 ## Station allocation
 
@@ -100,7 +132,7 @@ Stock targets include spares. Enter the quantity already owned in **Stock, colum
 | H03 | Plain M2 hex nut, 4 across flats × 1.6 | 96 | 120 | M2 pitch 0.4 throughout. Includes allowance for 14 potential stack nuts. |
 | H04 | Solid 304 stainless, Ø1 × 6 smooth headless pin | 32 | 40 | Four per pinned blade. Never substitute Ø2 alignment pins. |
 | NT01–04 | [Formed NiTi springs 01–04](Reference/NiTi/README.md), length 94 | 16 | 17 | Four sets plus one extra 02 for PL03. Preserve the inward curve and both ends. |
-| NT05 | Straight NiTi rod Ø1.80 × 96 | 2 | 2 | One per M. No end fittings. |
+| NT05 | Straight NiTi rod Ø1.80 × 96 | 2 | 2 | Trial both rods, then reuse one per M if undamaged. No end fittings. |
 | H05 · SEL-J10 | M2 × 10 socket cap with H02 head geometry | Held | 2 trial | Within a possible 14, pending engagement and seating. |
 | D01 · SEL-D2 | Alignment dowel Ø2 × 8 | Held | Gauge | 14 positions. Never press into a Ø1.90 pilot. |
 | D02 · SEL-I3 | M3 × 4 insert | Held | Measure | Eight positions. Test the boss and process separately. |
@@ -112,11 +144,11 @@ Open each 3MF **as a project**, keep the 180 × 180 layout and top view with Y =
 
 The experimental [profiles](Reference/Presets/) use Studio 2.8.2.61, A1 mini 0.4 nozzle, plain eSUN PA12, textured PEI, 280 °C nozzle and 80 °C bed. PA is outside the A1 mini recommended range of materials. Use compatible equipment and respect the printer warnings. Follow the material drying instructions and check flow from dry storage. A machine change requires a fresh fit trial.
 
-The process uses 0.20 mm on the first layer then 0.10 mm, Arachne, three 0.40 mm nominal walls, 100% infill, 15% overlap, 3 mm³/s maximum, 0–15% normal fan, no brim and no support. The inherited process name contains C6. The S/W/V tools, option B bodies and plain ribs also retain their original geometry. Use the actual C7 layouts.
+The process uses 0.20 mm on the first layer then 0.10 mm, Arachne, three 0.40 mm nominal walls, 100% infill, 15% overlap, 3 mm³/s maximum, 0–15% normal fan, no brim and no support. The inherited process name contains C6. The S/W/V tools, option B bodies and plain ribs also retain their original geometry. Use the supplied C8 layouts. Do not apply extra XY hole compensation.
 
 ## Assembly and release limits
 
-1. Follow the [assembly guide](../docs/installation_guide.md#revision-b-split-body-build) and pages 30–33 of the PDF. Use a removable jig. Check the four ring centres and alternating slot faces. The outside span is 96 mm. Do not draw the disks together with screws.
+1. Follow the [assembly guide](../docs/installation_guide.md#revision-b-split-body-build) and pages 38–41 of the PDF. Use a removable jig. Check the four ring centres and alternating slot faces. The outside span is 96 mm. Do not draw the disks together with screws.
 2. Fit each U using B20 retainers before threading. Use 1.90 mm approach at B19 and 4.10 mm at B23. Check actual head recess on every tab. Use [the 12 opposing head pairs](Reference/Lists/U_Joint_Checks.csv) for U1/U2, U2/U3 and U3/U4. Stop if heads touch, protrude or prevent flat contact.
 3. Fit M5 and M6 in turn. Centre all four pins on each K blade before insertion. Retrieve all 16 paddles before closing. Use PL16-17 W for inner nuts only and PL16-18 V at both station types. Keep the large outer access windows free. Add end disks last. Check [the line gauges](Reference/Lists/Line_gauges.csv) at A 21, B 24 and C 28 mm. A ends at U4, B at M5, C at M6.
 4. Complete the [988 connection checks](Reference/Lists/Connection_checks.csv) as applicable. Verify attachment, contact and removal on actual parts. Mark unresolved connections HOLD. Stop at separate unloaded trials and reversible face checks. No final stack torque, glue, powered bending, 500 g payload, fatigue rating or tank entry is qualified.

@@ -16,7 +16,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 **[Watch Reach the Unreachable · 60 s](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
 
-**[Physical Test Suzhou](#physical-test-suzhou)** · [Download the C7 print kit](Physical%20Test%20Suzhou/ASRC_B_C7_Print.zip?raw=true) · [Select sizes in Excel](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Print guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
+**[Physical Test Suzhou](#physical-test-suzhou)** · [Download the C8 print kit](Physical%20Test%20Suzhou/ASRC_B_C8_Print.zip?raw=true) · [First plate](Physical%20Test%20Suzhou/Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true) · [NiTi fit card](Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) · [Select sizes in Excel](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Print guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
 
 ## Contents
 
@@ -62,9 +62,10 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
    - [6.3 M5 and M6 station assignments](Physical%20Test%20Suzhou/README.md#station-allocation)
    - [6.4 PA12 settings and checks](Physical%20Test%20Suzhou/README.md#bambu-studio)
    - [6.5 Screws, nuts and pins](Physical%20Test%20Suzhou/README.md#stock-hardware)
-   - [6.6 Choose the bore for both M modules](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build)
-   - [6.7 Assembly and measurements](docs/installation_guide.md#revision-b-split-body-build)
-   - [6.8 Superseded Suzhou builds](Physical%20Test%20Suzhou/Archive/README.md)
+   - [6.6 Choose the guide pin bore](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build)
+   - [6.7 Fit both straight NiTi rods](Physical%20Test%20Suzhou/README.md#rod-fit)
+   - [6.8 Assembly and measurements](docs/installation_guide.md#revision-b-split-body-build)
+   - [6.9 Superseded Suzhou builds](Physical%20Test%20Suzhou/Archive/README.md)
 
 7. **[Project directory and archives](#project-directory-and-archives)**
    - [7.1 Design files and simulations](#design-files-and-simulations)
@@ -287,19 +288,22 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 
 ## Physical Test Suzhou
 
-**14 December 2026 · U1–U4 option B · M5 and M6 C7 · Unloaded bench trials**
+**14 December 2026 · C8 · U1–U4 option B · M5 and M6 rod fit · Unloaded bench trials**
 
-[**Complete kit**](Physical%20Test%20Suzhou/ASRC_B_C7_Print.zip?raw=true) · [33-page illustrated guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Size selector and build register](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Cut-out labels](Physical%20Test%20Suzhou/Part_labels.pdf) · [Individual projects](Physical%20Test%20Suzhou/README.md#plate-sequence)
+[**First plate C8-T01**](Physical%20Test%20Suzhou/Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true) · [Rod measurement card](Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) · [Complete kit](Physical%20Test%20Suzhou/ASRC_B_C8_Print.zip?raw=true) · [41-page illustrated guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Build register](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Cut-out labels](Physical%20Test%20Suzhou/Part_labels.pdf)
 
-Start with **C7-T01**. Keep the smooth Ø1 × 6 mm pin. Test Q2 first on both guide pairs, then verify the matching four-hole blade. In the workbook leave **Select!B4 on HOLD** until the fit checks pass. Select **one** K size for PL09 and PL12 together. The other four blade projects are alternatives.
+**Print the eight small samples first** (6.31 g, about 1 h 54 min). The previous Ø1.85 mm bore has an estimated minimum free diameter of 1.786 mm across the four disks. The nominal rod is Ø1.80 mm. The new Ø2.00 mm candidate gives 1.935 mm in the [sliced paths](Physical%20Test%20Suzhou/Reference/Checks/bore_estimates.csv). The actual rods and printed fit still need measurement.
 
-| Stage | What to print | Decision |
+| Step | What to do | Decision |
 |---|---|---|
-| 1 · Trial | Seven separate plates, 55 parts, 90.33 g estimated | Check pins, both seats, roots, tabs, ribs, rings and all seven interfaces. Keep trial parts separate. |
-| 2 · Full plan | Fourteen plates after selection, 116 module parts, 18 reusable tools and two end samples | [K1 Ø1.24, K2 Ø1.28 or K3 Ø1.32 mm](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build). K2 example including all tools and ends uses 289.02 g and 74 h 32 min, before trials. |
-| 3 · Assembly | [U retainers and ring positions](docs/installation_guide.md#revision-b-split-body-build) · [All eight guide stations](Physical%20Test%20Suzhou/README.md#station-allocation) | Check every countersunk head and each of the 32 pin positions. Measure the actual gaps. Keep the stack unlocked. |
+| 1 · Rods | [Measure both rods and test C8-T01](Physical%20Test%20Suzhou/README.md#rod-fit). Start with 05/06. | Choose the smallest shared smooth fit from N1 / N2 / N3 (Ø1.95 / 2.00 / 2.05 mm). Verify the matching JT02 sections before PL08 and PL11. |
+| 2 · Guides | [Check the Ø1 × 6 mm pins, both guide types and a four-hole blade](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build). | Choose K1 / K2 / K3 independently for PL09 and PL12. Leave both selections on HOLD until their respective checks pass. |
+| 3 · Six modules | [Print 8 trial plates with 63 parts and 14 build plates with 136 parts](Physical%20Test%20Suzhou/README.md#plate-sequence). | One selection uses 22 of 32 projects. Separate 116 body parts, 18 tools and two end samples. |
+| 4 · Assembly | [Check all seven interfaces](docs/installation_guide.md#revision-b-split-body-build) and [all eight M guide stations](Physical%20Test%20Suzhou/README.md#station-allocation). | Inspect every head recess, all 32 pin positions and both complete rod paths. Keep the stack unlocked. |
 
-All 25 projects have individually named objects, including the alternatives. Bambu Studio 2.8.2.61 re-sliced all 223 objects with no supports. The reinforced guides and local M-disk relief cleared the sampled nominal geometry checks. Physical fit, torque limits, fatigue, loading and powered operation remain open.
+**Already printed C7?** Only the four M end disks change among installed parts. After the fit checks, retain objects 01 and 02 on each selected PL08 and PL11 plate. Skip 03–06 if the old B12 rings pass inspection. Reslice at the original positions. No extra hardware is specified.
+
+The straight CAD screen covered 18 combinations. The toolpath estimates and geometry checks leave rod retention (J0985), strength, fatigue and loaded motion unverified. Keep the assemblies reversible and unloaded.
 
 [Hardware and held sizes](Physical%20Test%20Suzhou/README.md#stock-hardware) · [Evidence and limits](Physical%20Test%20Suzhou/Reference/README.md) · [Archived print queues](Physical%20Test%20Suzhou/Archive/README.md)
 

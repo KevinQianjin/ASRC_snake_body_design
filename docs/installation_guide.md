@@ -1,6 +1,6 @@
 # U4+M2 prototype installation guide
 
-**Physical Test Suzhou.** Build U1–U4 with stock M2 retainers and fit all eight M5/M6 guide stations using [the current queue](../Physical%20Test%20Suzhou/README.md), [fit procedure](#revision-b-split-body-build) and [stock hardware list](../Physical%20Test%20Suzhou/README.md#stock-hardware). Begin with C7-T01. Keep the two blade plates on hold until a common size passes.
+**Physical Test Suzhou.** Build U1–U4 with stock M2 retainers and fit all eight M5/M6 guide stations using [the current queue](../Physical%20Test%20Suzhou/README.md), [fit procedure](#revision-b-split-body-build) and [stock hardware list](../Physical%20Test%20Suzhou/README.md#stock-hardware). Begin with [C8-T01](#fit-both-straight-niti-rods). Keep the disk and blade choices on HOLD until their respective trials pass.
 
 The [one-piece reference](#full-front-print-list) covers the 500 g inspection front simulated on 19 November 2026. Its M5 coupon and M6 guide trial follow the [original bench plan](#first-test-parts). The P3 measurement log in that study contains zero specimen rows. Print tolerances, joint strength, friction and fatigue remain open. [Full-cycle engineering report](../reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Hardware validation plan](500g_validation_plan.md)
 
@@ -24,7 +24,7 @@ For the earlier one-piece M6 trial only, use the 0.25 mm sockets at −12 and +1
 
 ## Revision B split-body build
 
-**14 December 2026 · Physical Test Suzhou · Six independent unloaded bodies.** Use [the current print kit](../Physical%20Test%20Suzhou/ASRC_B_C7_Print.zip?raw=true), [illustrated plate maps](../Physical%20Test%20Suzhou/Print_Guide.pdf), [hardware list](../Physical%20Test%20Suzhou/README.md#stock-hardware) and [part index](../Physical%20Test%20Suzhou/Reference/Lists/Part_index.csv). The stock M2 option applies to **every U module**. The removable split guides apply to **all four stations on each M body**. The one-piece assembly below has its own hardware, geometry and evidence.
+**14 December 2026 · Physical Test Suzhou · C8 · Six independent unloaded bodies.** Use [the current print kit](../Physical%20Test%20Suzhou/ASRC_B_C8_Print.zip?raw=true), [illustrated plate maps](../Physical%20Test%20Suzhou/Print_Guide.pdf), [hardware list](../Physical%20Test%20Suzhou/README.md#stock-hardware) and [part index](../Physical%20Test%20Suzhou/Reference/Lists/Part_index.csv). The stock M2 option applies to **every U module**. The removable split guides apply to **all four stations on each M body**. The one-piece assembly below has its own hardware, geometry and evidence.
 
 ### Choose the plates
 
@@ -32,14 +32,24 @@ Use [the numbered register](../Physical%20Test%20Suzhou/Build_register.xlsx?raw=
 
 | Stage | Plates | Purpose |
 |---|---|---|
-| Trial | C7-T01, C7-T02, PL03, JT01, JT02, JT03, C7-T03 | Check both seat types, U retention, ribs, rings, mating sections, pins and hardware. Keep trial parts separate. |
+| Trial | C8-T01, C7-T01, C7-T02, PL03, JT01, one JT02N plate, JT03, C7-T03 | Check both straight rods, both seat types, U retention, ribs, rings, mating sections, pins and hardware. Keep trial parts separate. |
 | U1 through U4 | PL04, PL05, PL06, PL07 | One dedicated 18-piece plate per body. Check U1 before printing the rest. |
 | Tools | PL16 | Prepare 16 S paddles, W and V. Use the same set on the two M bodies in turn. |
-| M5 | PL08, **one PL09K** plate, PL15, PL10 | Disks and rings, blades and ribs, negative pair of stations, positive pair. |
-| M6 | PL11, **matching PL12K** plate, PL13, PL14 | Keep the same bore size on both bodies. |
+| M5 | **one PL08N** plate, **one PL09K** plate, PL15, PL10 | Disks and rings, blades and ribs, negative pair of stations, positive pair. |
+| M6 | **matching PL11N** plate, **matching PL12K** plate, PL13, PL14 | Match N across disks and K across blades. Choose N and K independently. |
 | End fit only | PL17 | Trial N01 base and N06 adapter. Leave the seven joints unlocked. |
 
 Use the [trial settings](../Physical%20Test%20Suzhou/README.md#bambu-studio) only on compatible equipment. Keep the supplied layout including the 22° print rotation of D/E. Each selected blade plate already contains four B10 ribs.
+
+### Fit both straight NiTi rods
+
+Use the [rod card](../Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) and [numbered size table](../Physical%20Test%20Suzhou/README.md#rod-fit). Leave the register on HOLD until the corresponding checks are complete. Record actual results in a working copy.
+
+1. **Measure M5-R and M6-R.** Each body takes one separate bare NT05 rod, nominal Ø1.80 × 96 mm. Measure length and two perpendicular diameters at each end and the middle, clear of the chamfers. Record the 14 readings on Rods B4:H5 and the two stock decisions in M4:M5. Stop on uncertain stock, bow or burrs.
+2. **Print C8-T01 first.** Keep 01/02 as Ø1.85 controls. Start with N2 (05/06, Ø2.00). If smooth, try N1 (03/04, Ø1.95). If tight, try N3 (07/08, Ø2.05). Try both rods in both directions. Use the smallest common pair that slides without force, scraping or noticeable play. Remove and refit each selected sample 20 times. Reject whitening, cracks or worsening fit. Do not drill, hammer, grind or bond.
+3. **Check matching sections.** Record the two coupon results in Bench H (NIT003/004, 005/006 or 007/008). Enter the matching N in Select B5. Print the JT02 project in D6. Check 01/02 with M5-R and 03/04 with M6-R. Test each seat alone, then fixture each pair with the sleeves inward and outside faces 96 mm apart. Two 15 mm seats leave a 66 mm free span. Check for flush ends, free sliding and no forced bend. If only a pair binds, check alignment, warping and jig spacing before increasing the bore.
+4. **Select the disk plates.** Log the paired result against NIT009, NIT010 or NIT011 for N1, N2 or N3 respectively. Wait for **Print disks** in Select E6. Use only PL08 and PL11 with the same N as shown in C5 and D5. On a C7 retrofit with sound B12 rings, retain 01 and 02 at the original coordinates, disable 03–06 and reslice. No new hardware is required.
+5. **Repeat on the four full disks.** Check J0421, J0422, J0680 and J0681 before assembly and repeat the paired fit. If any test fails, restore HOLD and keep the samples. Neither the rod fit nor J0985 axial retention has been verified in hardware.
 
 <a id="print-and-measure-p01"></a>
 <a id="m5-c6-inner-guides"></a>
@@ -80,14 +90,14 @@ For each M body prepare four K blades, four B10s, four B12 rings, four split pai
 1. Fixture rings 03–06 at the centres above. Set A/B seams at −12 and +12 mm and D/E at −24 and +24 mm. A and D face the base side. Invert B and E about X so the grooves meet. Insert the narrow ends of four temporary S paddles per station from the rim, one at each arm. The handle hole stays outside. The 16 paddles from PL16-01 through PL16-16 keep each seam open by 1.6 mm total.
 2. Centre four pins on each K blade. Slide blades 01 and 03 inward at −22.5° and 157.5°, then 02 and 04 at 67.5° and 247.5°. Support every pin end. Insert B10 blades 05 and 07 at 22.5° and 202.5°, then 06 and 08 at 112.5° and 292.5°.
 3. Withdraw and count **all 16 paddles**. Confirm both ends of all 16 pins lie in their seats. Close the seams evenly by hand. Use eight M2 × 6 socket head screws and plain nuts at each station. Face the screw heads toward the nearer open end. Use V to hold the nuts and the outer windows to reach the inner heads. W is for inner trials only. Take up opposite pairs lightly. Do not use a screw to close a blocked seat.
-4. Fit the two disks last, B06/B07 on M5 or B08/B09 on M6. Trial the separate rod and straight Ø2 mm lines. Gauge both B and C rows on M5 and only C on M6. Leave M6's shared 24 mm guide row empty. Check the anchors and returns at the distal face.
+4. Fit the two matching N disks last, B06/B07 on M5 or B08/B09 on M6. Recheck the bare rod through both seated disks. Check flush ends and free removal before adding straight Ø2 mm lines. Gauge both B and C rows on M5 and only C on M6. Leave M6's shared 24 mm guide row empty. Check the anchors and returns at the distal face.
 5. To dismantle, unload and remove lines, rod and disks. Loosen the halves, restore the 16 paddles, support the pins, remove B10 first and then withdraw the pinned blades radially. Reuse the tools only after inspection.
 
 ### Close the module and decide whether to continue
 
 Measure the 96 mm face span at four points and record actual values, part ID, gauge resolution, pressure-free seating, play and damage. Check the intended straight passages, tool removal and repeatable disassembly. Stop for an unseated shoulder, blocked line, trapped tool, free pin, split web, whitening or binding. A passing fit permits only the next unloaded specimen.
 
-**Trial all seven interfaces without locking them.** Use the table on page 33 of the [print guide](../Physical%20Test%20Suzhou/Print_Guide.pdf). Repeat the fit on every real face. C7-T03 adds fastener sections at U4/M5 (01/02), M5/M6 (03/04) and M6/head (05/06). Rotate each odd piece 180° about X so the original bed faces meet. Put the screw head on 01, 03 and 06 respectively. Try two H05 sets at a time and record the measured engagement and tool access. Do this before threading.
+**Trial all seven interfaces without locking them.** Use the table on page 41 of the [print guide](../Physical%20Test%20Suzhou/Print_Guide.pdf). Repeat the fit on every real face. C7-T03 checks off-axis fastener sections at U4/M5 (01/02), M5/M6 (03/04) and M6/head (05/06). Rotate each odd piece 180° about X so the original bed faces meet. Put the screw head on 01, 03 and 06 respectively. Try two H05 sets at a time and record the measured engagement and tool access. Do this before threading.
 
 The [new M seat relief](../Physical%20Test%20Suzhou/Reference/Checks/seats.json) clears the nominal screw-head and nut envelopes. Alignment, engagement, real contact, stack torque and strength still require testing. Never force Ø2 dowels into Ø1.90 pilots. Record every check in the [connection register](../Physical%20Test%20Suzhou/Reference/Lists/Connection_checks.csv). No bonding, powered motion, 500 g loading or tank use follows from this fit screen. See the [engineering evidence](../Physical%20Test%20Suzhou/Reference/README.md).
 

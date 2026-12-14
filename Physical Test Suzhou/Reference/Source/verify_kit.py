@@ -19,14 +19,15 @@ def unique(k,col,n):
     assert len(rr)==len(set(r[col]for r in rr))==n,k
     return {r[col]:r for r in rr}
 manifest=root/'SHA256SUMS.txt'
+assert manifest.is_file()
 if manifest.is_file():
     for line in manifest.read_text().splitlines():
         h,f=line.split('  ',1)
         assert sha(root/f)==h,f
-beds=unique('Plate_runs','plate',25)
-parts=unique('Part_index','part_id',223)
-trials={i for i,r in parts.items()if r['scope']=='Trial only'}
-assert len(trials)==55
+beds=unique('Plate_runs','plate',32)
+parts=unique('Part_index','part_id',279)
+trials={i for i,r in parts.items()if r['module']=='Test'}
+assert len(trials)==87
 assert set((root/'Projects').rglob('*.3mf'))=={root/r['project']for r in beds.values()}
 regs=read('plates')
 assert set(beds)==set(regs)
@@ -49,62 +50,67 @@ for bed,p in beds.items():
         assert (ref/'STL'/o['STL']).is_file()and o['project']==f.name and o['path']==p['project']
         assert i['max_vertex_error_mm']<1e-4
 assert {r['STL']for r in parts.values()}==set(f.name for f in (ref/'STL').glob('*.stl'))
-assert len({r['STL']for r in parts.values()})==49
-options=unique('Size_decisions','option_ID',12)
-witnesses=unique('Trial_checks','test_ID',100)
-assert {v for r in witnesses.values()for v in r['printed_parts'].split(' / ')}==trials
+assert len({r['STL']for r in parts.values()})==69
+
+unique('Size_decisions','option_ID',15)
+witnesses=unique('Trial_checks','test_ID',111)
+covered=set()
+for witness in witnesses.values():
+    for part in witness['printed_parts'].split(' / '):
+        for n in ['N1','N2','N3']:
+            prefix,nums=part.replace('N*',n).rsplit('-',1)
+            covered.update(prefix+'-'+num for num in nums.split('/'))
+assert covered==trials
 places=unique('Installed_116','slot',116)
 pins=unique('Pin_fit','pin',32)
 hard=unique('Hardware_positions','position',300)
-assert Counter(i['scope']for i in hard.values())=={'Unloaded trial':242,'HOLD':58}
-unique('Trial_bags','ID',29)
+unique('Trial_bags','ID',31)
 unique('Line_gauges','gauge_id',12)
-links=unique('Connection_checks','check',988)
-for r in [*hard.values(),*links.values()]:
-    txt=' '.join(r.values())
-    assert not re.search(r'PL(?:09|12)-',txt)
-    for uid in re.findall(r'PL\d\d(?:K\d)?-\d\d',txt):
-        assert uid in parts,uid
-assert len(rows('U_Joint_Checks'))==12
-allmaps=read('placement')
-active=set()
-for n,b in enumerate(('124','128','132'),1):
-    k=f'K{n}'
-    choice=options['SEL-'+k]
-    assert parts[choice['first_check']]['part']=='Q'+str(n)
-    for vid in choice['confirm'].split(' / '):
-        assert parts[vid]['part']==k and b in parts[vid]['STL']
-    pair={choice['M5_or_group'],choice['M6_or_scope']}
-    assert pair=={'PL09'+k,'PL12'+k}
-    queue={t for t,r in beds.items()if r['scope']in ('Common','Reusable','Fit only')}|pair
-    printed={i for i,r in parts.items()if r['plate']in queue}
-    col=k+'_'+b
-    ids={r[col]for r in places.values()}
-    assert len(queue)==14 and len(printed)==136 and len(ids)==116
-    assert ids=={i for i in printed if parts[i]['module']not in ('Tools','Ends')}
-    assert Counter(parts[i]['module']for i in ids)=={'U1':18,'U2':18,'U3':18,'U4':18,'M5':22,'M6':22}
-    active.update(ids)
-    for rec in places.values():
-        i=rec[col]
-        assert parts[i]['STL']==rec[k+'_STL']==allmaps[i]['STL']
-        assert parts[i]['module']==rec['module']==allmaps[i]['module']
-    for bed in pair:
-        for x in range(1,9):
-            rec=parts[bed+'-%02d'%x]
-            assert (rec['part']==k and b in rec['STL']) if x<5 else rec['part']=='B10'
-    assert all(count==4 for count in Counter(v[col]for v in pins.values()).values())
-    for i,v in pins.items():
-        assert i in hard and hard[i]['sku']=='H04' and v[col] in hard[i]['mate_or_options']
-        assert v[col] in ids and v['base_half'] in ids and v['head_half'] in ids
-        assert parts[v['base_half']]['part']+parts[v['head_half']]['part']==('DE'if abs(int(v['Z_mm']))==24 else 'AB')
-    print(k,'+'.join(sorted(pair)),len(queue),'plates',len(printed),'prints',len(ids),'installed')
-assert set(allmaps)==active and len(active)==148
-checks=read('Final_fit')
-assert all(not r['hits']and r['max_overlap_mm3']<1e-4 for r in checks.values())
-assert sum(r['pairs']for r in checks.values())==40228
-assert len(read('U_pair_slice'))==24
-for t in ('PL10','PL13','PL14','PL15'):
-    tracks=sum(read('Toolpaths/neck_'+t).values(),[])
-    assert len(tracks)==240 and all(r['tracks_merged_002']==1 for r in tracks)
-    assert min(u[0]for g in read('Toolpaths/pinends_'+t).values()for u in g)>.12
-print('OK. 25 projects, 223 objects, 55 separate test pieces, 32 pivots, 300 hardware positions.')
+unique('Connection_checks','check',988)
+maps=read('placement')
+all_ids=set()
+def seconds(t):
+    h,m,s=map(int,t.split(':'))
+    return h*3600+m*60+s
+def totals(order,run,group):
+    assert len(order)==int(run[group+'_plates'])==len(set(order))
+    assert sum(int(beds[b]['count']) for b in order)==int(run[group+'_parts'])
+    assert abs(sum(float(beds[b]['grams']) for b in order)-float(run[group+'_g']))<.001
+    assert sum(seconds(beds[b]['hh_mm_ss']) for b in order)==seconds(run[group+'_hh_mm_ss'])
+cases=rows('Run_options')
+assert len(cases)==9 and {r['N']+r['K'] for r in cases}=={'N%dK%d'%(n,k) for n in (1,2,3) for k in (1,2,3)}
+for run in cases:
+    n,k=run['N'],run['K']
+    order=[run['order_%02d'%i] for i in range(1,23)]
+    assert order[:8]==['C8-T01','C7-T01','C7-T02','PL03','JT01','JT02'+n,'JT03','C7-T03']
+    assert order[8:]==['PL04','PL05','PL06','PL07','PL16','PL08'+n,'PL09'+k,'PL15','PL10','PL11'+n,'PL12'+k,'PL13','PL14','PL17']
+    totals(order[:8],run,'trial')
+    totals(order[8:],run,'build')
+    totals(order,run,'all')
+    ids={i for i,v in parts.items() if v['plate'] in order}
+    assert len(ids)==199 and len(ids & trials)==63
+    fitted={i for i in ids if parts[i]['module'] not in ('Test','Tools','Ends')}
+    assert Counter(parts[i]['module'] for i in fitted)=={'U1':18,'U2':18,'U3':18,'U4':18,'M5':22,'M6':22}
+    slots=set()
+    for row in places.values():
+        col=(k if row['choice_1'].startswith(('PL09','PL12')) else n)[1]
+        uid=row['choice_'+col]
+        assert parts[uid]['STL']==row['STL_'+col]==maps[uid]['STL']
+        assert parts[uid]['module']==row['module']==maps[uid]['module']
+        slots.add(uid)
+    assert slots==fitted
+    all_ids.update(slots)
+    for pin,row in pins.items():
+        assert hard[pin]['sku']=='H04'
+        assert row[{'K1':'K1_124','K2':'K2_128','K3':'K3_132'}[k]] in fitted
+        assert {row['base_half'],row['head_half']} <= fitted
+        assert parts[row['base_half']]['part']+parts[row['head_half']]['part']==('DE' if abs(int(row['Z_mm']))==24 else 'AB')
+assert set(maps)==all_ids and len(all_ids)==172
+straight,slide=read('M_straight_fit'),read('slide')
+assert set(straight)==set(slide) and len(straight)==18
+assert sum(r['pairs'] for r in straight.values())==105984
+assert all(not r['hits'] and r['max_overlap_mm3']<1e-4 for r in straight.values())
+assert all(r['lower_mesh_gap_mm']>0 and r['overlap_mm3']<1e-4 for r in slide.values())
+print('Verified 32 projects, 279 objects, nine queues and archived straight-fit data.')
+print('Each selection has 63 trial parts, 116 installed parts, 18 tools and two end samples.')
+print('File validation only. Rod measurements, retention and physical fit are open.')

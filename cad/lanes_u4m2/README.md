@@ -1,6 +1,6 @@
 # Lane-routed U4+M2 front
 
-> **14 December 2026 · Suzhou bench build.** Use the [current print kit](../../Physical%20Test%20Suzhou/README.md), [assembly sequence](../../docs/installation_guide.md#revision-b-split-body-build) and [all-module geometry](../../Physical%20Test%20Suzhou/Reference/README.md). Start with C7-T01 and the six remaining trial plates. All four U modules use M2 retainers and both M modules use four split guides each. The original 62-piece list covers the one-piece reference.
+> **14 December 2026 · Suzhou bench build.** Use the [current print kit](../../Physical%20Test%20Suzhou/README.md), [assembly sequence](../../docs/installation_guide.md#revision-b-split-body-build) and [all-module geometry](../../Physical%20Test%20Suzhou/Reference/README.md). Start with C8-T01 and the seven other selected trial plates. Check both rods on coupons and matching JT02 sections before releasing PL08 and PL11 for unloaded trials. All four U modules use M2 retainers and both M modules use four split guides each. The original 62-piece list covers the one-piece reference.
 
 For the **19 November 500 g prototype**, use the [current installation guide and parts list](../../docs/installation_guide.md). It identifies the 28 mm C-lane bodies, M5 retained seats, M6 bellmouth body and six fixed guides by file and station.
 
