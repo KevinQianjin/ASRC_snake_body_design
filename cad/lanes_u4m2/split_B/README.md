@@ -1,5 +1,7 @@
 # Revision B split U and M bodies
 
+**14 December 2026 · M5 C6 variant.** [C6 CAD, plates and results](../../../Physical%20Test%20Suzhou/07_M5_C6/README.md) · [Rebuild instructions](../../../Physical%20Test%20Suzhou/07_M5_C6/Source/README.md) · [Separate stack seating check](../../../Physical%20Test%20Suzhou/05_Records/Face_hardware/README.md). C6 retains the disks, rings and plain B10s. It replaces the four B11 blades and both inner guides. The P07 sequence below is the older baseline.
+
 [Physical Test Suzhou](../../../Physical%20Test%20Suzhou/README.md) · [Step-by-step installation](../../../docs/installation_guide.md#revision-b-split-body-build)
 
 This is a dry-fit prototype for the 96 mm U and M modules. Use the [plate and position index](../../../Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv) to find a serial, source STL, 3MF and installed location. Start with [P01](../../../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf), then [P02](../../../Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf). The one-piece bodies, rod simulations, trial records and historical parts list are unchanged.

@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M5 C6 | Dowel guide assembly</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f5;color:#112f43;font-family:system-ui,"DejaVu Sans",sans-serif;line-height:1.55}main{max-width:1200px;margin:auto;padding:2vh 24px 22px}
+header,.row,nav,.key,.choices{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}header{padding:3px 0 15px}
+strong{font-size:21px}small{font-size:13px;color:#496478}em{font-style:normal;letter-spacing:.08em;font-size:13px;color:#08675e;background:#dceee8;padding:6px 10px;border-radius:5px}
+section{border-radius:16px;background:white;overflow:hidden;border:1px solid #d5e1e1;box-shadow:0 8px 22px #16344008}
+nav,.choices,.key{justify-content:flex-start}nav{gap:3px;background:#e5eeee;border-radius:9px;padding:3px}
+button,select{font:inherit;font-size:15px;cursor:pointer;border:0;padding:8px 14px;color:#294963;background:transparent;border-radius:6px}
+button[aria-pressed=true],button#play{background:#10374c;color:white}
+button:hover{box-shadow:inset 0 0 0 1.5px #219283}label{font-size:14px;display:inline-flex;align-items:center;gap:3px}
+input{accent-color:#0e7268}select{border:1px solid #ccdbdb;padding:6px 7px}
+canvas{width:100%;height:clamp(370px,58vh,730px);display:block;touch-action:none;cursor:grab;background:radial-gradient(circle at 48% 38%,#fff,#edf3f6)}
+canvas:active{cursor:grabbing}.bar{display:grid;grid-template-columns:auto 1fr 45px;gap:20px;align-items:center}
+#slider{width:100%}output{font-variant-numeric:tabular-nums;text-align:right;font-weight:650}#cap{margin-top:9px;font-size:16px}
+.panel{padding:16px 24px}.top{padding:13px 20px}.key{padding:10px 20px;background:#fafcfc;font-size:13px;border-block:1px solid #e6ebec;color:#42596b}
+i{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:6px}footer{padding:11px 3px;line-height:1.6}#error{display:none;color:#904209;background:#fff2dd;padding:12px}
+@media(max-width:770px){main{padding:12px 9px}button,select{font-size:14px;padding:7px 9px}.top,.panel,.key{padding:10px 12px}.bar{gap:8px}canvas{height:45vh;min-height:330px}strong{font-size:17px}.key{gap:6px 12px}#cap{font-size:14px}.choices{gap:6px}nav{flex:1}nav button{flex:1;white-space:nowrap}em,small{font-size:12px}}
+</style>
+<main><header><strong>ASRC / M5 split guide</strong><em>C6 Unloaded bench trial</em></header>
+<section><div class="row top"><nav><button onclick="modeSet(0)">Coupon</button><button onclick="modeSet(1)">Pin seat</button><button onclick="modeSet(2)">M5 assembly</button></nav>
+<div class="choices"><label><input id="metal" type=checkbox checked>Screws and nuts</label><label id="lbl"><input id="covers" type=checkbox checked>End disks</label>
+<select aria-label="Blade variant" id="variant"><option value="F2">F2 · 1.18</option><option value="F3">F3 · 1.24</option></select>
+<button onclick="resetCam()">Reset view</button></div></div>
+<div id="error">WebGL 2 is unavailable. Open this file in a WebGL 2 browser or use the illustrated bench guide.</div>
+<canvas id="scene" aria-label="Drag to rotate. Scroll or pinch to zoom."></canvas>
+<div class="key"><span><i style="background:#175989"></i>A lower</span><span><i style="background:#099588"></i>B upper</span><span><i style="background:#d65530"></i>Coupon or blade</span><span><i style="background:#ef992d"></i>Ø1 × 6 pin</span><span><i style="background:#af6d2a"></i>Temporary spacer</span><small>Drag to orbit · Pinch or scroll to zoom</small></div>
+<div class="panel"><div class="bar"><button id="play">Play assembly</button><input type=range id="slider" min=0 max=100 step=.2 value=0 aria-label="Assembly progress"><output id="percentage"></output></div>
+<div id="cap"></div></div></section>
+<footer><small>Use the 3MF files for printing. This simplified viewer shows Q2, exaggerated separation and a cropped pin seat. The full view omits outer guides and thread engagement. Unload, remove lines and open the end disks before disassembly.</small></footer>
+</main>
+<script>
+const D=__DATA__;
+const $=s=>document.getElementById(s),canvas=$('scene'),gl=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
+if(!gl){$('error').style.display='block';throw Error('WebGL2 required')}
+const vs=`#version 300 es
+in vec3 vert;uniform mat4 model;uniform mat3 camera;uniform vec2 aspect;uniform vec3 aim;
+out vec3 V;out vec3 world;
+void main(){
+ world=(model*vec4(vert,1.)).xyz;V=camera*(world-aim);gl_Position=vec4(V.xy*aspect,-V.z/190.,1.);
+}`;
+const fs=`#version 300 es
+precision highp float;
+in vec3 V;in vec3 world;uniform vec3 base;uniform float gloss;uniform float crop;out vec4 result;
+void main(){
+ vec3 n=normalize(cross(dFdx(V),dFdy(V)));
+ if(crop>0.&&distance(world.xy,vec2(17.765,-7.359))>crop)discard;
+ vec3 sun=normalize(vec3(-.42,.65,.72));
+ float edge=pow(1.-abs(n.z),3.);
+ float lit=.48+.48*max(dot(n,sun),0.)+.14*max(dot(n,normalize(vec3(.7,-.2,.5))),0.)+.07*n.y;
+ float spec=pow(max(dot(n,normalize(vec3(-.36,.51,1.))),0.),29.);
+ vec3 c=base*lit+(.035+.32*gloss)*spec+.095*edge;
+ c+=gloss*.20*pow(abs(n.x),7.);
+ result=vec4(c,1.);
+}`;
+const prog=gl.createProgram()
+for(const [kind,src] of [[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){
+ let s=gl.createShader(kind);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(prog,s)}
+gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);
+const L=k=>gl.getUniformLocation(prog,k),locs=Object.fromEntries('model camera aim aspect base gloss crop'.split(' ').map(k=>[k,L(k)])),meshes={};
+function data(s,t){let b=atob(s),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return new t(a.buffer)}
+for(let [k,[v,f,c]] of Object.entries(D.parts)){
+ let vao=gl.createVertexArray();gl.bindVertexArray(vao);let attrib=gl.getAttribLocation(prog,'vert')
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,data(v,Float32Array),gl.STATIC_DRAW);gl.enableVertexAttribArray(attrib);gl.vertexAttribPointer(attrib,3,gl.FLOAT,false,0,0)
+ let idx=data(f,Uint32Array);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,idx,gl.STATIC_DRAW)
+ meshes[k]={vao,n:idx.length,color:c.map(a=>a/255)}
+}
+function put(k,T,x=0,y=0,z=0){
+ if(!$('metal').checked&&(k=='nut'||k=='screw'))return;
+ let a=T.slice();a[12]+=x;a[13]+=y;a[14]+=z;
+ let b=meshes[k];gl.uniformMatrix4fv(locs.model,false,a);gl.uniform3fv(locs.base,b.color);gl.uniform1f(locs.gloss,['screw','pin','rod','nut'].includes(k)?1:0);gl.bindVertexArray(b.vao);gl.drawElements(gl.TRIANGLES,b.n,gl.UNSIGNED_INT,0)
+}
+let theta,phi,scale,mode=0,playing=false,last=0,reset=false;
+function resetCam(){[theta,phi,scale]=[[-1.16,.65,37],[-1.02,.43,14],[-1.23,.30,71]][mode];paint()}
+function modeSet(m){
+ mode=m;stop();$('slider').value=[33,66,40][mode]
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i==mode))
+ for(let k of ['variant','lbl'])$(k).style.display=mode==2?'':'none'
+ resetCam()
+}
+const step=(t,a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)))
+function paint(){
+ let w=canvas.clientWidth,h=canvas.clientHeight,ratio=Math.min(2,devicePixelRatio)
+ if(canvas.width!=Math.round(w*ratio)||canvas.height!=Math.round(h*ratio)){canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio)}
+ gl.viewport(0,0,canvas.width,canvas.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ let a=Math.cos(theta),b=Math.sin(theta),c=Math.cos(phi),d=Math.sin(phi)
+ gl.uniformMatrix3fv(locs.camera,false,[-b,-d*a,c*a,a,-d*b,c*b,0,c,d])
+ gl.uniform3fv(locs.aim,mode==1?[17.765,-7.359,0]:[0,0,0]);gl.uniform2f(locs.aspect,Math.min(1,h/w)/scale,Math.min(1,w/h)/scale);gl.uniform1f(locs.crop,mode==1?11.5:0)
+ let t=Number($('slider').value);$('percentage').textContent=Math.round(t)+'%'
+ if(mode<2){
+  let gap=(mode?6:9)*(1-step(t,18,78)),out=10*(1-step(t,0,22)),loose=(mode?6:9)*(1-step(t,72,100))
+  for(let [name,k,T]of D.whole){
+    if(!name.startsWith('P'))continue
+    if(k=='A'||k=='B')put(k,T,0,0,-12+(k=='A'?-gap:gap))
+    if(name=='Pp0')put(k,T,out*.383,out*.924,-12)
+    if((k=='screw'||k=='nut')&&Number(name.slice(2))<2)put(k,T,0,0,-12+(k=='screw'?1:-1)*(gap+loose))
+  }
+  put('Q2',D.trial)
+  $('cap').textContent=t<22?'01 Slide the smooth pin through Q2. Centre it without force.':t<78?'02 Seat both ends in the open grooves of A. Turn B over so the grooves face each other.':'03 Support the coupon. Align both pin ends and bring the two M2 pairs just into contact. Check for binding.'
+ }else{
+  let gap=.8*(1-step(t,68,81)),sout=21*step(t,53,67)
+  if(t<67)for(let T of D.spacers)for(let z of [-12,12])put('S',T,T[0]*sout,T[1]*sout,z)
+  for(let [name,k,T] of D.whole){
+   if(k=='F2')k=$('variant').value
+   if(k=='rope'||k=='rod'){if(t>=99)put(k,T);continue}
+   if(k=='B06'||k=='B07'){if($('covers').checked&&t>=81)put(k,T,0,0,(k=='B06'?-1:1)*14*(1-step(t,81,98)));continue}
+   if(k=='B12'){put(k,T);continue}
+   if(k=='A'||k=='B'){put(k,T,0,0,k=='A'?-gap:gap);continue}
+   if(k=='screw'||k=='nut'){put(k,T,0,0,(name[0]=='N'?-1:1)*(k=='nut'?-gap:gap));continue}
+   let n=k=='pin'?Number(name[2])*2:Number(name.slice(5))-1
+   let angle=(-22.5+45*n)*Math.PI/180
+   let dist=23*(1-(n%2?step(t,27,51):step(t,0,26)))
+   put(k,T,dist*Math.cos(angle),dist*Math.sin(angle),0)
+  }
+  $('cap').textContent=t<27?'01 Hold the guides open with the spacers. Centre two pins in each pin-seat blade and slide the blades radially inward.':t<52?'02 Alternate the four original plain B10 blades between the pinned blades.':t<68?'03 Support all parts. Pull the eight brown spacers outwards and count them.':t<81?'04 Check every pin end. Close both halves evenly by hand. Stop if they resist.':'05 Check the nuts and fit the end disks. The straight lines and rod at the end are references. Outer stations are omitted.'
+ }
+}
+function stop(){playing=false;$('play').textContent='Play assembly'}
+function tick(now){if(!playing)return;let p=Math.min(100,+$('slider').value+Math.min(.6,(now-last)/(mode==2?160:100)));last=now;$('slider').value=p;paint();if(p>=99.9)stop();else requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(playing)return stop();playing=true;$('play').textContent='Pause';$('slider').value=0;last=performance.now();requestAnimationFrame(tick)}
+$('slider').oninput=()=>{stop();paint()};for(let k of ['covers','metal','variant'])$(k).onchange=paint;
+const fingers=new Map();const length=()=>{let [a,b]=fingers.values();return Math.hypot(b[0]-a[0],b[1]-a[1])}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY])}
+canvas.onpointerup=canvas.onpointercancel=e=>fingers.delete(e.pointerId)
+canvas.onpointermove=e=>{let old=fingers.get(e.pointerId);if(!old)return;let was=fingers.size==2?length():0;fingers.set(e.pointerId,[e.clientX,e.clientY]);if(was)scale=Math.min(160,Math.max(3,scale*was/Math.max(.01,length())));else{theta-=(e.clientX-old[0])*.009;phi=Math.max(-1.565,Math.min(1.565,phi+(e.clientY-old[1])*.009))}paint()}
+canvas.onwheel=e=>{e.preventDefault();scale=Math.min(160,Math.max(3,scale*Math.exp(e.deltaY*.001)));paint()}
+window.addEventListener('resize',paint)
+modeSet(0)
+</script></html>

@@ -1,0 +1,57 @@
+{
+  "version": "Bambu Studio 02.08.02.61 on Linux",
+  "printer": "A1 mini 0.4 mm stainless steel nozzle",
+  "plate": "Textured PEI Plate",
+  "purpose": "Unfilled eSUN PA12 custom test profiles. Slicer estimates only. No print or physical validation.",
+  "projects": {
+    "01-General-Comb.3mf": {
+      "sha256": "09a98c83b1a60d5125ad0f7d8e97f725ea41ce5ba4f31be0e3a8550eb300cfc5",
+      "objects": 1,
+      "layers": 33,
+      "layer_1_objects": 1,
+      "total_estimate": "23m 10s",
+      "mass_g": 1.23,
+      "support_feature_count": 0,
+      "slicer_warning": false,
+      "temperature_C": {
+        "nozzle": 280,
+        "bed": 80
+      },
+      "arm_check": {
+        "plane_x_mm": 98,
+        "layer": 17,
+        "height_mm": 2.12,
+        "arm_width_mm": [
+          1.6,
+          2.0,
+          2.4
+        ],
+        "extrusion_paths": [
+          4,
+          5,
+          6
+        ],
+        "note": "Linear positive extrusion crossings at the middle of the arms. This does not measure fusion."
+      }
+    },
+    "02-C6-C01.3mf": {
+      "sha256": "1246c78e3467ba56925b12660f5c0ac575f451b7422b63411b0987203c7cc919",
+      "objects": 14,
+      "layers": 29,
+      "layer_1_objects": 14,
+      "total_estimate": "1h 54m 52s",
+      "mass_g": 6.2,
+      "support_feature_count": 0,
+      "slicer_warning": false,
+      "temperature_C": {
+        "nozzle": 280,
+        "bed": 80
+      },
+      "layout": {
+        "source": "07_M5_C6/Plates/C01_Trial_plus_first_AB.3mf",
+        "max_bounding_box_delta_mm": 6.103515630684342e-06,
+        "reference": "07_M5_C6/Checks/plates.json"
+      }
+    }
+  }
+}

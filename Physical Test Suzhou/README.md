@@ -1,6 +1,16 @@
 # Physical Test Suzhou
 
-**13 December 2026 · Revision B · Unloaded U1–U4 and M5–M6 trials**
+**14 December 2026 · Latest bench trials**
+
+[Download M5 C6 and PA12](Downloads/ASRC_C6_PA12.zip?raw=true) · [Five-page guide](C6_PA12_Guide.pdf) · [Hardware order](05_Records/Face_hardware/README.md) · [Bambu presets only](Downloads/PA12_Presets.zip?raw=true) · [Screenshots and projects](08_PA12/README.md)
+
+For the [new two-piece M5 guides](07_M5_C6/README.md), keep P06 and four plain B10 blades. Skip the old B11, P07 and P11. Use **C01 → one of C02 or C03** after a hand-fit check. If all four B10s are missing, add C10. C01-07 through C01-14 are [temporary spacers](07_M5_C6/Views/S_paddle.png). Remove all eight before closing. For C6 do not use the old 0.60 mm pin test as an acceptance criterion. The standard pins are Ø1 × 6 mm. [Assembly and checks](../docs/installation_guide.md#m5-c6-inner-guides)
+
+For U1, P04 and T01/T08 remain separate choices. The stack screws have an independent [M-disk seating warning](05_Records/Face_hardware/README.md#defer-the-seven-stack-joints). Do not extrapolate bench results to a loaded robot.
+
+## Revision B baseline
+
+**13 December 2026 · Original U1–U4 and M5–M6 queues.** The downloads, offline selector, counts and P07 instructions below preserve the earlier M5. Apply the C6 substitution above when building the newer guides.
 
 Extract the complete folder. Open [00_START_HERE.html](00_START_HERE.html) in a browser and choose **A** or **B** for U1. Select a plate for its exact file, part numbers and installation notes. The offline viewer rotates and separates the six bodies. It uses simplified display meshes. Use the numbered 3MF or matching STL for printing.
 
@@ -8,7 +18,7 @@ Extract the complete folder. Open [00_START_HERE.html](00_START_HERE.html) in a 
 
 ## Downloads
 
-**[Download all six modules, both options and the offline viewer](Downloads/ASRC_B_All_Print.zip?raw=true)** · [Start with P01 and P02](Downloads/ASRC_B_Start_P01_P02.zip?raw=true) · [CAD and source snapshot](Downloads/ASRC_B_CAD_Models.zip?raw=true)
+**[Download the six-module baseline, both options and the original offline viewer](Downloads/ASRC_B_All_Print.zip?raw=true)** · [Start with P01 and P02](Downloads/ASRC_B_Start_P01_P02.zip?raw=true) · [CAD and source snapshot](Downloads/ASRC_B_CAD_Models.zip?raw=true)
 
 For a smaller transfer choose [A plates only](Downloads/ASRC_Queue_A.zip?raw=true) or [B plates only](Downloads/ASRC_Queue_B.zip?raw=true). Each of these includes the three workshop PDFs, workbook and applicable queue. Open the full archive for replacement STLs, interactive views and engineering records.
 
@@ -71,4 +81,4 @@ Each 3MF already contains all copies for that plate. Its object IDs match the [1
 - [Assembly coordinates](05_Records/assembly.json) · [Plate coordinates](05_Records/beds.json) · [STL manifest](05_Records/parts.json) · [STEP comparison](05_Records/step_check.json) · [M2 and NiTi comparisons](05_Records/M2/step_check.json) · [Reference solids](06_CAD/STEP_reference/) · [Assembled and exploded models](06_CAD/Models/). U1 A, U2 and U3 share the standard U STEP geometry. Each has its own GLB with the correct plate IDs. T08 includes metal references in the GLB. STEP and viewer data are for reference. Print from the STL or matching 3MF.
 - The base split geometry comes from [6e7d149](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/6e7d14946eca6aa9f3e50d229d098fb4f2687d2e). The U1 update starts from [e295892](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/e2958920cf932c1bb19d943811151b6300e4ca56). [File checksums](SHA256SUMS.txt) exclude the manifest itself.
 
-**Unloaded bench trials only.** No physical samples, guide installation, permanent bonding, strength, fatigue, 500 g payload or powered motion have been qualified by these checks.
+**Unloaded bench trials only.** The P01 print issue motivated the C6 trial. Guide installation, permanent bonding, strength, fatigue, 500 g payload and powered motion remain unqualified.

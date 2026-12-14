@@ -1,6 +1,6 @@
 # U4+M2 prototype installation guide
 
-**Choose the build before ordering parts.** For separate disks, rings and folded blades, start with [Revision B for Physical Test Suzhou](#revision-b-split-body-build). Use [P01](../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) for fit samples and [P02](../Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true) for the first complete U2.
+**Choose the build before ordering parts.** For the 14 December trial see [M5 C6](#m5-c6-inner-guides) and the [stock hardware list and stack warning](../Physical%20Test%20Suzhou/05_Records/Face_hardware/README.md). For separate disks, rings and folded blades, start with [Revision B for Physical Test Suzhou](#revision-b-split-body-build). Use [P01](../Physical%20Test%20Suzhou/01_Plates/P01_Fit_U_M_8.3mf?raw=true) for fit samples and [P02](../Physical%20Test%20Suzhou/01_Plates/P02_U2_10.3mf?raw=true) for the first complete U2.
 
 The [one-piece reference](#full-front-print-list) covers the 500 g inspection front simulated on 19 November 2026. Its M5 coupon and M6 guide trial follow the [original bench plan](#first-test-parts). The P3 measurement log in that study contains zero specimen rows. Print tolerances, joint strength, friction and fatigue remain open. [Full-cycle engineering report](../reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Hardware validation plan](500g_validation_plan.md)
 
@@ -27,6 +27,18 @@ For the current M6 fit trial, use the 0.25 mm sockets at −12 and +12 mm. The n
 **Physical Test Suzhou · 13 December 2026 · Unloaded dry fit.** Pick this route for separate disks, folded PA12 blades and slotted rings. Begin with the [P01 and P02 starter kit](../Physical%20Test%20Suzhou/Downloads/ASRC_B_Start_P01_P02.zip?raw=true). The new feet change the flexible span, mass and load path. No loaded motion, bond strength or fatigue result has been established for this revision.
 
 [All six modules and offline viewer](../Physical%20Test%20Suzhou/Downloads/ASRC_B_All_Print.zip?raw=true) · [U1 comparison and sections](../Physical%20Test%20Suzhou/00_U1_Guide_TC.pdf) · [Workbook](../Physical%20Test%20Suzhou/ASRC_B_Print_List_TC.xlsx?raw=true) · [Plate and serial lookup](../Physical%20Test%20Suzhou/05_Records/Plate_index_EN.csv) · [19-page illustrated guide, Traditional Chinese](../Physical%20Test%20Suzhou/ASRC_B_Print_Guide_TC.pdf) · [Bag labels](../Physical%20Test%20Suzhou/ASRC_B_Bag_Labels_TC.pdf) · [Blank fit log](../Physical%20Test%20Suzhou/05_Records/First_fit_EN.csv)
+
+### M5 C6 inner guides
+
+**14 December 2026 · Unloaded only.** Use this substitution for the two M5 inner stations at ±12 mm. The following original Revision B plate list, P01-05 waist, P07 instructions and printed totals predate C6. Do not combine the two guide designs.
+
+[Guide and diagrams](../Physical%20Test%20Suzhou/C6_PA12_Guide.pdf) · [Plate files and decision sequence](../Physical%20Test%20Suzhou/07_M5_C6/README.md) · [Stock hardware](../Physical%20Test%20Suzhou/05_Records/Face_hardware/README.md) · [PA12 trial](../Physical%20Test%20Suzhou/08_PA12/README.md) · [Measurement log](../Physical%20Test%20Suzhou/07_M5_C6/Test_log.csv)
+
+1. **Keep P06, four plain B10s and the original ring order.** Skip P07 and P11. C10 supplies four B10s if missing. Keep disks and rings removable throughout the trial. The outer M5 stations and M6 guide work remain on hold.
+2. **Test C01 once.** Use a single Ø1 × 6 mm smooth pin through the two-notch Q2. Place its ends in A, turn B over and fit two M2 × 6 mm socket screws and two M2 hex nuts. Try ten small unpowered reversals. Use C02 for a free, retained Q2. Select C03 only if Q2 binds and Q3 passes. Stop on looseness, pin escape, cracking or binding. Do not force the pin. Check all eight final bores separately.
+3. **Keep the guides open.** Fixture the rings. Position four [S paddles per station](../Physical%20Test%20Suzhou/07_M5_C6/Views/S_paddle.png), narrow end inward, between A and B. The large hole is for removal. Insert four pinned F2 or F3 blades at the original B11 angles, then the four B10s between them. Support the assembly and remove all eight paddles.
+4. **Close by hand.** Check every pin end before lightly seating the screws in opposing pairs. Fit the disks last. For removal, unload, remove the lines and disks, open the halves, replace the paddles and withdraw the plain blades first. No tightening torque, retention under load or powered use is qualified.
+5. **Keep the stack separate.** The new [section check](../Physical%20Test%20Suzhou/05_Records/Face_hardware/face_clearance.json) flags the M disk pads near the two module-joint seats. Defer the 14 reference M2 × 10 sets and corresponding dowels until the seating footprint is resolved. This issue is separate from the C6 clamps and U1 retainers.
 
 ### Choose the plates
 
@@ -146,7 +158,7 @@ The six bodies, two end plates, six fixed frames, 24 separate caps, eight forks,
 
 ## Materials and hardware
 
-Quantities below are installed quantities for one front. Add stock separately for trimming, test coupons or spares. The P3 fixture hardware is listed above.
+Quantities below are for the original one-piece front. For split builds, use the [Suzhou stock hardware list](../Physical%20Test%20Suzhou/05_Records/Face_hardware/README.md) and observe its separate stack hardware hold. Add stock separately for trimming, test coupons or spares. The P3 fixture hardware is listed above.
 
 | Buy or source | Quantity | Specification and use |
 |---|---:|---|

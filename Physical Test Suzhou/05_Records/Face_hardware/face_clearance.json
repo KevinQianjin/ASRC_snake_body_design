@@ -1,0 +1,208 @@
+{
+  "basis": "Split B disks at d7ba8cf. Two centred stack screws per face, x = 0.",
+  "units": "mm unless marked otherwise",
+  "nominal_bearing_plane_z_mm": 3.0,
+  "section_z_mm": 3.2,
+  "nominal_head_diameter_mm": 3.8,
+  "nominal_nut_across_flats_mm": 4.0,
+  "scope": "Ideal flat envelopes only. Negative clearance means overlap at this plane. No tool, thread, chamfer, offset, preload or physical fit verification.",
+  "versions": {
+    "numpy": "2.5.4",
+    "trimesh": "5.2.1",
+    "shapely": "2.2.0"
+  },
+  "disks": {
+    "B01": {
+      "file": "02_STL/B01_U_P.stl",
+      "sha256": "d01e1f68752a0a8d76f1c12bcb0a39d41483fa04a673a5f6d4692159209070ad",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 5.938835,
+          "head_radial_clearance_mm": 4.038835,
+          "nut_incircle_radial_clearance_mm": 3.938835,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 5.938835,
+          "head_radial_clearance_mm": 4.038835,
+          "nut_incircle_radial_clearance_mm": 3.938835,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        }
+      ]
+    },
+    "B02": {
+      "file": "02_STL/B02_U_D.stl",
+      "sha256": "f0f486a448f67838b5fd51f3ba9d9254b84785a35ed05fa9a0eaf315510e05d1",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 5.938835,
+          "head_radial_clearance_mm": 4.038835,
+          "nut_incircle_radial_clearance_mm": 3.938835,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 5.938835,
+          "head_radial_clearance_mm": 4.038835,
+          "nut_incircle_radial_clearance_mm": 3.938835,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        }
+      ]
+    },
+    "B03": {
+      "file": "02_STL/B03_U4_D_A.stl",
+      "sha256": "5d42f7f606d7061ef4a16010ebdd0caa7b6b69b630d4d65158083e5547da20ff",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 3.0,
+          "head_radial_clearance_mm": 1.1,
+          "nut_incircle_radial_clearance_mm": 1.0,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 3.0,
+          "head_radial_clearance_mm": 1.1,
+          "nut_incircle_radial_clearance_mm": 1.0,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        }
+      ]
+    },
+    "B06": {
+      "file": "02_STL/B06_M5_P.stl",
+      "sha256": "d0740e6539f1808467777d326c228eab5f185b47e146d47c4cbc9278ff433aa9",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        }
+      ]
+    },
+    "B07": {
+      "file": "02_STL/B07_M5_D_B.stl",
+      "sha256": "b31a78f479b42b86b5383e90e8f085f4bd6d1140942fd01df16f182f82cea239",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        }
+      ]
+    },
+    "B08": {
+      "file": "02_STL/B08_M6_P.stl",
+      "sha256": "e48cad07880d750b9f5252522288a80e820d10e192b67b9b8d9b2c9edc6cd89a",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        }
+      ]
+    },
+    "B09": {
+      "file": "02_STL/B09_M6_D_C.stl",
+      "sha256": "0023cfe9f4337f68453f918e239d45c5ba861499d76ee88f52402f0da554496e",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 1.883543,
+          "head_radial_clearance_mm": -0.016457,
+          "nut_incircle_radial_clearance_mm": -0.116457,
+          "head_section_overlap_mm2": 0.010954,
+          "nut_incircle_section_overlap_mm2": 0.210078
+        }
+      ]
+    },
+    "B19": {
+      "file": "03_Trials/STL/B19_U1_M2_disk.stl",
+      "sha256": "62c54c365c3d065350fe1d89d5789ca7f0adb5d7f1ec1924f4b586381a94420d",
+      "sites": [
+        {
+          "y_mm": -12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 4.330416,
+          "head_radial_clearance_mm": 2.430416,
+          "nut_incircle_radial_clearance_mm": 2.330416,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        },
+        {
+          "y_mm": 12.5,
+          "sampled_hole_radius_mm": 1.090589,
+          "axis_to_raised_material_mm": 4.330416,
+          "head_radial_clearance_mm": 2.430416,
+          "nut_incircle_radial_clearance_mm": 2.330416,
+          "head_section_overlap_mm2": 0.0,
+          "nut_incircle_section_overlap_mm2": 0.0
+        }
+      ]
+    }
+  }
+}
