@@ -16,7 +16,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
 
 **[Watch Reach the Unreachable · 60 s](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
 
-**[Physical Test Suzhou](#physical-test-suzhou)** · [Download the C8 print kit](Physical%20Test%20Suzhou/ASRC_B_C8_Print.zip?raw=true) · [First plate](Physical%20Test%20Suzhou/Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true) · [NiTi fit card](Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) · [Select sizes in Excel](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Print guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
+**[Physical Test Suzhou](#physical-test-suzhou)** · [Download the C9 N8 print kit](Physical%20Test%20Suzhou/ASRC_B_C9_N8_Print.zip?raw=true) · [First plate](Physical%20Test%20Suzhou/Projects/01_Test/00_NiTi_First/C9-N8_Socket_Pair_2.30mm.3mf?raw=true) · [NiTi fit card](Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) · [Fit register](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Print guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
 
 ## Contents
 
@@ -288,24 +288,22 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 
 ## Physical Test Suzhou
 
-**14 December 2026 · C8 · U1–U4 option B · M5 and M6 rod fit · Unloaded bench trials**
+**C9 · Final socket diameter Ø2.30 mm (N8) · U1–U4 option B · M5 and M6 unloaded trials**
 
-[**First plate C8-T01**](Physical%20Test%20Suzhou/Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf?raw=true) · [Rod measurement card](Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) · [Complete kit](Physical%20Test%20Suzhou/ASRC_B_C8_Print.zip?raw=true) · [41-page illustrated guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Build register](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Cut-out labels](Physical%20Test%20Suzhou/Part_labels.pdf)
+[**First plate C9-N8**](Physical%20Test%20Suzhou/Projects/01_Test/00_NiTi_First/C9-N8_Socket_Pair_2.30mm.3mf?raw=true) · [Rod measurement card](Physical%20Test%20Suzhou/NiTi_Fit_Card.pdf) · [Complete kit](Physical%20Test%20Suzhou/ASRC_B_C9_N8_Print.zip?raw=true) · [N8 socket update](Physical%20Test%20Suzhou/ASRC_N8_Sockets.zip?raw=true) · [Section drawing](Physical%20Test%20Suzhou/N8_Section.png) · [35-page illustrated guide](Physical%20Test%20Suzhou/Print_Guide.pdf) · [Build register](Physical%20Test%20Suzhou/Build_register.xlsx?raw=true) · [Cut-out labels](Physical%20Test%20Suzhou/Part_labels.pdf)
 
-**Print the eight small samples first** (6.31 g, about 1 h 54 min). The previous Ø1.85 mm bore has an estimated minimum free diameter of 1.786 mm across the four disks. The nominal rod is Ø1.80 mm. The new Ø2.00 mm candidate gives 1.935 mm in the [sliced paths](Physical%20Test%20Suzhou/Reference/Checks/bore_estimates.csv). The actual rods and printed fit still need measurement.
+Both M modules use the same PA12 centre bore, radius 1.15 mm. Keep one nominal Ø1.80 × 96 mm bare NiTi rod per M module. [The dimension record](Physical%20Test%20Suzhou/Reference/Checks/N8_decision.json) fixes the size independently of fit verification. Nominal radial clearance is 0.25 mm. Axial retention remains unverified (J0985).
 
-| Step | What to do | Decision |
+| Stage | Action | Record |
 |---|---|---|
-| 1 · Rods | [Measure both rods and test C8-T01](Physical%20Test%20Suzhou/README.md#rod-fit). Start with 05/06. | Choose the smallest shared smooth fit from N1 / N2 / N3 (Ø1.95 / 2.00 / 2.05 mm). Verify the matching JT02 sections before PL08 and PL11. |
-| 2 · Guides | [Check the Ø1 × 6 mm pins, both guide types and a four-hole blade](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build). | Choose K1 / K2 / K3 independently for PL09 and PL12. Leave both selections on HOLD until their respective checks pass. |
-| 3 · Six modules | [Print 8 trial plates with 63 parts and 14 build plates with 136 parts](Physical%20Test%20Suzhou/README.md#plate-sequence). | One selection uses 22 of 32 projects. Separate 116 body parts, 18 tools and two end samples. |
-| 4 · Assembly | [Check all seven interfaces](docs/installation_guide.md#revision-b-split-body-build) and [all eight M guide stations](Physical%20Test%20Suzhou/README.md#station-allocation). | Inspect every head recess, all 32 pin positions and both complete rod paths. Keep the stack unlocked. |
+| 1 · Rods | [Measure both rods and check two C9-N8 samples](Physical%20Test%20Suzhou/README.md#rod-fit). The pair costs an estimated 1.20 g and 31 min 56 s. | NIT012 and NIT013, then JT02N8 sections for M5 and M6 (NIT014 and NIT015). |
+| 2 · End disks | [PL08N8 for M5](Physical%20Test%20Suzhou/Projects/02_Build/03_Fixed_N/N8_2.30mm/PL08N8_M5_Disks_Rings_2.30mm.3mf?raw=true) and [PL11N8 for M6](Physical%20Test%20Suzhou/Projects/02_Build/03_Fixed_N/N8_2.30mm/PL11N8_M6_Disks_Rings_2.30mm.3mf?raw=true). Replace only 01 and 02 on each. Disable 03–06 and reslice if reusing sound B12 rings. | J0421, J0422, J0680 and J0681. Recheck both pairs and record actual end offsets and play. |
+| 3 · Guides | [Test the Ø1 × 6 pins in both guide types and the four-hole witness](Physical%20Test%20Suzhou/README.md#select-one-size-for-the-full-build). | Choose one passing K for PL09 and PL12. The N8 bore stays fixed. |
+| 4 · Whole build | [8 trial plates and 14 build plates](Physical%20Test%20Suzhou/README.md#plate-sequence) use 22 of 26 projects. Keep 57 trial pieces separate from 116 installed parts, 18 tools and two end samples. | [Check all seven interfaces](docs/installation_guide.md#revision-b-split-body-build) and [eight M stations](Physical%20Test%20Suzhou/README.md#station-allocation). Keep the stack unlocked. |
 
-**Already printed C7?** Only the four M end disks change among installed parts. After the fit checks, retain objects 01 and 02 on each selected PL08 and PL11 plate. Skip 03–06 if the old B12 rings pass inspection. Reslice at the original positions. No extra hardware is specified.
+The [minimum sliced diameter](Physical%20Test%20Suzhou/Reference/Checks/bore_estimates.csv) across the four complete disks is about 2.245 mm. The six straight CAD cases had no interference above 0.0001 mm³. Neither check establishes as-printed dimensions, pull-out strength, fatigue life or loaded motion.
 
-The straight CAD screen covered 18 combinations. The toolpath estimates and geometry checks leave rod retention (J0985), strength, fatigue and loaded motion unverified. Keep the assemblies reversible and unloaded.
-
-[Hardware and held sizes](Physical%20Test%20Suzhou/README.md#stock-hardware) · [Evidence and limits](Physical%20Test%20Suzhou/Reference/README.md) · [Archived print queues](Physical%20Test%20Suzhou/Archive/README.md)
+[Hardware and held sizes](Physical%20Test%20Suzhou/README.md#stock-hardware) · [Checks and limitations](Physical%20Test%20Suzhou/Reference/README.md) · [Archived print queues](Physical%20Test%20Suzhou/Archive/README.md)
 
 [Back to contents](#contents)
 

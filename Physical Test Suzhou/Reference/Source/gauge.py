@@ -27,9 +27,9 @@ def single(part):
  return float(blocked),float(gauge.min_gap(m,.4))
 out={}
 for m in ['M5','M6']:
- for n in [1,2,3]:
+ for n in [8]:
   for k in [1,2,3]:
-   ids=[p['choice_'+str(n if p['choice_1'].startswith(('PL08N','PL11N'))else k)]for p in idx if p['module']==m]
+   ids=[p['choice_'+str(k)]for p in idx if p['module']==m]
    assert len(set(ids))==22
    vals=[single(p)for p in ids]
    max_hit=max(a for a,b in vals)

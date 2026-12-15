@@ -1,45 +1,30 @@
-# C8 workshop evidence
+# N8 socket decision and evidence
 
-The build starts with [the workshop checklist](../00_READ_FIRST.txt), [the bench card](../NiTi_Fit_Card.pdf) and [the C8 coupon plate](../Projects/01_Test/00_NiTi_First/C8-T01_NiTi_Sleeve_Fit.3mf). All geometry is in millimetres. This kit supports reversible, unloaded fitting. No rod measurements or hardware passes are supplied.
+[Workshop plan](../README.md) · [Inspection card](../NiTi_Fit_Card.pdf) · [Dimension record](Checks/N8_decision.json) · [Verification and rebuild instructions](Source/README.md)
 
-## Revision and scope
+## Design scope
 
-The C7 inputs are from [25a964005fc4f5b284430e20f89a98e67001582f](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/25a964005fc4f5b284430e20f89a98e67001582f/Physical%20Test%20Suzhou). In this C8 kit, the changes cover B06, B07, B08 and B09, the matching four trial sections and the new coupons. Other printed components are unchanged. The overview and assembly illustrations show the existing assembly layout. The C8 central section is shown on page 2 of the guide. All plate maps use the supplied mesh coordinates.
+The baseline is the [C8 split-body kit at ad53aca](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/ad53acad630f06831423db6f0d999526e1e1108d/Physical%20Test%20Suzhou). The chosen C9 coupon is C9-T01-06, N8. Its STL and the current [two-replica coupon geometry](STL/C9_N8_Fit_2.30mm.stl) have identical SHA-256 values. The only installed parts changed are the four M end disks. Keep the [U leaf springs](NiTi/README.md), guide stations, 1 mm guide pins and both bare rods as specified.
 
-* A 3 mm disk and its integral 12 mm sleeve give 15 mm total depth. The sleeve OD remains 6. With the faces 96 apart, the unsupported distance between sleeve tips is 66. Nominal M5-R and M6-R are separate, plain 1.80 x 96 NiTi rods. Each meets the two outside faces flush in the ideal model.
-* N0 retains the original 1.85 cylindrical bore and original faceting as a control. N1, N2 and N3 have 1.95, 2.00 and 2.05 bores. Each has a 0.25 x 45 degree lead at the bed face and 0.15 x 45 degrees at the sleeve tip. The parallel land is 14.60. No end fitting, extra adhesive allowance or new hardware is added.
-* The 8 trial coupons are paired B06 central cutouts. An added external tab carries zero to three identification notches. The sections reproduce the local bore profile. Bulk cooling and distortion can differ on full disks. JT02N1, JT02N2 and JT02N3 carry the corresponding full-height disk sections clipped to the original joint-test windows. The four B12 rings on each full disk plate are unchanged. C7-T03 tests an off-axis joint window.
-* Manufacturing and load qualification remain open. In particular, J0985 requires a retention design, its loading definition and a physical test. The nominal clearance fit provides no validated pull-out resistance. Do not infer bending life, contact stiffness, retention or a safe 500 g operating load from these screens.
+| End | Nominal part and geometry | Section | Full disk |
+|---|---|---|---|
+| M5 base | [B06 STEP](STEP/C9_N8_B06_M5_Base.step) · [STL](STL/C9_N8_B06_M5_Base.stl) | JT02N8-01 | PL08N8-01 |
+| M5 head | [B07 STEP](STEP/C9_N8_B07_M5_Head_B.step) · [STL](STL/C9_N8_B07_M5_Head_B.stl) | JT02N8-02 | PL08N8-02 |
+| M6 base | [B08 STEP](STEP/C9_N8_B08_M6_Base.step) · [STL](STL/C9_N8_B08_M6_Base.stl) | JT02N8-03 | PL11N8-01 |
+| M6 head | [B09 STEP](STEP/C9_N8_B09_M6_Head_C.step) · [STL](STL/C9_N8_B09_M6_Head_C.stl) | JT02N8-04 | PL11N8-02 |
 
-## Slicing and screening
+The bore is Ø2.30 mm throughout the 14.25 mm straight portion. The 0.45 and 0.30 mm leads are both 45°. The outer sleeve is Ø6 mm. The straight radial wall is 1.85 mm, reduced locally by the leads. Each disk is 3 mm thick with a 12 mm extension. Set the outside faces 96 mm apart and turn both sleeves inward. The unconfined span is 66 mm.
 
-Bambu Studio 2.8.2.61 reimported and sliced the ten new 3MF files with the same A1 mini, 0.4 mm, textured PEI, unfilled PA12 trial settings as C7. The other 22 project files were matched by SHA-256 to C7 and retain their previous slice records. The legacy C6 profile label identifies the unchanged process settings. The original A1 mini does not list PA among recommended materials. Respect machine warnings. Changing hardware or settings requires a new fit series. No G-code files are distributed.
+## Digital checks
 
-The ten new jobs had all 80 expected objects on layer one, no support paths and no warnings in the returned slice records. The [crosswalk](Lists/Guide_crosswalk.csv) distinguishes new and inherited checks, including the project path and the largest transformation error in the geometry readback. [All plate records](Checks/plates.json) include object transforms, identifiers, mass, time and project hashes. C8 B-reps were reimported and checked for a single valid solid. The 28 new unique printable meshes are connected, watertight solids. The revised full-disk cutting volumes match the analytic bore and two conical leads to within 0.001 mm³. [CAD checks](Checks/cad.json) include section samples and separate mesh and STEP volumes. Use the supplied 3MF to reproduce the tested layout.
+* [Geometry](Checks/cad.json) covers four full disks, four sections cut from them and one coupon. All nine STEP files reimported as valid single solids. Each STL is one closed solid. At 14 cross-sections per mesh the measured minimum and maximum diameters are within 0.003 mm of the intended local profile. This is a discretization check. It gives no printed tolerance. The full-disk difference from C8 N3 removes 13.699 mm³ per disk at the centre.
+* Bambu Studio 2.8.2.61 reimported and sliced four new [projects](Checks/plates.json). There were 26 first-layer objects across these four projects and no support paths. The [guide crosswalk](Lists/Guide_crosswalk.csv) identifies 22 other projects verified against C8 by SHA-256. Their earlier settings and slice checks are retained. Do not transfer process conclusions from one group to the other.
+* [Toolpath summaries](Checks/bore_estimates.csv) cover ten holes × 149 layers. The [1,490 individual values](Checks/bore_layers.csv) use twice the distance from nominal axis to the nearest deposited line or arc centreline minus that extrusion's declared width. The smallest estimated centred opening is 2.242772 mm on the coupons, 2.244768 mm on the sections and 2.245063 mm on all four whole disks. A nominal Ø1.80 mm rod leaves about 0.445 mm estimated diametral clearance in the full-disk paths. Slicing does not simulate spreading, distortion, surface finish, moisture, first-layer gaps or actual rod size.
+* [Straight assembly](Checks/M_straight_fit.json) tested M5 and M6 with N8 and each of K1, K2 and K3. Each M5 case contains 111 objects and each M6 case 107, including nominal hardware, lines and rod. Among 35,328 pair comparisons across six cases there were no overlaps above 0.0001 mm³. Repeat pairs are included. This screen covers only the straight pose. The [centred passage check](Checks/slide.json) uses a 192-sided circumscribed Ø1.80 mm gauge along Z through all 22 printed parts per M module. The lowest computed radial gap is about 0.24985 mm. This checks a straight, centred path only.
+* [Register logic](Lists/logic_synthetic.csv) contains 18 simulated workbook cases across two languages. No measurements or sign-offs were copied into the supplied blank register. The input check on rod diameter is a mix-up guard. Use the actual supplier specification for stock acceptance.
 
-| Version | Trial plate estimate | Joint sections, minimum | Four whole disks, range | Worst disk diameter less 1.800 |
-| --- | ---: | ---: | ---: | ---: |
-| N0 / previous disks | 1.786902 | — | 1.785683–1.786771 | −0.014317 |
-| N1 | 1.882602 | 1.882895 | 1.884752–1.884752 | +0.084752 |
-| N2 | 1.934294 | 1.923269 | 1.934571–1.935015 | +0.134571 |
-| N3 | 1.983417 | 1.978977 | 1.983677–1.983853 | +0.183677 |
+## Physical limits
 
-The values above are nominal toolpath estimates in mm. For each of 149 layers, the minimum axis-to-path distance over positive extrusion lines and arcs was reduced by half the stated line width and doubled. This gives an estimated centered free diameter. The last column reports diametral clearance. Digits reflect computation only. Shrinkage, actual deposited width, moisture, sag, first-layer variation, axis errors and stock tolerances are unmeasured. The selected fit must pass with actual rods, first on both coupons, then on the two section pairs and again in the four full disks. See [all 36 profiles](Checks/bore_estimates.csv) and [5,364 layer results](Checks/bore_layers.csv).
+The nominal 0.50 mm diametral clearance does not provide a clamping force. Measure both rods and confirm both directions, paired coaxiality, end offsets and play. A sample with visible gaps on the first layer is unsuitable for sizing. Repeat after changing process or material. Record actual failures in the [trial](Lists/Trial_checks.csv) and [connection](Lists/Connection_checks.csv) registers. Keep J0985 on HOLD until the retention method, axial loads, displacement limit and physical test results are defined. No end ferrule is included. The geometry and calculations establish no bending performance, strength, service life, powered use, tank entry or 500 g payload rating for this configuration.
 
-## Straight geometry
-
-[The M assembly check](Checks/M_straight_fit.json) combines three N choices and three K choices in each of M5 and M6, using the registered mesh transforms and the existing nominal hardware, rod and straight rope gauges. It covers 105,984 pair evaluations across 18 cases, caching repeated geometry and transforms. No overlap above 0.0001 mm³ was detected. Individual bodies and the setup are idealized. These checks exclude deflected motion and tool access under load.
-
-[The axial slide screen](Checks/slide.json) tests a circumscribed 192-sided cylinder of diameter 1.80 across the entire printed axial extent. This covers the portion of a centered straight translation that could intersect each of the 22 printed components in the isolated module. The smallest mesh radial gaps are 0.07487, 0.09987 and 0.12486 for N1, N2 and N3 at the disk bores. No coaxial obstruction was detected. This calculation omits misalignment, friction, entry manipulation, the surrounding stack and external fixtures. Check one end first, then the pair in a fixture.
-
-## File conventions and reproducibility
-
-* [Installed positions](Lists/Installed_116.csv) use columns 1–3 for N on PL08 and PL11, K on PL09 and PL12, and the same IDs in all three positions for unchanged parts. In inspection forms, N* stands for the selected N code. [The parts list](Lists/Part_index.csv) and [nine print queues](Lists/Run_options.csv) contain complete identifiers. Do not print each candidate. [The register](../Build_register.xlsx) starts with both choices pending. Measured values of 1.30 or below and 2.00 or above trigger a wrong-stock warning. This broad screen does not define a supply tolerance. Manual verification is required.
-* [Assembly transforms](Checks/placement.json) are in each module's local frame. [The shape generator](Source/c8_cad.py) expects C7 to point to the original Physical Test Suzhou folder and P to point to a new empty output directory. Do not regenerate into a working print kit. [The slide check](Source/gauge.py) runs in place and prints JSON without writing files. Tested with CadQuery 2.7.0, Manifold3D 3.5.5, trimesh 5.2.1 and NumPy 2.5.4.
-* To recompute the [bore paths](Source/bore_audit.py), use a fresh scratch directory, split the plate JSON by plate key into records/KEY.json and slice each needed project into studio/KEY/plate_1.gcode with automatic orientation and arrangement off. Point O at a similarly prepared C7 workspace with PL08 and PL11, and P at a scratch directory containing Reference/Checks. The script writes two CSVs there.
-* The [NiTi leaf references](NiTi/README.md) are for metal parts. Keep their shaped ends. These are separate from the printed PA12 flexures and two straight M rods.
-
-
-The [16 register logic checks](Checks/register_logic.csv) used synthetic inputs and recalculated selection-related cells in LibreOffice. They include nine valid combinations, a reordered coupon record, pending, incomplete, rejected and changed selections, missing dimensions and two wrong-stock cases. The wrong-stock cases retained their independent K3 selection while withholding the N projects. These checks do not record any physical trial result.
-
-[Check the package and reproduce C8 geometry](Source/README.md)
+[Inherited U geometry](Checks/U_checks.json) · [U face checks](Lists/U_Joint_Checks.csv) · [Spring provenance](Checks/step_check.json) · [Stock list](Lists/Hardware_order.csv) · [Plate estimates](Lists/Run_options.csv)

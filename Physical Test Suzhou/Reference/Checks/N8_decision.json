@@ -1,0 +1,87 @@
+{
+  "revision": "C9",
+  "selection": "N8",
+  "status": "Fixed design for unloaded fit trials",
+  "source_coupon": "C9-T01-06",
+  "coupon_STL_sha256": "8f2549a48e536ac2aa14622745890213018a9d1597e579570168647737e0a80b",
+  "units": "mm",
+  "socket": {
+    "nominal_bore_diameter": 2.3,
+    "radius": 1.15,
+    "sleeve_OD": 6,
+    "plate_thickness": 3,
+    "extension": 12,
+    "seat_length": 15,
+    "straight_land": 14.25,
+    "straight_wall": 1.85,
+    "bed_lead_45": 0.45,
+    "bed_opening": 3.2,
+    "sleeve_lead_45": 0.3,
+    "sleeve_opening": 2.9
+  },
+  "stock": {
+    "id": "NT05",
+    "material": "NiTi",
+    "length": 96,
+    "nominal_diameter": 1.8,
+    "quantity": 2,
+    "nominal_radial_clearance": 0.25,
+    "nominal_diametral_clearance": 0.5,
+    "free_span": 66,
+    "additional_fittings": []
+  },
+  "assignments": [
+    {
+      "module": "M5",
+      "rod": "M5-R",
+      "disk": "PL08N8-01",
+      "part": "B06",
+      "section": "JT02N8-01",
+      "check": "J0421"
+    },
+    {
+      "module": "M5",
+      "rod": "M5-R",
+      "disk": "PL08N8-02",
+      "part": "B07",
+      "section": "JT02N8-02",
+      "check": "J0422"
+    },
+    {
+      "module": "M6",
+      "rod": "M6-R",
+      "disk": "PL11N8-01",
+      "part": "B08",
+      "section": "JT02N8-03",
+      "check": "J0680"
+    },
+    {
+      "module": "M6",
+      "rod": "M6-R",
+      "disk": "PL11N8-02",
+      "part": "B09",
+      "section": "JT02N8-04",
+      "check": "J0681"
+    }
+  ],
+  "gates": {
+    "coupons": [
+      "NIT012",
+      "NIT013"
+    ],
+    "paired_sections": [
+      "NIT014",
+      "NIT015"
+    ],
+    "fit": "unverified",
+    "retention_check": "J0985",
+    "axial_retention": "HOLD",
+    "loaded_use": false
+  },
+  "projects": {
+    "C9-N8": "Projects/01_Test/00_NiTi_First/C9-N8_Socket_Pair_2.30mm.3mf",
+    "JT02N8": "Projects/01_Test/02_N8/JT02N8_M_Joints_2.30mm.3mf",
+    "PL08N8": "Projects/02_Build/03_Fixed_N/N8_2.30mm/PL08N8_M5_Disks_Rings_2.30mm.3mf",
+    "PL11N8": "Projects/02_Build/03_Fixed_N/N8_2.30mm/PL11N8_M6_Disks_Rings_2.30mm.3mf"
+  }
+}
