@@ -2,13 +2,13 @@
 
 <a id="build-guide--u4m2-front-with-separate-rope-lanes"></a>
 
-> **Physical Test Suzhou · C9 N8.** For split modules, use the [current procedure](../../docs/installation_guide.md#revision-b-split-body-build) and [numbered plate files](../../Physical%20Test%20Suzhou/README.md#plate-sequence). The 27 mm lane layout and eight-part purchase list below belong to the historical build.
+> **Physical Test Suzhou · C10 K5 + N8.** For split modules, use the [current procedure](../../docs/installation_guide.md#revision-b-split-body-build) and [numbered plate files](../../Physical%20Test%20Suzhou/README.md#plate-sequence). The 27 mm lane layout and eight-part purchase list below belong to the historical build.
 
 ### Revision B build path
 
-1. Start with [C9-N8 and both actual rods](../../docs/installation_guide.md#fit-both-straight-niti-rods). Check the two guide types and one retained leaf on C7-T01, C7-T02 and PL03, then run JT01, JT02N8, JT03 and C7-T03. Use the [current stock hardware list](../../Physical%20Test%20Suzhou/README.md#stock-hardware).
+1. Start with [C9-N8 and both actual rods](../../docs/installation_guide.md#fit-both-straight-niti-rods). Check the two guide types and one retained leaf on T02, T03 and PL03, then run JT01, JT02N8, JT03 and C7-T03. Use the [current stock hardware list](../../Physical%20Test%20Suzhou/README.md#stock-hardware).
 2. Build U1, U2 and U3 from PL04, PL05 and PL06. Fit U4 from PL07 with the separate B23 disk. Follow the [tab approach](../../docs/installation_guide.md#u1-with-stock-m2-hardware).
-3. Fit M5 and M6 using [four stations per module](../../docs/installation_guide.md#four-stations-on-each-m-body). Use PL08N8 and PL11N8 with the fixed Ø2.30 mm bore after both paired checks pass. Select the same passing K suffix on PL09 and PL12. Use full C7 pairs from PL15/10 and PL13/14. Keep the end disks off until the screws and nuts are accessible and seated.
+3. Fit M5 and M6 using [four stations per module](../../docs/installation_guide.md#four-stations-on-each-m-body). Use PL08N8 and PL11N8 with the fixed Ø2.30 mm bore after both paired checks pass. Use PL09K5 and PL12K5 after the Ø1.48 mm fit checks. Use full C7 pairs from PL15/10 and PL13/14. Keep the end disks off until the screws and nuts are accessible and seated.
 4. Verify [ring positions and opening directions](../../docs/installation_guide.md#locate-the-rings-and-blades). Stop at separate, unloaded specimens. Check all seven joints without final locking.
 
 ---

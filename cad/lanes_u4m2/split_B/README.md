@@ -1,6 +1,6 @@
 # Revision B split U and M bodies
 
-**Current print files for unloaded trials** · [U option B, N8 Ø2.30 mm rod sockets and all eight C7 guide stations](../../../Physical%20Test%20Suzhou/README.md) · [Verify the kit and rebuild N8 sockets](../../../Physical%20Test%20Suzhou/Reference/Source/README.md)
+**Current print files for unloaded trials** · [U option B, K5 Ø1.48 mm eyes and N8 Ø2.30 mm rod sockets and all eight C7 guide stations](../../../Physical%20Test%20Suzhou/README.md) · [Verify the kit and rebuild K5](../../../Physical%20Test%20Suzhou/06_Validation/README.md)
 
 ## Historical geometry and plate references
 
