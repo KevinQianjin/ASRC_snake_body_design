@@ -1,22 +1,49 @@
 # ASRC · Inspection in Motion
 
-A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** model reaches all **168 specified fasteners in 19 visits** through one downward-facing oval. The rear mount stays fixed during each visit. The snake steers and slides along the entry axis between stationary captures.
+A tendon-driven snake robot for inspecting fasteners inside aircraft fuel tanks.
 
 <a id="interactive-design-handover"></a>
 
-**[Interactive handover](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [Play the full 19-visit mission](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html) · [Find a fastener](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html?target=A1-036) · [Engineering Q&A](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#qa)
+**[Project website](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [3D mission replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html) · [60-second film](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html) · [Engineering Q&A](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#qa) · [Contents](#contents)
 
-| Simulated captures | Visits | External moves | Nominal time | Payload |
+## First Physical Prototypes
+
+**Suzhou · December 2026**  |  We printed and assembled the first U and M modules as two separate prototypes.
+
+| U module · Unidirectional stiffness | M module · Multidirectional stiffness |
+|:---:|:---:|
+| [![Assembled U prototype with white PA12 leaf springs and printed end disks](Physical%20Test%20Suzhou/First_Prototypes/images/U_Module.jpg)](Physical%20Test%20Suzhou/First_Prototypes/images/U_Module.jpg) | [![Assembled M prototype with four guide stations around the central backbone](Physical%20Test%20Suzhou/First_Prototypes/images/M_Module.jpg)](Physical%20Test%20Suzhou/First_Prototypes/images/M_Module.jpg) |
+| Experimental PA12 leaf springs | Split guides and central backbone |
+
+> [!IMPORTANT]
+> **The U prototype uses 3D-printed PA12 leaf springs for bench trials only.** The final design still specifies shaped NiTi springs. Stiffness, retention and load capacity require physical tests.
+
+[**See the build photos**](Physical%20Test%20Suzhou/First_Prototypes/README.md) · [Exploded views](Physical%20Test%20Suzhou/README.md#exploded-views) · [Full C10 print kit](Physical%20Test%20Suzhou/ASRC_C10_Final_Print.zip?raw=true) · [37-page assembly guide](Physical%20Test%20Suzhou/Print_and_Assembly_Guide.pdf) · [Physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+
+## Latest Simulation Results
+
+The U4+M2 model enters through one downward-facing oval. During each visit the rear mount stays fixed while the arm steers and slides between stationary camera positions.
+
+| Fasteners reached in simulation | Visits | External moves | Modeled time | Modeled head load |
 |---:|---:|---:|---:|---:|
-| **168 / 168** | **19** | 18 | **45 min 19.95 s** | 500 g |
+| **168 / 168** | **19** | 18 | **45 min 20 s** | **500 g** |
 
-**Simulation only.** Coverage counts individual camera and heating opportunities in a registered bay with modeled closures. Installed-wing access, actual thermograms, defect detection and service life still require physical evidence.
+Each target has a simulated camera and heating opportunity. The route still needs validation on hardware, including installed-wing access, thermal image quality and defect detection.
 
-[Read the study](simulations/u4m2/lanes_20261113/wing_stationary_20261212/README.md) · [Illustrated plan (PDF)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Plan.pdf) · [Schedule and tendon forces (Excel)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Schedule.xlsx?raw=true) · [Reproduction kit (ZIP)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Evidence.zip?raw=true) · [Physical test plan](nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+[Read the study](simulations/u4m2/lanes_20261113/wing_stationary_20261212/README.md) · [Illustrated plan (PDF)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Plan.pdf) · [Schedule and tendon forces (Excel)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Schedule.xlsx?raw=true) · [Reproduction kit (ZIP)](simulations/u4m2/lanes_20261113/wing_stationary_20261212/delivery/ASRC-168-Fixed-Mount-Evidence.zip?raw=true)
 
-**[Watch Reach the Unreachable · 60 s](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html)** · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [Project directory](#project-directory-and-archives)
+[Find a fastener](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html?target=A1-036) · [Compare the five schedules](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/mission-report.html#comparison) · [4K, HD, trailers and Blender project](docs/media/inspection-in-motion/reach-the-unreachable/README.md) · [Project directory](#project-directory-and-archives)
 
-**[Physical Test Suzhou · C10](#physical-test-suzhou)** · [Full print kit](Physical%20Test%20Suzhou/ASRC_C10_Final_Print.zip?raw=true) · [K5 replacements](Physical%20Test%20Suzhou/ASRC_C10_Replacement_Only.zip?raw=true) · [37-page guide](Physical%20Test%20Suzhou/Print_and_Assembly_Guide.pdf) · [Fit register](Physical%20Test%20Suzhou/Build_Register.xlsx?raw=true) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
+## Development Progress
+
+| Milestone | Current evidence |
+|---|---|
+| Mechanical design and print preparation | C10 geometry and 22 plate layouts checked |
+| Inspection route simulation | All 168 designated fasteners reached under nominal limits |
+| First U and M prototypes | One of each assembled in Suzhou |
+| [Bench validation](Physical%20Test%20Suzhou/First_Prototypes/Prototype_Status.md) | Trial fitting underway. Quantitative measurements pending |
+| Complete U4+M2 assembly and 500 g trial | Pending |
+| Physical tank inspection | Pending |
 
 ## Contents
 
@@ -49,6 +76,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
    - [4.3 Strength and service life](#strength-and-service-life)
 
 5. **[Prototype](#prototype)**
+   - [First prototypes in Suzhou](#first-physical-prototypes) · [Development progress](#development-progress)
    - [5.1 Fabrication and assembly readiness](#fabrication-and-assembly-readiness)
    - [5.2 Physical test sequence](#physical-test-sequence)
      - [5.2.1 U1 first article](#u1-first-article)
@@ -57,6 +85,7 @@ A tendon-driven inspection robot for fuel-tank fasteners. The **500 g U4+M2** mo
    - [5.3 Test plan and scorecard](#test-plan-and-scorecard)
 
 6. **[Physical Test Suzhou](#physical-test-suzhou)**
+   - [Animated U, M and guide assemblies](Physical%20Test%20Suzhou/README.md#exploded-views)
    - [6.1 Print order and individual projects](Physical%20Test%20Suzhou/README.md#plate-sequence)
    - [6.2 U1–U4 mechanical retention](docs/installation_guide.md#u1-with-stock-m2-hardware)
    - [6.3 M5 and M6 station assignments](Physical%20Test%20Suzhou/README.md#station-allocation)
@@ -260,6 +289,8 @@ Guide position also affects steering. In a separate compliant-support model at t
 
 ## Prototype
 
+The [first two module builds](Physical%20Test%20Suzhou/First_Prototypes/README.md) document the Suzhou assembly milestone. The U prototype uses trial PA12 springs. Use the specified NiTi parts for the metal leaf test below and keep the two sets of measurements separate.
+
 ### Fabrication and assembly readiness
 
 The one-piece reference has **62 prototype PA12 pieces across 23 part entries**. For the new split bodies, use [Physical Test Suzhou](#physical-test-suzhou) and its separate parts list. All 32 audited geometry entries were watertight. Nominal checks passed on seven face joints, twelve straight rope routes and two backbone passages. **None of the six one-piece fixed guide frames has a verified rigid installation path** among the tested translations. Split sectors have geometric paths at the four ±24 mm stations. The two inner M6 stations, sector joining, tool access and tolerance still need verification. These results support coupon manufacture and fit trials. Full-arm assembly and loaded operation remain open. [Print list and assembly guide](docs/installation_guide.md) · [Part-by-part CAD audit](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/build-verification.json) · [Split-guide trials](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/assets/release/guide-split-screen.json)
@@ -290,9 +321,9 @@ Verify the heating and imaging recipe on known sound and defective coupons. Then
 
 **C10 · U1–U4 option B with shaped NiTi · M5 and M6 with K5 Ø1.48 mm and N8 Ø2.30 mm**
 
-[**Full kit**](Physical%20Test%20Suzhou/ASRC_C10_Final_Print.zip?raw=true) · [**K5 replacement pack**](Physical%20Test%20Suzhou/ASRC_C10_Replacement_Only.zip?raw=true) · [Guide](Physical%20Test%20Suzhou/Print_and_Assembly_Guide.pdf) · [Register](Physical%20Test%20Suzhou/Build_Register.xlsx?raw=true) · [Labels](Physical%20Test%20Suzhou/Part_Labels.pdf)
+[**Download the C10 print kit**](Physical%20Test%20Suzhou/ASRC_C10_Final_Print.zip?raw=true) · [Exploded views and plate sequence](Physical%20Test%20Suzhou/README.md#exploded-views) · [Guide](Physical%20Test%20Suzhou/Print_and_Assembly_Guide.pdf) · [Register](Physical%20Test%20Suzhou/Build_Register.xlsx?raw=true) · [Labels](Physical%20Test%20Suzhou/Part_Labels.pdf) · [Stock hardware](Physical%20Test%20Suzhou/README.md#stock-hardware)
 
-Only **eight installed parts changed**. The 32 Ø1 mm pins pass through larger eyes on the M folded blades. The guide seats stay at 1.32 × 1.24 mm and the four NiTi rod sockets stay at Ø2.30 mm. For an existing N8 set, [test Q5 and the full K5 witness](Physical%20Test%20Suzhou/01_Connection_Tests/02_M_Pin_K5/T02_K5_Pin_Fit.3mf?raw=true) before reprinting positions 01–04 on PL09K5 and PL12K5. Retain the sound B10 ribs and guides. The two partial plates take an estimated 11.94 g and 3 h 56 min.
+Start with the C9-N8 rod coupons. Test the Ø1 × 6 mm pins in the Ø1.48 mm Q5 and K5 holes, then check both guide types. Keep the guide seats at 1.32 × 1.24 mm and the four NiTi rod sockets at Ø2.30 mm. Record the actual fit before moving to each full plate.
 
 | Step | Files | What to check |
 |---|---|---|

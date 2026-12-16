@@ -1,7 +1,21 @@
-ASRC C10    |    Suzhou    |    Unloaded dry fit only
+ASRC C10  |  Suzhou  |  Complete print kit for supported, unloaded fitting
 
-Open Print_and_Assembly_Guide.pdf before printing. Start a new build with C9-N8. For the pin change alone, try T02-01, T02-02, then T03 with a measured 1 x 6 mm smooth pin. Use the original 3MF profiles only on compatible equipment. PA is outside the recommended A1 mini material range.
+Open Print_and_Assembly_Guide.pdf. Page 4 starts the connection tests, page 14
+lists the build plates and pages 29-37 cover fitting and measurement.
+See 03_Assembly/Exploded_Views for the U1, M5, outer and inner guide GIFs.
 
-Only sheets PL09K5 and PL12K5 change installed geometry, at positions 01 through 04. Keep the 05 through 08 plain ribs if inspected and sound. The 32 eyes are 1.48 mm, the guide seats remain 1.32 x 1.24 mm, and the four rod sockets remain 2.30 mm. Keep the shaped NiTi leaves in every U module.
+Use Print_Queue.csv for all 22 projects in order. Keep the 8 test plates
+separate from the 14 build plates. Label the parts with Part_Labels.pdf.
+Begin with C9-N8 and both bare rods, then T02 and T03 with measured H04 pins.
+Use PL17 once for the end checks. The printed part index contains 178 IDs,
+including 116 body parts, 42 test pieces, 18 tools and 2 end samples.
 
-The folders hold 8 test plates and 14 build plates. Build in order using Print_Queue.csv and identify each bag with Part_Labels.pdf. Keep your notes in a copy of Build_Register.xlsx. Do not double count tests, reusable tools or separate replacement plates. No experimental U replacement is in this package.
+U1-U4 use four shaped NiTi springs per module. The experimental PA12 springs
+shown in the first prototype are for separate bench trials only.
+M5 and M6 use K5 eyes at 1.48 mm, 1.32 x 1.24 mm closed GB seats and N8 rod
+sockets at 2.30 mm. Check each actual fit and record the measurements.
+
+Print only on compatible equipment. PA is outside the recommended material
+range of the A1 mini. Follow the equipment warnings. Use a working copy of
+Build_Register.xlsx. Stop if a fit fails. Keep the parts supported and
+unbonded. Do not apply preload, power the assembly or add a payload.

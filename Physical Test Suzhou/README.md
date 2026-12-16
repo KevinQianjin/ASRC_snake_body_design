@@ -1,25 +1,33 @@
 # Physical Test Suzhou
 
-**C10 · One print configuration for unloaded fit checks**
+**C10 · One complete print kit for supported, unloaded assembly trials**
 
-U1–U4 use option B with shaped NiTi springs. M5 and M6 use K5 Ø1.48 mm leaf eyes, unchanged GB seats and N8 Ø2.30 mm rod sockets.
+[**Download the full C10 print kit**](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/Physical%20Test%20Suzhou/ASRC_C10_Final_Print.zip?raw=true) · [37-page guide](Print_and_Assembly_Guide.pdf) · [Build register](Build_Register.xlsx?raw=true) · [Part labels](Part_Labels.pdf) · [First prototype photos](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/First_Prototypes)
 
-[**Full print kit**](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/Physical%20Test%20Suzhou/ASRC_C10_Final_Print.zip?raw=true) · [**Eight replacement leaves and test plates**](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/Physical%20Test%20Suzhou/ASRC_C10_Replacement_Only.zip?raw=true) · [37-page guide](Print_and_Assembly_Guide.pdf) · [Register](Build_Register.xlsx?raw=true) · [Cut-out labels](Part_Labels.pdf)
+[Exploded views](#exploded-views) · [Tests](#trial-parts) · [Build](#full-queue) · [Assembly](03_Assembly/README.md) · [Stock](#stock-hardware) · [CAD](05_CAD/README.md) · [Validation](06_Validation/README.md) · [Archive](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Archive)
 
-[Tests](#trial-parts) · [Build](#full-queue) · [Assembly](03_Assembly/README.md) · [Stock](#stock-hardware) · [CAD](05_CAD/README.md) · [Validation](06_Validation/README.md) · [Archive](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Archive)
+**Start with C9-N8.** Check the two rods, then the T02 pin holes and both T03 guide pairs. Record each fit before continuing through the [numbered queue](#plate-sequence). The 22 projects cover eight test plates and fourteen build plates.
 
-## If you have already printed the body
+> [!IMPORTANT]
+> The photographed U prototype uses **experimental PA12 springs** for unloaded fit trials. C10 specifies **four shaped NiTi springs per U module**. The PA12 experiment stays separate from the full print kit.
 
-**Check [T02](01_Connection_Tests/02_M_Pin_K5/T02_K5_Pin_Fit.3mf?raw=true) first.** The previous pin bound in an isolated leaf and the next smaller witness still felt tight. The selected Q5 witness and K5 four-hole leaf use the same Ø1.48 mm throat. No full K5 physical fit has been recorded. Use a measured smooth H04 Ø1 × 6 mm pin. Check each hole independently, then close the actual inner and outer pairs on [T03](01_Connection_Tests/03_Guide_Stations/T03_Guide_Pairs.3mf?raw=true). The guide seat remains 1.32 mm wide by 1.24 mm high. Do not enlarge it.
+## Exploded views
 
-| Action | M5 | M6 |
-|---|---|---|
-| Replace only four pinned blades per module | [PL09K5](02_Final_Print/M5/PL09K5_M5_Leaf_1.48mm.3mf?raw=true) positions 01–04 | [PL12K5](02_Final_Print/M6/PL12K5_M6_Leaf_1.48mm.3mf?raw=true) positions 01–04 |
-| Reuse inspected B10 plain blades | Positions 05–08 | Positions 05–08 |
-| Retain guides at all four stations | PL15 and PL10 | PL13 and PL14 |
-| Retain N8 disks and sound B12 rings | PL08N8 | PL11N8 |
+Select a view to open the larger GIF. Each loop shows the assembled geometry, separates the parts and returns them to their CAD positions. Follow the [assembly procedure](03_Assembly/README.md) for the actual fitting order.
 
-The replacement download keeps the same part IDs and bed positions but omits the plain blades. The two partial plates together take 11.94 g and 3 h 56 min 04 s, excluding trials. Use either those partial plates or the corresponding full plates. [Reuse rules](03_Assembly/Reuse.csv) cover all 116 installed parts. Only reuse sound parts that match the specified revision. A fit failure stops the affected assembly.
+| U1 · Option B | M5 · Four guide stations |
+|:---:|:---:|
+| [![U1 disks and tabs separate to expose four NiTi leaves, four folded ribs and four rings](03_Assembly/Exploded_Views/U1_Exploded.gif)](03_Assembly/Exploded_Views/U1_Exploded.gif) | [![M5 end disks and folded blades move apart to reveal the rod, rings and guides](03_Assembly/Exploded_Views/M5_Exploded.gif)](03_Assembly/Exploded_Views/M5_Exploded.gif) |
+| **PL04** · Blue end disks, teal ribs and purple rings. The four amber springs show the specified NiTi design. | **PL08N8 · PL09K5 · PL15 · PL10** · The N8 disks separate from the central rod. The pins travel with the K5 blades. |
+
+| G1 · Outer station at −24 mm | G2 · Inner station at −12 mm |
+|:---:|:---:|
+| [![Outer D and E guide halves open around four pins with screws on the left and nuts on the right](03_Assembly/Exploded_Views/G1_Outer_Exploded.gif)](03_Assembly/Exploded_Views/G1_Outer_Exploded.gif) | [![Inner A and B guide halves separate to show the four pin seats and eight fastener pairs](03_Assembly/Exploded_Views/G2_Inner_Exploded.gif)](03_Assembly/Exploded_Views/G2_Inner_Exploded.gif) |
+| **PL15-03 / 04** · D faces the base and E faces the head. The outer arms leave windows for tool access. | **PL15-01 / 02** · A faces the base and B faces the head. Each closed seat captures a pin end. |
+
+The guide views isolate the two halves, **four H04 pins** and **eight H02/H03 screw and nut pairs**. The blades are hidden in these close-ups. G3 and G4 use the same inner and outer types. See [all eight station assignments](#station-allocation) for M5 and M6.
+
+The display offsets are exaggerated for visibility. Actual tool access, pin retention and clearance through motion require separate checks. [View sources and part counts](03_Assembly/Exploded_Views/README.md)
 
 ## Plate sequence
 
@@ -98,4 +106,4 @@ Only the four N8 projects carry C105, with 0.44 mm first-layer width, 1.05 first
 
 [988 connection checks](03_Assembly/Connections_988.csv) include **142 holds**. Record observations in a copy of the register. The print sizes are fixed for this round. Physical fit, strength, retention, final torque, cable terminations, powered motion, 500 g use and tank work are unqualified. Keep parts supported and unbonded.
 
-[Separate B-only PA12 spring experiment](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Experimental/PA12_Leaf_Bench_Only) · [Installation guide](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/docs/installation_guide.md#revision-b-split-body-build) · [Archived releases](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Archive)
+[PA12 spring experiment for the U bench prototype](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Experimental/PA12_Leaf_Bench_Only) · [Installation guide](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/docs/installation_guide.md#revision-b-split-body-build) · [Archived releases](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Archive)

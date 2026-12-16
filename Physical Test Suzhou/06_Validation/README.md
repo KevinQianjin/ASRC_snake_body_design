@@ -4,7 +4,7 @@ Starting body revision [23c9522](https://github.com/KevinQianjin/ASRC_snake_body
 
 ## Decision and traceability
 
-A nominal 1 mm pin bound in the previous isolated printed eye. The next witness admitted the pin tightly. The operator selected Q5 and the matching K5 for the next print. Full K5 physical fit remains unreported. Only eight installed body meshes change. The same 32 hardware addresses, 16 guide halves, four N8 disk sockets and 16 metal leaves remain. Older project prefixes on retained assets are stable IDs.
+A nominal 1 mm pin bound in the previous isolated printed eye. The next witness admitted the pin tightly. C10 uses the selected Q5 geometry in the K5 blades. The first M prototype has been assembled. Measurements across all 32 pin positions on M5 and M6 are still pending. The revision changes eight installed body meshes. The same 32 hardware addresses, 16 guide halves, four N8 disk sockets and 16 metal leaves remain. Older project prefixes on retained assets are stable IDs.
 
 * All 43 STL files each form one closed volume. The 36 printable STEP solids and four separate NiTi references passed single-solid reimport and validity checks. [Profiles](K5_sections.json) retain the original STEP hashes and 13 section heights. The smallest sampled K5 inscribed diameter was 1.47989 mm. The narrowest sampled outside ligament was about 1.213 mm. These are geometric dimensions. They do not predict fracture or lifetime.
 * Bambu Studio 2.8.2.61 reopened and sliced 22 unsliced 3MF projects. All 178 objects were present on their first layer. Object names, STL transforms, mesh closure, XY layouts and reported bounds were checked. Maximum transformed vertex discrepancy was below 0.000002 mm. Minimum plan-view bounding rectangle separation was 4.55 mm. No support features were generated. Inspect bridges on JT02N8, JT03, PL08N8, PL11N8 and PL17 in the preview. A zero warning count does not establish machine or material compatibility.
@@ -42,4 +42,4 @@ PY_REPLAY
 python 06_Validation/check_bores.py scratch
 ~~~
 
-No physical fit, print quality, fatigue, rope termination, rod retention, load capacity, final locking or dynamic behaviour has been established.
+These numerical checks do not establish physical fit, print quality, fatigue life, rope termination, rod retention, load capacity, final locking or dynamic behaviour.

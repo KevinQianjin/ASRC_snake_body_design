@@ -2,6 +2,10 @@
 
 **Physical Test Suzhou.** Build U1–U4 with stock M2 retainers and fit all eight M5/M6 guide stations using [the current queue](../Physical%20Test%20Suzhou/README.md), [fit procedure](#revision-b-split-body-build) and [stock hardware list](../Physical%20Test%20Suzhou/README.md#stock-hardware). Begin with [C9-N8](#fit-both-straight-niti-rods). The disk bore is fixed at Ø2.30 mm. Verify both rods and trial the Q5 and K5 eyes at Ø1.48 mm with the unchanged guide seats.
 
+[First physical prototypes](../Physical%20Test%20Suzhou/First_Prototypes/README.md) · [U1, M5 and guide animations](../Physical%20Test%20Suzhou/README.md#exploded-views)
+
+The photographed U prototype uses experimental PA12 springs for bench fitting only. Use the specified NiTi springs for the C10 assembly and NiTi tests below.
+
 The [one-piece reference](#full-front-print-list) covers the 500 g inspection front simulated on 19 November 2026. Its M5 coupon and M6 guide trial follow the [original bench plan](#first-test-parts). The P3 measurement log in that study contains zero specimen rows. Print tolerances, joint strength, friction and fatigue remain open. [Full-cycle engineering report](../reports/projects/motion_control/Yaw_Pitch_Closeout_2026_11_19.md) · [Hardware validation plan](500g_validation_plan.md)
 
 [Split-body assembly](#revision-b-split-body-build) · [First test parts](#first-test-parts) · [One-piece print list](#full-front-print-list) · [Materials and hardware](#materials-and-hardware) · [Assembly](#assembly) · [Commissioning](#commissioning)
@@ -48,7 +52,7 @@ Use the [rod inspection sheet](../Physical%20Test%20Suzhou/03_Assembly/Rod_fit.c
 1. **Measure M5-R and M6-R.** Each body takes one bare NT05 NiTi rod, nominal Ø1.80 × 96 mm. Measure length and two perpendicular diameters at each end and the middle, clear of chamfers. Enter the 14 readings and stock observations on the Rods sheet. Stop on uncertain stock, bow or burrs.
 2. **Check C9-N8-01 and 02.** Use both rods from each side. Remove and refit 20 times per sample. Log B001 and B002 on the Bench sheet. Stop on binding, visible play, scoring, cracking or whitening. Reject first-layer gaps or lifting. Keep the N8 bore fixed even if a part fails. Investigate the build before proceeding.
 3. **Use JT02N8 after the coupons pass.** Check 01/02 with M5-R and 03/04 with M6-R. Test each seat alone, then fixture each pair with sleeves facing inward and outside faces 96 mm apart. Two 15 mm sockets leave a 66 mm free span. Check for flush ends, free sliding and no forced bend. Check alignment and warping if only a pair binds. Record B003 and B004 independently.
-4. **Wait for both pairs to pass.** Use PL08N8 and PL11N8. If the B12 rings are already sound, keep 01 and 02 in their original positions, disable 03–06 on each plate and reslice. Recheck paths after any change. No extra hardware is specified.
+4. **Wait for both pairs to pass.** Print the complete PL08N8 and PL11N8 layouts. Each supplies a base disk (01), a head disk (02) and four B12 rings (03–06). Check both socket entrances and all ring slots before fitting.
 5. **Repeat on all four full disks.** Check J0421, J0422, J0680 and J0681, then repeat the paired fit. Log actual offsets, play and failures. Stop if any check fails. Do not drill, hammer, bond or add end fittings. Axial retention (J0985) stays on HOLD. Keep all tests unloaded.
 
 <a id="print-and-measure-p01"></a>
@@ -63,7 +67,7 @@ Use the [rod inspection sheet](../Physical%20Test%20Suzhou/03_Assembly/Rod_fit.c
 
 ### Locate the rings and blades
 
-Use a removable jig. Dimensions below refer to ring **centres**, measured from each module midpoint along Z. The opening is the axial face with the slots. Look from the head toward the base and measure counterclockwise from +X. Mark the base ends of horizontal blades at the left and vertical B10 blades at the bottom before lifting them from the supplied layouts. The [installed transforms](../Physical%20Test%20Suzhou/03_Assembly/Placement.json) map the replacement STL frames into the module frame.
+Use a removable jig. Dimensions below refer to ring **centres**, measured from each module midpoint along Z. The opening is the axial face with the slots. Look from the head toward the base and measure counterclockwise from +X. Mark the base ends of horizontal blades at the left and vertical B10 blades at the bottom before lifting them from the supplied layouts. The [installed transforms](../Physical%20Test%20Suzhou/03_Assembly/Placement.json) map the printed STL frames into the module frame.
 
 | Ring, base to head | U centre Z (mm) | M centre Z (mm) | Slot face toward | U positions | M end-plate positions |
 |---|---:|---:|---|---|---|
