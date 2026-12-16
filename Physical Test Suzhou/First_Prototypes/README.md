@@ -1,12 +1,22 @@
 # First Physical Prototypes
 
-**Suzhou · December 2026** · [Project overview](../../README.md) · [C10 print guide](../README.md) · [Test status](Prototype_Status.md)
+[Project overview](../../README.md) · [C10 print guide](../README.md) · [Test status](Prototype_Status.md)
 
-![At the Suzhou workbench with the printed modules, loose parts, assembly tools and 3D printer](images/Behind_the_Build.jpg)
-
-*At the bench during assembly. The M module is on the left and the U frame is on the right.*
-
-We printed and assembled one U module and one M module in Suzhou. These are the first two individual builds. The photos below show how the two modules differ before the six sections are joined into a complete arm.
+<table>
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <a href="images/Behind_the_Build.jpg"><img src="images/Behind_the_Build.jpg" width="360" alt="At the Suzhou workbench with the M module on the left and the U frame on the right"></a><br>
+      <sub>M module (left) · U frame (right)</sub>
+    </td>
+    <td width="60%" valign="middle">
+      <strong>Behind the Build</strong><br>
+      <em>Suzhou · December 2026</em><br><br>
+      We built the first U and M modules separately. The U prototype uses PA12 leaf springs for fit checks only.<br><br>
+      <strong>Printer</strong> · Bambu Lab A1 mini, 0.4 mm nozzle<br>
+      <strong>Material</strong> · eSUN PA12
+    </td>
+  </tr>
+</table>
 
 ## Two assembled modules
 
@@ -16,11 +26,11 @@ We printed and assembled one U module and one M module in Suzhou. These are the 
 | The long white strips between the disks are **experimental PA12 leaf springs**. | The split guide pairs sit around the **central backbone** between the two end disks. |
 
 > [!IMPORTANT]
-> **Bench prototype only.** We used printed PA12 in place of the shaped NiTi leaf springs on the U prototype for early fit checks. The substitution applies only to the U springs. The final U design retains NiTi. Keep the PA12 trial unloaded and separate from the 500 g system tests.
+> **The final U design specifies shaped NiTi springs.** Keep the PA12 trial unloaded and separate from the 500 g system tests.
 
 ## What changed at the bench
 
-We printed the end disks, folded ribs and centre rings separately on a Bambu Lab A1 mini with a 0.4 mm nozzle and eSUN PA12. The split design lets us inspect the mounting surfaces and fit each connection before closing the module.
+We printed the end disks, folded ribs and centre rings separately so we could inspect each mounting surface and check the fit before closing the module.
 
 | Observation during trial fitting | Design decision for C10 |
 |---|---|
@@ -51,3 +61,7 @@ The comparison describes the modeled fixture. Whole-module stiffness, recovery a
 3. Compare the two spring materials on a separate instrumented fixture. Record force, displacement and recovery before planning powered or loaded tests.
 
 [Prototype status and measurements](Prototype_Status.md) · [Four exploded CAD views](../README.md#exploded-views) · [Physical test plan](../../nextstep/physical_tests/ASRC_Physical_Test_Plan.pdf)
+
+---
+
+**Copyright © 2026 CHEN Qianjin and Michelangelo.** [All Rights Reserved.](../../LICENSE)

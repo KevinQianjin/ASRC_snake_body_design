@@ -1,5 +1,7 @@
 # ASRC · Inspection in Motion
 
+[![License · All Rights Reserved](docs/media/all-rights-reserved.svg)](LICENSE)
+
 A tendon-driven snake robot for inspecting fasteners inside aircraft fuel tanks.
 
 <a id="interactive-design-handover"></a>
@@ -359,3 +361,9 @@ Start with the C9-N8 rod coupons. Test the Ø1 × 6 mm pins in the Ø1.48 mm Q5 
 | A prototype decision or test | [Physical bench programme](nextstep/README.md#physical-bench-tests) · [Design limitations](docs/limitations.md) |
 
 [Back to contents](#contents)
+
+---
+
+**Copyright © 2026 CHEN Qianjin and Michelangelo.** [All Rights Reserved.](LICENSE)
+
+For research collaboration, licensing or permission to reuse materials, please contact the copyright holders.
