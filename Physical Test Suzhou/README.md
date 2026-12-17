@@ -11,6 +11,12 @@
 > [!IMPORTANT]
 > The photographed U prototype uses **experimental PA12 springs** for unloaded fit trials. C10 specifies **four shaped NiTi springs per U module**. The PA12 experiment stays separate from the full print kit.
 
+## R3 single-module test bench
+
+[**Separate R3 kit and 3D views**](https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Bench_R3) · [Trial plates and workbooks](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/Physical%20Test%20Suzhou/Bench_R3/ASRC_Bench_R3_Start.zip?raw=true) · [Illustrated assembly guide](https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/Physical%20Test%20Suzhou/Bench_R3/05_Assembly_Guide/R3_Print_and_Assembly.pdf)
+
+For an unloaded fit check of one U or M module, start with **BT01** from the PLA+ bench package. R3 uses its own numbering and checksums. **R3 H01** is a push-pull force gauge. **C10 H01** is an M2 × 8 countersunk screw. The bench uses the gauge's push direction for both bending axes and axial compression. P25 is an unloaded eye fitting only.
+
 ## Exploded views
 
 Select a view to open the larger GIF. Each loop shows the assembled geometry, separates the parts and returns them to their CAD positions. Follow the [assembly procedure](03_Assembly/README.md) for the actual fitting order.

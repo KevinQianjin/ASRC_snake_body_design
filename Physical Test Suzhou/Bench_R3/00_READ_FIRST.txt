@@ -1,0 +1,40 @@
+ASRC R3  /  Lightweight single-module test bench
+Copyright 2026 CHEN Qianjin and Michelangelo. All Rights Reserved.
+
+Unloaded fitting only. Read 05_Assembly_Guide/R3_Print_and_Assembly.pdf.
+The Start download contains only BT01, BT02 and BT03, the guide and the two
+workbooks. The workbooks also list parts available in the full download.
+Keep an untouched copy before entering data.
+
+1. Open BT01 first as a project. Use unfilled PLA+ and the A1 mini 0.4 mm
+   profile. Check fit before committing to the frame.
+2. Measure the actual push-pull gauge and indicator. See page 2 and the
+   Instrument fit sheet in 04_Hardware/R3_Shopping_and_Print.xlsx.
+3. Complete the seven checks on page 4. Record the results in
+   07_Physical_Test/R3_Measurements.xlsx. Retain seven reusable P parts.
+4. Use the actual fit to select one rim size and the necessary gauge shims.
+   The nominal 18 plates already include BT01 through BT03.
+5. Practise changing axes with the printed dummy. X, Y and Z use the push
+   direction of the bidirectional gauge. P25 is for dry fitting only.
+   No load rating or physical test result is supplied.
+
+Selection notes
+- Check the textured PEI plate and first layer. BT01 rings with 1, 2 or 3
+  notches correspond to 63.5, 63.7 and 63.9 mm. Match both disk faces.
+- Retain P01, two P14 straps, P20, P21, P24 and P31. Shared parts replace
+  P07, T05 and T09. The P10 base has eight anchors. Allow 20 each of H05
+  and H16 across the frame. Use guide page 20 for H18 and H19 locations.
+- The three-axis example assumes 208 mm rear face to ball, 18 mm shaft
+  height, no rear spacer, 5 mm bottom shims and a 63.7 mm rim. Select
+  BT01-03, BP01-12, BR02, BS01 and BS03 for this case only. Budget about
+  1.4 kg with margin. For X and Y alone, omit BP11 and BP12.
+- Edit D2:D25 in Print calculator to match the actual build. Row 26 sums
+  the selected plates. BS05 may be needed twice. BA01 is optional.
+- A 50 N instrument range gives no safe load for the printed parts. Verify
+  clearances, calibration, clamping and force limits independently. The
+  dummy is for fitting only. Log experimental PA12 leaves separately
+  from the specified NiTi springs.
+
+Full kit and project notice
+https://github.com/KevinQianjin/ASRC_snake_body_design/tree/main/Physical%20Test%20Suzhou/Bench_R3
+https://github.com/KevinQianjin/ASRC_snake_body_design/blob/main/LICENSE

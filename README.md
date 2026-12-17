@@ -43,7 +43,7 @@ Each target has a simulated camera and heating opportunity. The route still need
 | Mechanical design and print preparation | C10 geometry and 22 plate layouts checked |
 | Inspection route simulation | All 168 designated fasteners reached under nominal limits |
 | First U and M prototypes | One of each assembled in Suzhou |
-| [Bench validation](Physical%20Test%20Suzhou/First_Prototypes/Prototype_Status.md) | Trial fitting underway. Quantitative measurements pending |
+| [Bench validation](Physical%20Test%20Suzhou/First_Prototypes/Prototype_Status.md) | [R3 three-axis fixture](#r3-single-module-test-bench) available for unloaded fitting. Quantitative measurements pending |
 | Complete U4+M2 assembly and 500 g trial | Pending |
 | Physical tank inspection | Pending |
 
@@ -96,7 +96,8 @@ Each target has a simulated camera and heating opportunity. The route still need
    - [6.6 Test K5 eyes and GB seats](Physical%20Test%20Suzhou/README.md#pin-fit)
    - [6.7 Fit both straight NiTi rods](Physical%20Test%20Suzhou/README.md#rod-fit)
    - [6.8 Assembly and measurements](docs/installation_guide.md#revision-b-split-body-build)
-   - [6.9 Superseded Suzhou builds](Physical%20Test%20Suzhou/Archive/README.md)
+   - [6.9 R3 single-module test bench](#r3-single-module-test-bench)
+   - [6.10 Superseded Suzhou builds](Physical%20Test%20Suzhou/Archive/README.md)
 
 7. **[Project directory and archives](#project-directory-and-archives)**
    - [7.1 Design files and simulations](#design-files-and-simulations)
@@ -334,6 +335,14 @@ Start with the C9-N8 rod coupons. Test the Ø1 × 6 mm pins in the Ø1.48 mm Q5 
 | 3 · Fit | [Assembly sequence](docs/installation_guide.md#revision-b-split-body-build) and [32 pin positions](Physical%20Test%20Suzhou/03_Assembly/Pins_32.csv) | Check pin play and removal, dry seating and 12 opposed screw-head pairs. |
 
 [Validation](Physical%20Test%20Suzhou/06_Validation/README.md) covers all 22 projects, 178 objects and 11,776 straight M geometry pairs. The smallest K5 toolpath estimate is 1.425 mm. Actual fit and retention still require testing. Keep the build unloaded. [Held interfaces](Physical%20Test%20Suzhou/03_Assembly/Connections_988.csv) · [Separate PA12 leaf experiment](Physical%20Test%20Suzhou/Experimental/PA12_Leaf_Bench_Only/README.md) · [Archive](Physical%20Test%20Suzhou/Archive/README.md)
+
+### R3 single-module test bench
+
+[**R3 bench and 3D views**](Physical%20Test%20Suzhou/Bench_R3/README.md) · [Three trial plates](Physical%20Test%20Suzhou/Bench_R3/ASRC_Bench_R3_Start.zip?raw=true) · [Full bench kit](Physical%20Test%20Suzhou/Bench_R3/ASRC_Bench_R3.zip?raw=true) · [22-page guide](Physical%20Test%20Suzhou/Bench_R3/05_Assembly_Guide/R3_Print_and_Assembly.pdf)
+
+Fit one U or M module at a time. Start with **BT01** (28.88 g of PLA+). The example three-axis queue includes the trials and dummy, totalling **18 plates, 45 pieces, 1,160.36 g and 41 h 39 min** in the slicer. Measure the instruments before choosing shims.
+
+The bidirectional force gauge pushes on P04 for X and Y bending and on P05 for Z compression. **Unloaded fitting only.** P25 checks eye fit only. No load rating or physical measurement is available.
 
 [Back to contents](#contents)
 
