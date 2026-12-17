@@ -33,10 +33,23 @@ Four U modules provide directional stiffness. Two M modules steer the tip in mul
 
 **Base → U1–U4 → M5 → M6 → Head**
 
+<p>
+<a href="docs/media/readme/Arm_exploded.webp?raw=true">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/readme/Arm_layout.png">
+    <img src="docs/media/readme/Arm_exploded.webp" width="100%" alt="The 576 mm C10 arm separates into U1–U4, M5 and M6. The disks, ribs, rings, NiTi springs and rods, guides and hardware spread apart, then reassemble.">
+  </picture>
+</a>
+</p>
+
+*C10 exploded view · 38 parts per U module and 103 per M module. The base, head and tendon paths are schematic. [Static drawing](docs/media/readme/Arm_layout.png?raw=true) · [Assembly guide](Physical%20Test%20Suzhou/03_Assembly/README.md)*
+
 Twelve tendons run in three groups of four. Group A ends at U4, B at M5 and C at M6. The arm can advance along its support while bending inside the tank.
 
 <details>
 <summary><strong>Tendon paths and backbone dimensions</strong></summary>
+
+The six modules contain **358 parts** in total. These include [116 printed parts](Physical%20Test%20Suzhou/03_Assembly/Installed_116.csv), 16 NiTi springs, two NiTi rods and [224 screws, nuts and pins](Physical%20Test%20Suzhou/README.md#stock-hardware). The animation exaggerates the gaps for visibility and cannot establish assembly clearances.
 
 Each U module calls for four shaped NiTi leaf springs. M5 and M6 each have a separate Ø1.80 mm NiTi rod with a 66 mm free span. Each M module has guide stations at ±12 and ±24 mm from its centre.
 
