@@ -6,7 +6,16 @@ A tendon-driven snake arm for thermal inspection of fasteners inside aircraft fu
 
 <a name="contents"></a>
 
-**[3D replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html)** · [Film](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html) · [C10 kit](#prototype) · [R3 bench](#r3-single-module-test-bench) · [Data](#engineering-records)
+<p>
+<a href="https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/media/readme/ASRC_website_mobile.svg">
+    <img src="docs/media/readme/ASRC_website.svg" width="100%" alt="Explore the ASRC interactive website — Inspection in Motion">
+  </picture>
+</a>
+</p>
+
+**[Website ↗](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/)** · [3D replay](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html) · [Film](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/film.html) · [The Robot](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/robot.html) · [Ask DeepSeek](https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/#qa) · [C10 kit](#prototype) · [R3 bench](#r3-single-module-test-bench) · [Data](#engineering-records)
 
 <p>
 <a href="https://asrc-500g-design-handover.kevinqjchen.chatgpt.site/inspection.html?target=A1-036">
